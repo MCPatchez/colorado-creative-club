@@ -4,6 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sedan+SC&text=*&display=swap">
 <style>
 /* Layout: slim top bar (name + small Subscribe button), one-line intro,
    text filters, then a single dated list of events.
@@ -44,7 +45,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
 ::selection { background: var(--green); color: #fff; }
 :focus-visible { outline: 1px solid var(--green); outline-offset: 2px; border-radius: 4px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(clamp(20px, 3vw, 28px), env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .mono { font-family: var(--mono); }
 
 /* Top bar */
@@ -60,10 +61,16 @@ button { font: inherit; color: inherit; }
 
 /* Intro */
 .intro { padding-block: 48px 28px; }
-.intro h1 { font-family: var(--serif); font-size: clamp(44px, 8.5vw, 84px); font-weight: 400; letter-spacing: -.02em; line-height: .95; margin: 0 0 18px; text-wrap: balance; }
+.intro h1 { font-family: var(--serif); font-size: clamp(50px, 10vw, 100px); font-weight: 400; letter-spacing: -.02em; line-height: .95; margin: 0 0 2px -.07em; text-wrap: balance; }
 .intro h1 b { font-weight: 400; font-style: italic; color: var(--green); }
-.intro h1 .ast { font-size: .4em; vertical-align: super; margin-left: .04em; }
+.intro h1 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; font-size: .3em; position: relative; top: -1.77em;  /* glyph top meets the cap height */ margin-left: .06em; line-height: 0; }
+/* The subheader wraps to the title's width */
+.title-block { width: fit-content; max-width: 100%; }
+.title-block h2 { width: 0; min-width: 100%; }
+.title-block h2.fit { white-space: nowrap; width: max-content; min-width: 0; }
 .intro h2 { font-size: 17px; font-weight: 500; color: var(--fg); letter-spacing: -.015em; margin: 0 0 6px; }
+.intro h2 .note { font-size: .72em; font-weight: 400; color: var(--fg-2, var(--fg)); letter-spacing: 0; }
+.intro h2 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; }
 .intro p { color: var(--fg-3); margin: 0; max-width: 60ch; font-size: 12px; }
 .intro .count { color: var(--green); font-family: var(--mono); }
 
@@ -184,8 +191,10 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
 
 <div class="wrap">
   <section class="intro">
+    <div class="title-block">
     <h1>Colorado <b>Creative</b> Club<span class="ast" aria-hidden="true">*</span></h1>
-    <h2>Creative networking events in Denver and up the Front Range.</h2>
+    <h2><span class="note">[<span class="ast">*</span> not actually a club ]</span><br>Just a calendar of creative networking events in Denver and the Front Range.</h2>
+    </div>
     <p id="lede">Agency happy hours, design meetups, creative talks and industry nights in one list. Subscribe and they show up in your own calendar.</p>
   </section>
 
@@ -452,5 +461,23 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
       bind(); renderTabs(); render(); renderSide(); setupSubscribe();
     })
     .catch(() => { $("#list").innerHTML = `<div class="empty">The event list didn't load. Run python3 build.py, then reload.</div>`; });
+})();
+
+// Size the subheader so it runs exactly the title's width on one line.
+// On narrow screens, where that would be too small to read, it wraps at its normal size.
+(() => {
+  const h1 = document.querySelector(".intro h1"), h2 = document.querySelector(".title-block h2");
+  if (!h1 || !h2) return;
+  const fit = () => {
+    h2.style.fontSize = ""; h2.classList.remove("fit");
+    const base = parseFloat(getComputedStyle(h2).fontSize);
+    h2.classList.add("fit");
+    const r = document.createRange(); r.selectNodeContents(h1);  // the title text itself, not its box
+    const size = base * r.getBoundingClientRect().width / h2.scrollWidth;
+    if (size >= 11) h2.style.fontSize = size.toFixed(2) + "px"; else h2.classList.remove("fit");
+  };
+  fit();
+  document.fonts.ready.then(fit);
+  addEventListener("resize", fit);
 })();
 </script>
