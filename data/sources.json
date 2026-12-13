@@ -1,0 +1,337 @@
+{
+  "_readme": "Live feeds, pulled on every build. type: 'ics' (default; any public .ics URL, e.g. Meetup /events/ical/, Luma api.lu.ma/ics/get?entity=calendar&id=cal-…, WordPress Events Calendar ?ical=1) 'squarespace' (a Squarespace events page with ?format=json), 'docp' (departmentdenver.com's events page), 'do303' (a Do303 venue page; 'keep' is a regex on titles, each kept event's page gives its dates), 'seeker' (a Seeker.io calendar like Visit Denver's; 'categories' maps category ids to page limits, 'keep'/'drop' are title regexes), or 'listing' (a page that writes the next date as text blocks; 'titles' maps each block heading to an event title). Options: category (otherwise guessed from the title), region ('denver', 'frontrange', or 'auto' = decide from location; regionFallback is used when 'auto' can't tell), requireKeywords / requireLocation / dropTitles (regex on title or location), maxDays (skip events longer than this, default 4, so month-long exhibition runs don't clutter the list).",
+  "denverPlaces": [
+    "Denver",
+    "Aurora",
+    "Lakewood",
+    "Golden",
+    "Arvada",
+    "Westminster",
+    "Wheat Ridge",
+    "Edgewater",
+    "Englewood",
+    "Littleton",
+    "Centennial",
+    "Highlands Ranch",
+    "Parker",
+    "Castle Rock",
+    "Thornton",
+    "Northglenn",
+    "Commerce City",
+    "Brighton",
+    "Morrison",
+    "Evergreen",
+    "Lone Tree",
+    "Greenwood Village",
+    "Broomfield",
+    "Santa Fe Dr",
+    "Colfax",
+    "RiNo",
+    "LoHi"
+  ],
+  "frontRangePlaces": [
+    "Boulder",
+    "Louisville",
+    "Lafayette",
+    "Superior",
+    "Longmont",
+    "Lyons",
+    "Erie",
+    "Nederland",
+    "Fort Collins",
+    "Loveland",
+    "Estes Park",
+    "Greeley",
+    "Berthoud"
+  ],
+  "feeds": [
+    {
+      "id": "adclub",
+      "name": "Ad Club Colorado",
+      "homepage": "https://adclubco.com/new-events",
+      "url": "https://adclubco.com/new-events?format=json",
+      "type": "squarespace",
+      "region": "denver",
+      "category": "ad",
+      "dropTitles": "call for|submissions",
+      "defaultLocation": "Location TBA",
+      "_note": "Hosts are in the titles; the feed has no addresses."
+    },
+    {
+      "id": "docp",
+      "name": "Department of Creative Pursuits",
+      "homepage": "https://departmentdenver.com/events",
+      "url": "https://departmentdenver.com/events",
+      "type": "docp",
+      "region": "denver",
+      "category": "meetups",
+      "kinds": {
+        "mixer": "meetups",
+        "community event": "meetups",
+        "community": "meetups",
+        "workshop": "meetups",
+        "open studio": "meetups",
+        "transmission": "film",
+        "film premiere": "film",
+        "screening": "film"
+      },
+      "_note": "No feed; build.py reads the event records embedded in the page. 'kinds' picks which event types to include (Live Music is left out on purpose)."
+    },
+    {
+      "id": "trepod",
+      "name": "Tyler Trepod",
+      "homepage": "https://tylertrepod.com/community/",
+      "url": "https://tylertrepod.com/community/",
+      "type": "listing",
+      "region": "denver",
+      "category": "film",
+      "titles": {
+        "next meet-up": "Front Range Film Industry Happy Hour (Tyler Trepod)",
+        "summer seminar series": "Summer Seminar Series (Tyler Trepod)"
+      },
+      "_note": "Quarterly film-crew networking. Only dates posted on the page are used. He also posts on Instagram @thegranitegaffer, which can't be read automatically."
+    },
+    {
+      "id": "sie-special",
+      "name": "Sie FilmCenter (via Do303)",
+      "homepage": "https://www.denverfilm.org/sie-filmcenter/",
+      "url": "https://do303.com/venues/sie-film-center",
+      "type": "do303",
+      "region": "denver",
+      "category": "film",
+      "venue": "Sie FilmCenter, 2510 E Colfax Ave, Denver",
+      "pages": 4,
+      "keep": "35 ?mm|70 ?mm|16 ?mm|q ?& ?a|in person|premiere|filmmaker|director|concert film|live score|panel|in conversation|talkback|special (screening|event|engagement)|one night",
+      "_note": "Denver Film's real schedule is on Eventive, which blocks automated reads, so this reads Do303's listings for the Sie and keeps only special screenings (film format, guests, premieres). Regular first-run films and the Sie/Saw repertory series stay out."
+    },
+    {
+      "id": "do303-bug",
+      "name": "The Bug Theatre (via Do303)",
+      "homepage": "https://bugtheatre.org/",
+      "url": "https://do303.com/venues/the-bug-theatre",
+      "type": "do303",
+      "region": "denver",
+      "category": "film",
+      "venue": "The Bug Theatre, 3654 Navajo St, Denver",
+      "pages": 3,
+      "keep": "emerging filmmaker|film ?maker|short films?|screening|premiere|q ?& ?a|open house",
+      "_note": "Keeps the Emerging Filmmakers Project, screenings and open houses; concerts and comedy stay out."
+    },
+    {
+      "id": "do303-mca",
+      "name": "MCA Denver (via Do303)",
+      "homepage": "https://mcadenver.org/",
+      "url": "https://do303.com/venues/mca-denver",
+      "type": "do303",
+      "region": "denver",
+      "category": "art",
+      "venue": "MCA Denver, 1485 Delgany St, Denver",
+      "pages": 3,
+      "keep": "opening|celebration|reception|artist talk|in conversation|panel|lecture|mixer|party",
+      "_note": "Keeps openings, talks and parties; craft workshops and long tour runs stay out."
+    },
+    {
+      "id": "do303-dam",
+      "name": "Denver Art Museum (via Do303)",
+      "homepage": "https://www.denverartmuseum.org/en/calendar",
+      "url": "https://do303.com/venues/denver-art-museum",
+      "type": "do303",
+      "region": "denver",
+      "category": "art",
+      "venue": "Denver Art Museum, 100 W 14th Ave Pkwy, Denver",
+      "pages": 6,
+      "keep": "lecture|untitled|takeover|open house|opening|in conversation|panel|artist talk|film screening",
+      "_note": "Keeps Logan Lectures, Untitled artist takeovers, openings and screenings; family programs, classes and tours stay out."
+    },
+    {
+      "id": "santafe",
+      "name": "Art District on Santa Fe",
+      "homepage": "https://denversartdistrict.org/events",
+      "url": "https://denversartdistrict.org/events?format=json",
+      "type": "squarespace",
+      "region": "denver",
+      "category": "art",
+      "dropTitles": "first friday|free night|free day|dia de|día de|muertos"
+    },
+    {
+      "id": "artgym",
+      "name": "@Art Gym",
+      "homepage": "https://artgymdenver.com/events/",
+      "url": "https://artgymdenver.com/events/?ical=1",
+      "region": "denver",
+      "category": "art",
+      "regionFallback": "denver",
+      "dropTitles": "workshop|class|course|paint ?pour|sip|ornament|kids|camp|lesson",
+      "_note": "Keep openings, artist talks and member shows; drop classes and craft workshops."
+    },
+    {
+      "id": "platteforum",
+      "name": "PlatteForum",
+      "homepage": "https://platteforum.org/events",
+      "url": "https://platteforum.org/events?format=json",
+      "type": "squarespace",
+      "region": "denver",
+      "category": "art"
+    },
+    {
+      "id": "bmoca",
+      "name": "BMoCA",
+      "homepage": "https://www.bmoca.org/events",
+      "url": "https://www.bmoca.org/events?format=json",
+      "type": "squarespace",
+      "region": "frontrange",
+      "category": "art",
+      "dropTitles": "trip to|art trip|camp\\b|meditation|cacao|tour\\b|movie night|spark!"
+    },
+    {
+      "id": "meetup-denverux",
+      "name": "Denver UX",
+      "homepage": "https://www.meetup.com/denverux/",
+      "url": "https://www.meetup.com/denverux/events/ical/",
+      "region": "denver",
+      "category": "design",
+      "_note": "Meetup hides addresses from logged-out feeds; the event page has it."
+    },
+    {
+      "id": "meetup-uxover",
+      "name": "UX Over",
+      "homepage": "https://www.meetup.com/uxover/",
+      "url": "https://www.meetup.com/uxover/events/ical/",
+      "region": "denver",
+      "category": "design",
+      "_note": "Meetup hides addresses from logged-out feeds; the event page has it."
+    },
+    {
+      "id": "meetup-figma",
+      "name": "Friends of Figma Denver",
+      "homepage": "https://friends.figma.com/denver/",
+      "url": "https://www.meetup.com/figma-denver/events/ical/",
+      "region": "denver",
+      "category": "design",
+      "_note": "Meetup hides addresses from logged-out feeds; the event page has it."
+    },
+    {
+      "id": "meetup-creativecode",
+      "name": "Creative Code Denver",
+      "homepage": "https://www.meetup.com/creative-code-denver/",
+      "url": "https://www.meetup.com/creative-code-denver/events/ical/",
+      "region": "denver",
+      "category": "design",
+      "_note": "Meetup hides addresses from logged-out feeds; the event page has it."
+    },
+    {
+      "id": "meetup-gamedev",
+      "name": "Colorado Game Developers + AR/VR",
+      "homepage": "https://www.meetup.com/colorado-game-developers-ar-and-vr-group/",
+      "url": "https://www.meetup.com/colorado-game-developers-ar-and-vr-group/events/ical/",
+      "region": "auto",
+      "regionFallback": "denver",
+      "category": "design",
+      "dropTitles": "colorado springs"
+    },
+    {
+      "id": "meetup-mdpg",
+      "name": "Metro Denver Photography Group",
+      "homepage": "https://www.meetup.com/metro-denver-photography-group/",
+      "url": "https://www.meetup.com/metro-denver-photography-group/events/ical/",
+      "region": "denver",
+      "category": "film",
+      "_note": "Meetup hides addresses from logged-out feeds; the event page has it."
+    },
+    {
+      "id": "meetup-bbpc",
+      "name": "Becoming Better Photographers",
+      "homepage": "https://www.meetup.com/becoming-better-photographers-cooperative/",
+      "url": "https://www.meetup.com/becoming-better-photographers-cooperative/events/ical/",
+      "region": "auto",
+      "regionFallback": "denver",
+      "category": "film"
+    },
+    {
+      "id": "luma-artnetworking",
+      "name": "Art & Networking (Fourteener Strategies)",
+      "homepage": "https://luma.com/ob9o7x53",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-BGLLqDOrfUicV5k",
+      "region": "denver",
+      "category": "meetups"
+    },
+    {
+      "id": "luma-curiousrefuge",
+      "name": "Curious Refuge AI film meetups",
+      "homepage": "https://curiousrefuge.com/all-events",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-37SrHHuQ8rGkjSF",
+      "region": "auto",
+      "category": "film",
+      "requireKeywords": "denver|boulder|colorado"
+    },
+    {
+      "id": "meetup-milehighproducers",
+      "name": "Mile High Producers",
+      "homepage": "https://www.meetup.com/milehighproducers/",
+      "url": "https://www.meetup.com/milehighproducers/events/ical/",
+      "region": "denver",
+      "category": "music",
+      "defaultLocation": "St. Mark's Coffeehouse, 2019 E 17th Ave, Denver"
+    },
+    {
+      "id": "luma-aifilmsociety",
+      "name": "AI Film Society",
+      "homepage": "https://luma.com/be21w6o7",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-dpkkhP2YDOG2fnP",
+      "region": "auto",
+      "regionFallback": "denver",
+      "category": "film"
+    },
+    {
+      "id": "luma-genai-media",
+      "name": "Let's Vibe: GenAI Media",
+      "homepage": "https://luma.com/2zuhebt7",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-FTjgSGjkBoFApWU",
+      "region": "auto",
+      "regionFallback": "denver",
+      "category": "design"
+    },
+    {
+      "id": "luma-ai-collective",
+      "name": "The AI Collective Denver",
+      "homepage": "https://luma.com/genai-collective",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-E74MDlDKBaeAwXK",
+      "region": "auto",
+      "category": "design",
+      "requireLocation": "Denver|Boulder|Greenwood Village|Englewood|Aurora|Lakewood|Golden|Colorado|, CO"
+    },
+    {
+      "id": "meetup-denverai",
+      "name": "Denver AI Group",
+      "homepage": "https://www.meetup.com/denverai/",
+      "url": "https://www.meetup.com/denverai/events/ical/",
+      "region": "denver",
+      "category": "design"
+    },
+    {
+      "id": "visitdenver",
+      "name": "Visit Denver",
+      "homepage": "https://www.visitdenver.com/events/calendar/",
+      "calendar": "cfe1d281-5134-4147-9e11-a1c8da4d9146",
+      "url": "https://api.seeker.io/calendars/cfe1d281-5134-4147-9e11-a1c8da4d9146/events/search",
+      "type": "seeker",
+      "region": "auto",
+      "regionFallback": "denver",
+      "category": "art",
+      "categories": {
+        "1730": {
+          "pages": 25,
+          "category": "film"
+        },
+        "1747": {
+          "pages": 20,
+          "category": "art"
+        }
+      },
+      "maxDays": 1,
+      "keep": "screening|short films?|film (block|night|fest)|filmmaker|premiere|q ?& ?a|panel|in conversation|artist talk|lecture|opening|reception|closing (show|reception|party)|creative|design|portfolio|zine|mixer|networking|meetup",
+      "drop": "workshop|class|paint|sip|trivia|story ?time|kids|family|ornament|laser|market|mingle|tour|yoga|brunch|holiday party|karaoke|astrology|pottery|craft|banff|backcountry",
+      "_note": "Tourism calendar with thousands of listings. Reads only Film & Literature (1730) and the next ~2 weeks of Visual Arts (1747), and keeps one-off screenings, panels, talks, openings and creative meetups. Repeating listings, multi-day runs, classes and family events stay out."
+    }
+  ]
+}

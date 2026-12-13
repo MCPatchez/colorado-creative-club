@@ -1,0 +1,197 @@
+[
+ {
+  "UID": "6ac425ec8b49c27cb75813f0",
+  "SUMMARY": "The In Between, an ADSF Class Show",
+  "DTSTART": [
+   "2026-10-16T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-10T19:00",
+   false
+  ],
+  "LOCATION": "Art District on Santa Fe, 858 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/10/16/the-in-between-an-adsf-class-show",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b0498b6519aca7c32b29215",
+  "SUMMARY": "Holiday Art Market at D'art Gallery",
+  "DTSTART": [
+   "2026-11-11T12:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-27T16:00",
+   false
+  ],
+  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/11/11/holiday-art-market-at-dart-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b049839bf7a0a5b07f35ef7",
+  "SUMMARY": "Holding as Ceremony at D'art Gallery",
+  "DTSTART": [
+   "2026-11-19T12:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-13T16:00",
+   false
+  ],
+  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/11/19/holding-as-ceremony-at-dart-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b0494d4e229653969312a71",
+  "SUMMARY": "Chaos/Order at Sync Gallery",
+  "DTSTART": [
+   "2026-11-19T12:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-13T16:00",
+   false
+  ],
+  "LOCATION": "Sync Gallery, 931 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/11/19/chaosorder-at-sync-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b04960eaa907c56707df1cf",
+  "SUMMARY": "39th Annual Holiday Exhibition at Artists on Santa Fe Gallery",
+  "DTSTART": [
+   "2026-11-20T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-10T16:00",
+   false
+  ],
+  "LOCATION": "Artists on Santa Fe Gallery &amp; Studios, 747 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/11/20/39th-annual-holiday-exhibition-at-artists-on-santa-fe-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b0f52535587c0701b33a2fb",
+  "SUMMARY": "D'art 360 Gallery Holiday Art Market",
+  "DTSTART": [
+   "2026-12-03T12:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-27T16:00",
+   false
+  ],
+  "LOCATION": "D&#39;art Gallery, 858 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/3/dart-360-gallery-holiday-art-market",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b049667a8734466d6041df3",
+  "SUMMARY": "La Pastorela A Shepherd's Tale at Su Teatro",
+  "DTSTART": [
+   "2026-12-03T19:30",
+   false
+  ],
+  "DTEND": [
+   "2026-12-20T21:00",
+   false
+  ],
+  "LOCATION": "Su Teatro, 721 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/3/la-pastorela-a-shepherds-tale-at-su-teatro",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b05e0bd15ee2e6157bbd74e",
+  "SUMMARY": "Nuestra Señora de Guadalupe at CHAC Gallery",
+  "DTSTART": [
+   "2026-12-04T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-17T16:00",
+   false
+  ],
+  "LOCATION": "CHAC Gallery, 834 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/4/nuestra-seora-de-guadalupe-at-chac-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b165d6af1e97064434366b1",
+  "SUMMARY": "Altered Egos: Performing Transformation at Center for Visual Art",
+  "DTSTART": [
+   "2026-12-07T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-03-20T20:00",
+   false
+  ],
+  "LOCATION": "Center for Visual Art, MSU Denver, 965 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/7/altered-egos-performing-transformation-at-center-for-visual-art",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b0495494953b04936db87ce",
+  "SUMMARY": "All In at Sync Gallery",
+  "DTSTART": [
+   "2026-12-17T12:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-10T16:00",
+   false
+  ],
+  "LOCATION": "Sync Gallery, 931 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/11/23/all-in-at-sync-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b1e25e273e8e51d92b338a7",
+  "SUMMARY": "Historic Parallels at D'art Gallery",
+  "DTSTART": [
+   "2026-12-17T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-10T16:00",
+   false
+  ],
+  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/17/historic-parallels-at-dart-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b1e257349d41a33877297c2",
+  "SUMMARY": "Environmental Expressions: Women’s Interpretation of our Changing World at D'art Gallery",
+  "DTSTART": [
+   "2026-12-17T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-10T15:00",
+   false
+  ],
+  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/17/environmental-expressions-womens-interpretation-of-our-changing-world-at-dart-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b1b8214297e4b25734943c9",
+  "SUMMARY": "Crisosto Apache + Arthur Sze: In Conversation at RMCAD",
+  "DTSTART": [
+   "2027-01-12T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-12T19:00",
+   false
+  ],
+  "LOCATION": "RMCAD, 1600 Pierce Street, Lakewood, CO, 80214",
+  "URL": "https://denversartdistrict.org/events/2027/1/12/crisosto-apache-arthur-sze-in-conversation-at-rmcad",
+  "DESCRIPTION": ""
+ }
+]

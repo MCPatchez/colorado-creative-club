@@ -1,0 +1,30 @@
+[
+ {
+  "UID": "next meet-up-2026-07-23",
+  "SUMMARY": "Front Range Film Industry Happy Hour (Tyler Trepod)",
+  "DTSTART": [
+   "2026-07-23T18:00",
+   false
+  ],
+  "DTEND": [
+   "2026-07-23T21:00",
+   false
+  ],
+  "LOCATION": "Ratio Beerworks, 2920 Larimer, Denver",
+  "URL": "https://tylertrepod.com/community/"
+ },
+ {
+  "UID": "summer seminar series-2026-07-25",
+  "SUMMARY": "Summer Seminar Series (Tyler Trepod)",
+  "DTSTART": [
+   "2026-07-25T13:00",
+   false
+  ],
+  "DTEND": [
+   "2026-07-25T16:00",
+   false
+  ],
+  "LOCATION": "Dept of Creative Pursuits, 2150 Market St, Denver",
+  "URL": "https://tylertrepod.com/community/"
+ }
+]

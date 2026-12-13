@@ -1,0 +1,709 @@
+{
+  "_readme": "Hand-curated events. status: 'confirmed' = organizer has announced the date; 'expected' = estimated from the event's usual yearly pattern. Dates are YYYY-MM-DD (all day) or YYYY-MM-DDTHH:MM (Denver time). 'end' is inclusive for all-day events. region: 'denver' (default) or 'frontrange'. Categories: ad, design, art, film, music, meetups, fests. A date with no time shows as 'Time TBA' unless you add \"allDay\": true (for things that really run all day). Add the start time as soon as the organizer posts it; the build prints a reminder for confirmed events still missing one. \"replacedBy\": {\"feed\": \"<feed id>\", \"title\": \"<regex>\", \"days\": 45} drops a guess once that feed lists a matching event within that many days.",
+  "events": [
+    {
+      "id": "dam-drop-in-drawing-2026-11",
+      "title": "Drop-In Drawing with Anna Kaye",
+      "start": "2026-11-03T13:00",
+      "end": "2026-11-03T15:00",
+      "category": "art",
+      "status": "confirmed",
+      "location": "Denver Art Museum, 100 W 14th Ave Pkwy",
+      "url": "https://www.denverartmuseum.org/en/calendar",
+      "description": "Monthly sketching session in the galleries. Materials provided."
+    },
+    {
+      "id": "anchor-point-good-for-nothing-2026",
+      "title": "Anchor Point: Good For Nothing (The Value of Free Work)",
+      "start": "2026-11-05T18:00",
+      "category": "meetups",
+      "status": "confirmed",
+      "location": "Department of Creative Pursuits, 2150 Market St, Denver",
+      "url": "https://departmentdenver.com/events/defc9bcf-d19e-49c2-a0b8-fbbc4ffce646",
+      "description": "Anchor Point Creative Club's last Flagship talk of the year, with Billy Bree Corn and Daniel Quay, on when free work is worth it. Doors at 6, program at 6:45. $10, co-hosted with the Department of Creative Pursuits.",
+      "end": "2026-11-05T21:00"
+    },
+    {
+      "id": "denver-arts-week-2026",
+      "title": "Denver Arts Week",
+      "start": "2026-11-06",
+      "end": "2026-11-15",
+      "category": "fests",
+      "status": "confirmed",
+      "location": "Citywide",
+      "url": "https://visitdenver.com/denver-arts-week/",
+      "description": "Ten days of openings, open studios, artist talks and creative-industry events across every arts district. A good week to meet people."
+    },
+    {
+      "id": "leon-salmon-coffee-2026",
+      "title": "Opening: Salmon and Coffee",
+      "start": "2026-11-07T18:00",
+      "end": "2026-11-07T21:00",
+      "category": "art",
+      "status": "confirmed",
+      "location": "Leon Gallery, Denver",
+      "url": "https://leongallery.org/events/",
+      "description": "Opening reception for Leon Gallery's new show."
+    },
+    {
+      "id": "sie-lost-film-2026",
+      "title": "Adventures of a Lost Film with Oscar Becher",
+      "start": "2026-11-07T19:00",
+      "end": "2026-11-07T21:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Sie FilmCenter, 2510 E Colfax Ave, Denver",
+      "url": "https://www.denverfilm.org/",
+      "description": "A screening and talk at Denver Film's home theater. $13 members, $18 public."
+    },
+    {
+      "id": "asld-arts-week-2026",
+      "title": "Art Students League: Arts Week Celebration Day",
+      "start": "2026-11-08T11:00",
+      "end": "2026-11-08T15:00",
+      "category": "art",
+      "status": "confirmed",
+      "location": "Art Students League of Denver, 200 Grant St",
+      "url": "https://asld.org/events",
+      "description": "Free open house with demos, studio tours and hands-on art."
+    },
+    {
+      "id": "ama-higher-ed-2026",
+      "title": "AMA Symposium for the Marketing of Higher Education",
+      "start": "2026-11-08",
+      "end": "2026-11-11",
+      "category": "ad",
+      "status": "confirmed",
+      "location": "Gaylord Rockies Resort, Aurora",
+      "url": "https://www.ama.org/press-releases/join-ama-for-the-2026-symposium-for-the-marketing-of-higher-education/",
+      "description": "The American Marketing Association's national higher-ed marketing conference, in Aurora this year. Paid registration."
+    },
+    {
+      "id": "dam-elevating-voices-2026",
+      "title": "Opening: Elevating OUR Voices!",
+      "start": "2026-11-10T17:00",
+      "end": "2026-11-10T19:00",
+      "category": "art",
+      "status": "confirmed",
+      "location": "Denver Art Museum, 100 W 14th Ave Pkwy",
+      "url": "https://www.denverartmuseum.org/en/calendar",
+      "description": "Exhibition opening at the Denver Art Museum."
+    },
+    {
+      "id": "adclub-adhack-2026-11",
+      "title": "Ad Hack: Student Edition",
+      "start": "2026-11-11T17:30",
+      "end": "2026-11-11T20:30",
+      "category": "ad",
+      "status": "confirmed",
+      "location": "BIPOC Nonprofit Development Center, 2900 Welton St, Suite 200, Denver",
+      "url": "https://adclubco.wildapricot.org/event-6872619",
+      "description": "Ad Club Colorado's student hackathon: teams of students take on a real brief with working pros as mentors.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "ad hack",
+        "days": 30
+      }
+    },
+    {
+      "id": "sundance-2027",
+      "title": "Sundance Film Festival",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "category": "fests",
+      "status": "confirmed",
+      "region": "frontrange",
+      "location": "Boulder: Boulder Theater, Dairy Arts Center, Macky Auditorium, Chautauqua and more",
+      "url": "https://www.sundance.org/blogs/what-to-know-about-the-2027-sundance-film-festival/",
+      "description": "Sundance's first year in Boulder after leaving Park City. Screenings across about a dozen venues, plus talks at the Canyon Theater, the Dairy and eTown."
+    },
+    {
+      "id": "adclub-fifty-2027",
+      "title": "The Fifty (Ad Club Colorado)",
+      "start": "2027-01-28T18:00",
+      "end": "2027-01-28T22:00",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://adclubco.com/new-events",
+      "description": "Ad Club Colorado's yearly celebration of the 50 best pieces of Colorado creative work. Held on a late-January Thursday in 2025 and 2026.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "fifty",
+        "days": 120
+      }
+    },
+    {
+      "id": "ceff-2027",
+      "title": "Colorado Environmental Film Festival",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Downtown Golden",
+      "url": "https://ceff.net/",
+      "description": "The 21st year of Golden's environmental film festival, with filmmaker Q&As. Online screenings follow Feb 22–28."
+    },
+    {
+      "id": "adclub-freelancer-fling-2027",
+      "title": "Spring Freelancer Fling (Ad Club Colorado)",
+      "start": "2027-02-24T17:30",
+      "end": "2027-02-24T20:30",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://adclubco.com/new-events",
+      "description": "Ad Club's mixer for freelance creatives and the agencies that hire them. Held on a late-February Wednesday in 2025 and 2026.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "fling",
+        "days": 120
+      }
+    },
+    {
+      "id": "wifmco-fair-2027",
+      "title": "WIFMCO Industry Fair",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "category": "film",
+      "status": "expected",
+      "location": "Denver (2026: CCA Lowry Studios)",
+      "url": "https://www.wifmco.org/",
+      "description": "Women in Film & Media Colorado's yearly weekend of panels, workshops and crew networking, with an opening-night mixer."
+    },
+    {
+      "id": "mop-2027",
+      "title": "Month of Photography Denver",
+      "start": "2027-03-01",
+      "end": "2027-03-31",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Citywide; hub at CPAC, 1200 Lincoln St",
+      "url": "https://denvermop.org/",
+      "description": "Biennial photo festival with 100+ exhibitions, openings, talks and portfolio reviews at galleries across Denver. Watch the event calendar for openings."
+    },
+    {
+      "id": "biff-2027",
+      "title": "Boulder International Film Festival",
+      "start": "2027-04-08",
+      "end": "2027-04-11",
+      "category": "fests",
+      "status": "confirmed",
+      "region": "frontrange",
+      "location": "Boulder",
+      "url": "https://biff1.com/",
+      "description": "BIFF's 23rd year. It moved from early March to April to make room for Sundance."
+    },
+    {
+      "id": "women-film-2027",
+      "title": "Women+Film Festival",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "category": "film",
+      "status": "expected",
+      "location": "Sie FilmCenter, 2510 E Colfax Ave, Denver",
+      "url": "https://www.denverfilm.org/programs/women-plus-film-festival/",
+      "description": "Denver Film's festival of films by and about women. Ran the last weekend of April in 2026."
+    },
+    {
+      "id": "adclub-juice-2027",
+      "title": "Juice Art Show (Ad Club Colorado)",
+      "start": "2027-05-13T18:00",
+      "end": "2027-05-13T21:00",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://adclubco.com/new-events",
+      "description": "Ad Club's art show of personal work by people in the ad industry. Held on a mid-May Thursday in 2025 and 2026.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "juice",
+        "days": 120
+      }
+    },
+    {
+      "id": "du-arcade-2027",
+      "title": "DU Arcade",
+      "start": "2027-05-15",
+      "category": "design",
+      "status": "expected",
+      "location": "University of Denver",
+      "url": "https://duarcade.cs.du.edu/",
+      "description": "University of Denver's yearly showcase of student-made games, open to the public."
+    },
+    {
+      "id": "colorado-ad-day-2027",
+      "title": "Colorado Ad Day",
+      "start": "2027-06-03",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://adclubco.com/new-events",
+      "description": "Ad Club Colorado's one-day conference of talks from agency leaders and brand-side creatives. First Thursday of June in 2025 and 2026.",
+      "allDay": true,
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "ad day",
+        "days": 120
+      }
+    },
+    {
+      "id": "chalk-art-2027",
+      "title": "Denver Chalk Art Festival",
+      "start": "2027-06-05",
+      "end": "2027-06-06",
+      "category": "fests",
+      "status": "expected",
+      "location": "Larimer Square, Denver",
+      "url": "https://www.cherryarts.org",
+      "description": "Artists fill Larimer Square's pavement with giant chalk pieces over a weekend. Run by CherryArts; usually early June."
+    },
+    {
+      "id": "cherry-creek-arts-2027",
+      "title": "Cherry Creek Arts Festival",
+      "start": "2027-07-02",
+      "end": "2027-07-04",
+      "category": "fests",
+      "status": "expected",
+      "location": "Cherry Creek North, Denver",
+      "url": "https://www.cherryarts.org",
+      "description": "One of the country's top juried outdoor art shows, every Fourth of July weekend. Dates from a third-party listing."
+    },
+    {
+      "id": "48hfp-2027",
+      "title": "Denver 48 Hour Film Project",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "category": "film",
+      "status": "expected",
+      "location": "Denver",
+      "url": "https://www.48hourfilm.com/denver/48hfp/2027",
+      "description": "Teams write, shoot and edit a short film in one weekend. Premiere screenings follow a couple of weeks later."
+    },
+    {
+      "id": "crush-walls-2027",
+      "title": "CRUSH Walls",
+      "start": "2027-09-06",
+      "end": "2027-09-12",
+      "category": "art",
+      "status": "expected",
+      "location": "RiNo Art District, Denver",
+      "url": "https://rinoartdistrict.org/visit/events-calendar",
+      "description": "A week of new murals and live painting around RiNo. Historically early September."
+    },
+    {
+      "id": "denver-zine-fest-2027",
+      "title": "Denver Zine Fest",
+      "start": "2027-09-12T11:00",
+      "end": "2027-09-12T17:00",
+      "category": "art",
+      "status": "expected",
+      "location": "Denver Public Library, Central Library",
+      "url": "https://denverzinelibrary.org/",
+      "description": "Zine makers, comics artists and small presses table for a day. The 2026 fest was a Sunday in mid-September."
+    },
+    {
+      "id": "colorado-startup-week-2027",
+      "title": "Colorado Startup Week",
+      "start": "2027-09-13",
+      "end": "2027-09-17",
+      "category": "fests",
+      "status": "expected",
+      "location": "Denver",
+      "url": "https://www.denverstartupweek.org/",
+      "description": "Free week of sessions (formerly Denver Startup Week) with a Design track covering brand, product, architecture and immersive work."
+    },
+    {
+      "id": "adclub-kickball-2027",
+      "title": "Ad Club Kickball Tournament",
+      "start": "2027-09-17",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver",
+      "url": "https://adclubco.com/new-events",
+      "description": "Agencies field teams for Ad Club Colorado's yearly kickball day. Held on a September Friday in 2025 and 2026.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "kickball",
+        "days": 120
+      }
+    },
+    {
+      "id": "doors-open-2027",
+      "title": "Doors Open Denver",
+      "start": "2027-09-23",
+      "end": "2027-09-26",
+      "category": "design",
+      "status": "expected",
+      "location": "Citywide",
+      "url": "https://denverarchitecture.org/events-programs/doorsopendenver",
+      "description": "The Denver Architecture Foundation opens buildings that are usually closed to the public, plus tours and talks. Moved to the fall in 2026."
+    },
+    {
+      "id": "one-club-denver-2027",
+      "title": "One Club Awards Denver",
+      "start": "2027-10-21T18:00",
+      "end": "2027-10-21T22:00",
+      "category": "ad",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://www.oneclub.org/chapters/-denver/-events",
+      "description": "The One Club's Denver chapter awards show. Held on an October Thursday in 2024 and 2025; no 2026 show was announced."
+    },
+    {
+      "id": "dff-2027",
+      "title": "Denver Film Festival",
+      "start": "2027-10-21",
+      "end": "2027-10-31",
+      "category": "fests",
+      "status": "expected",
+      "location": "Sie FilmCenter and venues across Denver",
+      "url": "https://www.denverfilm.org/programs/denverfilmfestival/",
+      "description": "The 50th Denver Film Festival: premieres, filmmaker talks and parties. Usually late October into early November."
+    },
+    {
+      "id": "denver-arts-week-2027",
+      "title": "Denver Arts Week",
+      "start": "2027-11-05",
+      "end": "2027-11-14",
+      "category": "fests",
+      "status": "expected",
+      "location": "Citywide",
+      "url": "https://visitdenver.com/denver-arts-week/",
+      "description": "Ten days of openings, open studios, artist talks and creative-industry events across the city."
+    },
+    {
+      "id": "roots-music-summit-2027",
+      "title": "Colorado Roots Music Summit",
+      "start": "2027-05-30",
+      "category": "music",
+      "status": "expected",
+      "location": "Swallow Hill Music, 71 E Yale Ave, Denver",
+      "url": "https://coloradomusic.org/",
+      "description": "A day of panels and networking for Colorado's acoustic and roots music community, presented by the Southwest Regional Folk Alliance. Held the last Sunday of May in 2026."
+    },
+    {
+      "id": "auditorium-mixup-2027",
+      "title": "Auditorium: The MixUp",
+      "start": "2027-04-20T18:00",
+      "end": "2027-04-20T21:00",
+      "category": "music",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://auditoriumco.info/",
+      "description": "Artist-and-producer meetup that opens Auditorium's year of music-business events, with AME Industries. Held in April 2026."
+    },
+    {
+      "id": "auditorium-life-of-a-song-2027",
+      "title": "Auditorium: The Life of a Song",
+      "start": "2027-08-19",
+      "end": "2027-08-20",
+      "category": "music",
+      "status": "expected",
+      "location": "Denver (venue TBA)",
+      "url": "https://auditoriumco.info/",
+      "description": "Auditorium's main music-business conference: panels, workshops and structured networking for songwriters, producers, engineers, managers and labels. Held in August in 2024 and 2026."
+    },
+    {
+      "id": "cms-national-2027",
+      "title": "College Music Society National Conference",
+      "start": "2027-11-04",
+      "end": "2027-11-06",
+      "category": "music",
+      "status": "confirmed",
+      "location": "Hilton Denver City Center",
+      "url": "https://www.music.org/events/national-conferences/seventieth-national-conference-2027.html",
+      "description": "The College Music Society's 70th national conference, held in Denver. For music educators, composers and scholars. Paid registration."
+    }
+  ],
+  "recurring": [
+    {
+      "id": "creativemornings-denver",
+      "title": "CreativeMornings Denver",
+      "category": "meetups",
+      "status": "expected",
+      "location": "Venue changes monthly",
+      "url": "https://creativemornings.com/cities/den",
+      "durationMin": 90,
+      "rules": [
+        {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "nth": -1,
+          "weekday": "fri",
+          "time": "08:00"
+        }
+      ],
+      "skip": [
+        "2026-11-27",
+        "2026-12-25"
+      ],
+      "description": "Free monthly breakfast and a short talk from a local creative. Usually a late-month Friday at 8am. Free tickets go fast, usually opening the Monday before."
+    },
+    {
+      "id": "kegs-with-legs",
+      "title": "Kegs With Legs (Ad Club Colorado)",
+      "category": "ad",
+      "status": "expected",
+      "location": "A different agency or studio each month",
+      "url": "https://adclubco.com/kegs-with-legs",
+      "durationMin": 150,
+      "rules": [
+        {
+          "months": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "nth": 3,
+          "weekday": "thu",
+          "time": "17:30"
+        }
+      ],
+      "description": "Ad Club Colorado's traveling happy hour. A member agency or production studio opens its office, shows off its work and pours beer. Usually a third or fourth Thursday; the host is announced a few weeks ahead.",
+      "replacedBy": {
+        "feed": "adclub",
+        "title": "kegs with legs",
+        "days": 20
+      }
+    },
+    {
+      "id": "recreative-figure",
+      "title": "Live Figure Drawing at ReCreative",
+      "category": "art",
+      "location": "ReCreative Denver, 765 Santa Fe Dr",
+      "url": "https://www.recreativedenver.org/classes-workshops/live-figure-drawing",
+      "durationMin": 120,
+      "rules": [
+        {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "nth": 4,
+          "weekday": "thu",
+          "time": "18:30"
+        }
+      ],
+      "skip": [
+        "2026-11-26",
+        "2026-12-24"
+      ],
+      "description": "Untutored figure drawing with a live model on the fourth Thursday of the month. $15."
+    },
+    {
+      "id": "local-303-meetup",
+      "title": "Indie 102.3 Local 303 Meetup",
+      "category": "music",
+      "status": "expected",
+      "location": "Rotating Denver venue (Skylark Lounge, Larimer Lounge, Bar 404…)",
+      "url": "https://www.cpr.org/indie/local-303/",
+      "durationMin": 180,
+      "rules": [
+        {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "nth": -1,
+          "weekday": "mon",
+          "time": "18:00"
+        }
+      ],
+      "skip": [
+        "2026-12-28"
+      ],
+      "description": "Indie 102.3's free monthly hang for Colorado musicians, songwriters, producers and music-industry folks, with a short set from a local artist. Usually the last Monday of the month; 21+. Check the station's calendar for the venue."
+    }
+  ],
+  "regular": [
+    {
+      "title": "RedLine Figure Drawing",
+      "when": "Wednesdays 6–8:30pm · $10",
+      "where": "RedLine, 2350 Arapahoe St",
+      "url": "https://www.redlineart.org/upcoming-events/figure-drawing-sessions"
+    },
+    {
+      "title": "CreativeMornings Denver",
+      "when": "Monthly Friday, 8am · free",
+      "where": "Rotating venue",
+      "url": "https://creativemornings.com/cities/den"
+    },
+    {
+      "title": "CreativeMornings Boulder",
+      "when": "1st Friday, morning · free",
+      "where": "Rotating venue, Boulder",
+      "url": "https://creativemornings.com/cities/bou"
+    },
+    {
+      "title": "Kegs With Legs",
+      "when": "Monthly Thursday, 5:30pm",
+      "where": "Ad Club CO member agencies",
+      "url": "https://adclubco.com/kegs-with-legs"
+    },
+    {
+      "title": "Anchor Point Creative Block",
+      "when": "Weekday mornings · free coworking",
+      "where": "Coffee shops around Denver",
+      "url": "https://anchorpoint.club/"
+    },
+    {
+      "title": "UX Over Dinner",
+      "when": "Monthly Thursday, 6pm",
+      "where": "Denver",
+      "url": "https://www.meetup.com/uxover/"
+    },
+    {
+      "title": "Creative Code Denver",
+      "when": "Monthly-ish demos + coworking",
+      "where": "The Company, LoHi",
+      "url": "https://www.meetup.com/creative-code-denver/"
+    },
+    {
+      "title": "Metro Denver Photo Walks",
+      "when": "Saturday walks + monthly critique",
+      "where": "Around the city",
+      "url": "https://www.meetup.com/metro-denver-photography-group/"
+    },
+    {
+      "title": "BMoCA Drawing Club",
+      "when": "3rd Friday, 5pm",
+      "where": "BMoCA, Boulder",
+      "url": "https://www.bmoca.org/events"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Ad Club Colorado",
+      "about": "Ad industry mixers, awards, Ad Day",
+      "url": "https://adclubco.com"
+    },
+    {
+      "title": "Anchor Point Creative Club",
+      "about": "Talks and coworking for creatives",
+      "url": "https://anchorpoint.club/"
+    },
+    {
+      "title": "Department of Creative Pursuits",
+      "about": "Studio + event space, Ballpark",
+      "url": "https://departmentdenver.com/events"
+    },
+    {
+      "title": "AIGA Colorado",
+      "about": "Design org, rebuilding in 2026",
+      "url": "https://colorado.aiga.org/events/"
+    },
+    {
+      "title": "One Club Denver",
+      "about": "Awards and Portfolio Night",
+      "url": "https://www.oneclub.org/chapters/-denver/-events"
+    },
+    {
+      "title": "Women In Design Denver",
+      "about": "Design community",
+      "url": "https://widdenver.org/"
+    },
+    {
+      "title": "WIFMCO",
+      "about": "Women in Film & Media Colorado",
+      "url": "https://www.wifmco.org/"
+    },
+    {
+      "title": "Denver Film",
+      "about": "Sie FilmCenter, festivals",
+      "url": "https://www.denverfilm.org/"
+    },
+    {
+      "title": "CPAC",
+      "about": "Photo gallery, talks, print shares",
+      "url": "https://cpacphoto.org/"
+    },
+    {
+      "title": "RiNo Art District",
+      "about": "Events, murals, CRUSH",
+      "url": "https://rinoartdistrict.org/visit/events-calendar"
+    },
+    {
+      "title": "40 West Arts",
+      "about": "Lakewood arts district",
+      "url": "https://40westarts.org/events/"
+    },
+    {
+      "title": "MCA Denver",
+      "about": "Contemporary art museum",
+      "url": "https://mcadenver.org/"
+    },
+    {
+      "title": "Clyfford Still Museum",
+      "about": "Talks, free days",
+      "url": "https://clyffordstillmuseum.org/events/"
+    },
+    {
+      "title": "Matter: Public Notice",
+      "about": "Biweekly creative newsletter",
+      "url": "https://morematter.com/"
+    },
+    {
+      "title": "Auditorium",
+      "about": "Music-business conference + meetups",
+      "url": "https://auditoriumco.info/"
+    },
+    {
+      "title": "COMBO",
+      "about": "Colorado Music Business Organization",
+      "url": "https://coloradomusic.org/"
+    },
+    {
+      "title": "Indie 102.3 Local 303",
+      "about": "Monthly musician meetup",
+      "url": "https://www.cpr.org/indie/local-303/"
+    },
+    {
+      "title": "AI Tinkerers Denver-Boulder",
+      "about": "Technical generative-AI demos (no feed)",
+      "url": "https://denver-boulder.aitinkerers.org/"
+    },
+    {
+      "title": "Denver AI Filmmakers (Meetup)",
+      "about": "AI filmmaking group",
+      "url": "https://www.meetup.com/find/us--co--denver/"
+    }
+  ]
+}

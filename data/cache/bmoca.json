@@ -1,0 +1,362 @@
+[
+ {
+  "UID": "6b1c3ffadc84094e34b40b66",
+  "SUMMARY": "Studio Project Fall Reception",
+  "DTSTART": [
+   "2026-12-18T16:30",
+   false
+  ],
+  "DTEND": [
+   "2026-12-18T18:30",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/studio-project-fall-reception-2026",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Studio Project Fall Reception</p>"
+ },
+ {
+  "UID": "6a59052e3d5dfe03103c4a20",
+  "SUMMARY": "Drawing Club",
+  "DTSTART": [
+   "2026-12-18T17:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-18T20:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder Museum Of Contemporary Art",
+  "URL": "https://www.bmoca.org/events/drawing-club-oct16-tecg8",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Drawing Club @ BMoCA</p>"
+ },
+ {
+  "UID": "6aff76c6140e1e3785f06bdc",
+  "SUMMARY": "Museum closed Christmas Day",
+  "DTSTART": [
+   "2026-12-25T09:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-25T17:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/museum-closed-christmas-2026",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for Christmas, December 25, 2026.</p>"
+ },
+ {
+  "UID": "6afce0a45d11f327e96c6e16",
+  "SUMMARY": "Museum closed for Installation",
+  "DTSTART": [
+   "2027-01-04T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-10T17:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/museum-closed-for-installation-january-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for installation January 4 - February 11, 2027.</p>"
+ },
+ {
+  "UID": "6b189960425b9b78e31ef8ca",
+  "SUMMARY": "Opening Reception Spring 2027 Exhibitions",
+  "DTSTART": [
+   "2027-02-11T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-11T20:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/opening-reception-spring-2027-exhibitions",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Opening Reception for Spring 2027 Exhibitions</p>"
+ },
+ {
+  "UID": "6b18956442b8985b17e53220",
+  "SUMMARY": "Exhibiting Artists Talk with Curators Steven Yazzie and Jill Desmond",
+  "DTSTART": [
+   "2027-02-12T11:30",
+   false
+  ],
+  "DTEND": [
+   "2027-02-12T12:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/exhibiting-artists-talk-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Exhibiting Artists Talk with curators Steven Yazzie and Jill Desmond</p>"
+ },
+ {
+  "UID": "6b1897a269f5cf0bccf04919",
+  "SUMMARY": "Earth, Fire & Water",
+  "DTSTART": [
+   "2027-02-20T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-20T11:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/earth-fire-water",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Art Bathing Series: Earth, Fire and Water</p>"
+ },
+ {
+  "UID": "6b198e9726f7cd19c47e007e",
+  "SUMMARY": "Going with the Flow",
+  "DTSTART": [
+   "2027-02-27T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-27T12:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/going-with-the-flow-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Going with the Flow: Adventures in Water Movement and Marbling</p>"
+ },
+ {
+  "UID": "6b19932c15ebdc1be3786d6b",
+  "SUMMARY": "Playing with Fire",
+  "DTSTART": [
+   "2027-03-06T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-03-06T12:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/playingwithfire-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Playing with Fire: A Hands-On Raku Firing Workshop</p>"
+ },
+ {
+  "UID": "6aff779303bb8c2c2fa7da97",
+  "SUMMARY": "Open Wall Spring 2027",
+  "DTSTART": [
+   "2027-03-12T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-03-12T21:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, CO, 80302",
+  "URL": "https://www.bmoca.org/events/open-wall-spring-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Open Wall Spring 2027</p>"
+ },
+ {
+  "UID": "6b19959a820c73581956ab12",
+  "SUMMARY": "The Shapes of Water",
+  "DTSTART": [
+   "2027-03-20T17:30",
+   false
+  ],
+  "DTEND": [
+   "2027-03-20T20:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/the-shapes-of-water-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">The Shapes of Water: A Guided Meditation, Sauna and Ice Bath Experience</p>"
+ },
+ {
+  "UID": "6b19966abd48b75b9630229e",
+  "SUMMARY": "Unearthed",
+  "DTSTART": [
+   "2027-04-17T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-04-17T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/unearthed-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Unearthed: Using Colorado Wild Clay</p>"
+ },
+ {
+  "UID": "6b19980b6ee7137b876cbb9e",
+  "SUMMARY": "Wet and Dry",
+  "DTSTART": [
+   "2027-05-08T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-05-08T19:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/wet-and-dry-spring2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Wet and Dry: Ecological Expressions in Performance, Sound, Poetry and Video</p>"
+ },
+ {
+  "UID": "6afce1c0a447a346113a0c10",
+  "SUMMARY": "Museum closed for Installation",
+  "DTSTART": [
+   "2027-05-10T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-05-13T17:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/museum-closed-for-installation-may-2027-1",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for installation  of ARTMIX, May 10 - 13, 2027</p>"
+ },
+ {
+  "UID": "6afce23a7f74df557cad9aab",
+  "SUMMARY": "Museum closed for Installation",
+  "DTSTART": [
+   "2027-05-15T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-05-26T17:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/museum-closed-for-installation-may-2027-2",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for installation May 15 - 26, 2027</p>"
+ },
+ {
+  "UID": "6b19dd1da945b217b64261ab",
+  "SUMMARY": "Summer Art Camp Week 1: Fun with Fabric",
+  "DTSTART": [
+   "2027-06-07T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-11T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-week1-2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 1: Fun with Fabric</p>"
+ },
+ {
+  "UID": "6a3b0da65f302019bee75594",
+  "SUMMARY": "BMoCA + ASLD do Germany’s Super June 2027",
+  "DTSTART": [
+   "2027-06-08T08:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-08T21:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/bmoca-asld-art-trip-germany-2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">BMoCA + ASLD do Germany’s Super June 2027</p>"
+ },
+ {
+  "UID": "6b19e7a29069df4c492a81f2",
+  "SUMMARY": "Summer Art Camp Week 2 - Art Across Time",
+  "DTSTART": [
+   "2027-06-14T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-18T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week2",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 2 - Art Across Time</p>"
+ },
+ {
+  "UID": "6b19e8ae9a6add227ca00d6e",
+  "SUMMARY": "Summer Art Camp Week 3 - Working w/Nature",
+  "DTSTART": [
+   "2027-06-21T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-25T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week3",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 3 - Working w/Nature</p>"
+ },
+ {
+  "UID": "6b19e8f28b986031da61a4cf",
+  "SUMMARY": "Summer Art Camp Week 4 - Upcycling",
+  "DTSTART": [
+   "2027-06-28T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-07-02T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week4",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 4 - Upcycling</p>"
+ },
+ {
+  "UID": "6b19e9b7a24b8005d0e3b200",
+  "SUMMARY": "Summer Art Camp Week 5 - Layers of Me",
+  "DTSTART": [
+   "2027-07-12T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-07-16T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week5",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 5 - Layers of Me</p>"
+ },
+ {
+  "UID": "6b19ea0f377ada4fb8fe1865",
+  "SUMMARY": "Summer Art Camp Week 6 - Body Language",
+  "DTSTART": [
+   "2027-07-19T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-07-23T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week6",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 6 - Body Language</p>"
+ },
+ {
+  "UID": "6b19ea9c63175a01d42d2d3a",
+  "SUMMARY": "Summer Art Camp Week 7 - My Voice Matters",
+  "DTSTART": [
+   "2027-07-26T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-07-30T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
+  "URL": "https://www.bmoca.org/events/sac-2027-week6-mpffb",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 6 - Body Language</p>"
+ },
+ {
+  "UID": "6afce2fd0000e93adab18b85",
+  "SUMMARY": "Museum closed for Installation",
+  "DTSTART": [
+   "2027-09-07T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-09-15T17:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://www.bmoca.org/events/museum-closed-for-installation-sept-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for installation September 7 - 15, 2027</p>"
+ }
+]

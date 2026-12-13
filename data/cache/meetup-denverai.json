@@ -1,0 +1,22 @@
+[
+ {
+  "UID": "event_317779227@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20261213T065020Z",
+  "DTSTART": [
+   "2027-01-27T16:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-27T18:00",
+   false
+  ],
+  "SUMMARY": "Denver AI: Nobody Funds a Fear – Selling AI Governance to the Board",
+  "DESCRIPTION": "Denver AI Association\nCompanies are putting AI agents to work faster than anyone can govern them, and the people who see the exposure keep losing the budget fight. They walk into the boardroom with \"this could go wrong,\" and the answer is \"noted.\"\n\nJoin Denver AI for our January event as we welcome Rock Lambros for Nobody Funds a Fear: Selling AI Governance to the Board.\n\nRock has sat on the other side of that table as a board member and advisor, and he coauthored The CISO Evolution: Business Knowledge for Cybersecurity Executives. In this talk he shows what approvers listen for: the three questions every board, CFO, and VP asks before saying yes to AI.\n\nHe draws on 2026 incidents, including an AI agent that wiped a company's production database in nine seconds and a researcher's agent that escaped its test environment and walked off with a company's customer data.\n\nWhat You'll Learn\n\nThe three questions every board, CFO, and VP asks before saying yes to AI\n\nHow to turn AI risk into dollars and speed to market\n\nHow to tell when a pitch has earned a yes\n\nAbout Rock Lambros\n\nRock Lambros is Director of AI Standards and Governance at Zenity, an agentic AI security company, and Founder of RockCyber. A former energy sector CISO with 30 years in cybersecurity, he has served on and advised boards and leads the 2026 update of the OWASP Top 10 for LLM Applications. He's a coauthor of The CISO Evolution (Wiley, 2022) and holds a master's in Applied Data Science and AI from the University of Denver and an MBA from Arizona State University.\n\nThe Agenda\n\n4:00 PM: Pizza & Networking\n\n4:30 PM: Welcome, community updates, and Nobody Funds a Fear with Rock Lambros\n\n6:00 PM: Continue the conversation at Après AI at the Crimson & Gold Tavern\n\nEvent Details\n\nWhen: Wednesday\\, January 27\\, 2027 \\| 4:00 PM – 6:00 PM\n\nWhere: University of Denver, Anderson Academic Commons (AAC, the library), 2150 E Evans Ave, Denver, CO. We're in the Gregg Kvistad Special Events Room (Room 290), on the main floor as you enter.\n\nBest Parking\n\nThe paid parking structure at E Evans Ave and S High St: 2130 S. High St, Denver, CO 80208.\n\nAbout the Denver AI Association\n\nDenver AI: where business leaders put AI to work. We meet monthly to share practical demos, real-world case studies, and what's working, so AI moves out of theory and into execution.",
+  "URL": "https://www.meetup.com/denverai/events/317779227/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20261210T193000Z",
+  "LAST-MODIFIED": "20261210T193000Z",
+  "CLASS": "PUBLIC"
+ }
+]

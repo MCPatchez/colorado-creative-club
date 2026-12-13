@@ -1,0 +1,24 @@
+[
+ {
+  "UID": "2026/12/13/bug-mas-holiday-open-house-tickets",
+  "SUMMARY": "Bug-mas Holiday Open House",
+  "DTSTART": [
+   "2026-12-13T18:00",
+   false
+  ],
+  "LOCATION": "The Bug Theatre, 3654 Navajo St, Denver",
+  "URL": "https://do303.com/events/2026/12/13/bug-mas-holiday-open-house-tickets",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "2026/12/17/the-emerging-filmmaker-s-project-tickets",
+  "SUMMARY": "The Emerging Filmmaker's Project",
+  "DTSTART": [
+   "2026-12-17T19:00",
+   false
+  ],
+  "LOCATION": "The Bug Theatre, 3654 Navajo St, Denver",
+  "URL": "https://do303.com/events/2026/12/17/the-emerging-filmmaker-s-project-tickets",
+  "DESCRIPTION": ""
+ }
+]

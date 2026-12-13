@@ -1,0 +1,92 @@
+[
+ {
+  "UID": "6a79f831e66bd6264fa90dc3",
+  "SUMMARY": "Sundance Winter Smoozer",
+  "DTSTART": [
+   "2027-01-21T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-21T21:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/1/21/kegs-with-legs-sundance",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6a79f874c4ddbb5634f24f94",
+  "SUMMARY": "Fling: Speed Networking",
+  "DTSTART": [
+   "2027-01-28T17:30",
+   false
+  ],
+  "DTEND": [
+   "2027-01-28T19:30",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/1/28/fling-speed-networking",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6a79f9096845595f79ce97c7",
+  "SUMMARY": "The Fifty Celebration",
+  "DTSTART": [
+   "2027-02-18T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-18T21:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/2/18/the-fifty-awards",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6a79fb1ccc5b0e57bdc5f75f",
+  "SUMMARY": "Ski Day",
+  "DTSTART": [
+   "2027-03-12T08:30",
+   false
+  ],
+  "DTEND": [
+   "2027-03-12T14:30",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/3/5/ski-day",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6a79fc29b2cb22524620dd24",
+  "SUMMARY": "Juice Art Show",
+  "DTSTART": [
+   "2027-05-06T17:30",
+   false
+  ],
+  "DTEND": [
+   "2027-05-06T20:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/5/6/juice-art-show",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b1039edb3c8ef42f0287b67",
+  "SUMMARY": "Colorado Ad Day",
+  "DTSTART": [
+   "2027-06-10T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-10T16:00",
+   false
+  ],
+  "LOCATION": "",
+  "URL": "https://adclubco.com/new-events/2027/6/10/colorado-ad-day",
+  "DESCRIPTION": ""
+ }
+]
