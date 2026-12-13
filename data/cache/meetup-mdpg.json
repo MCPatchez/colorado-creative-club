@@ -2,7 +2,7 @@
  {
   "UID": "event_317446269@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261213T070327Z",
+  "DTSTAMP": "20261213T071627Z",
   "DTSTART": [
    "2026-12-19T17:30",
    false
@@ -22,7 +22,7 @@
  {
   "UID": "event_317743049@meetup.com",
   "SEQUENCE": "1",
-  "DTSTAMP": "20261213T070327Z",
+  "DTSTAMP": "20261213T071627Z",
   "DTSTART": [
    "2027-01-07T11:00",
    false
