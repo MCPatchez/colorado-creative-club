@@ -407,7 +407,15 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     $("#copyBtn").addEventListener("click", () => {
       const input = $("#feedUrl"), btn = $("#copyBtn");
       const done = () => { btn.textContent = "Copied"; btn.classList.add("done"); setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1600); };
-      try { navigator.clipboard.writeText(input.value).then(done, () => input.select()); } catch (e) { input.select(); }
+      // navigator.clipboard only exists on https pages, so fall back to selecting and copying the field.
+      const fallback = () => {
+        input.focus(); input.select(); input.setSelectionRange(0, input.value.length);
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        if (ok) done(); else { btn.textContent = "Press ⌘C"; setTimeout(() => { btn.textContent = "Copy"; }, 2500); }
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(input.value).then(done, fallback);
+      else fallback();
     });
   }
 
