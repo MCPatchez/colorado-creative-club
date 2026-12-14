@@ -30,36 +30,6 @@
   "DESCRIPTION": ""
  },
  {
-  "UID": "6b049839bf7a0a5b07f35ef7",
-  "SUMMARY": "Holding as Ceremony at D'art Gallery",
-  "DTSTART": [
-   "2026-11-19T12:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-13T16:00",
-   false
-  ],
-  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
-  "URL": "https://denversartdistrict.org/events/2026/11/19/holding-as-ceremony-at-dart-gallery",
-  "DESCRIPTION": ""
- },
- {
-  "UID": "6b0494d4e229653969312a71",
-  "SUMMARY": "Chaos/Order at Sync Gallery",
-  "DTSTART": [
-   "2026-11-19T12:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-13T16:00",
-   false
-  ],
-  "LOCATION": "Sync Gallery, 931 Santa Fe Drive, Denver, CO, 80204",
-  "URL": "https://denversartdistrict.org/events/2026/11/19/chaosorder-at-sync-gallery",
-  "DESCRIPTION": ""
- },
- {
   "UID": "6b04960eaa907c56707df1cf",
   "SUMMARY": "39th Annual Holiday Exhibition at Artists on Santa Fe Gallery",
   "DTSTART": [
