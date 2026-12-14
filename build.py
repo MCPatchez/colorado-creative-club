@@ -36,7 +36,7 @@ TZ = "America/Denver"
 DENVER = ZoneInfo(TZ)
 NAME = "Colorado Creative Club"
 SHORT_NAME = "Colorado Creative Club"
-ENTRY_PREFIX = "[CCC] "  # put on every subscribed entry so it is clear which calendar it came from
+ENTRY_PREFIX = "(CCC)* "  # put on every subscribed entry so it is clear which calendar it came from
 
 CATEGORIES = {
     "ad": "Advertising & agencies",
