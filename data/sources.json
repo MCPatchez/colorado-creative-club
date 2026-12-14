@@ -101,8 +101,8 @@
       "category": "film",
       "venue": "Sie FilmCenter, 2510 E Colfax Ave, Denver",
       "pages": 4,
-      "keep": "35 ?mm|70 ?mm|16 ?mm|q ?& ?a|in person|premiere|filmmaker|director|concert film|live score|panel|in conversation|talkback|special (screening|event|engagement)|one night",
-      "_note": "Denver Film's real schedule is on Eventive, which blocks automated reads, so this reads Do303's listings for the Sie and keeps only special screenings (film format, guests, premieres). Regular first-run films and the Sie/Saw repertory series stay out."
+      "keep": "q ?& ?a|in person|premiere|filmmaker|director|panel|in conversation|talkback",
+      "_note": "Denver Film's real schedule is on Eventive, which blocks automated reads, so this reads Do303's listings for the Sie and keeps only screenings with filmmakers or talks (Q&A, in person, panels, premieres); film-format and concert-film screenings are just movies, so they stay out. Regular first-run films and the Sie/Saw repertory series stay out."
     },
     {
       "id": "do303-bug",
