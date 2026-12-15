@@ -1,4 +1,4 @@
-<title>Colorado Creative Club</title>
+<title>(CCC)* Colorado Creative Club</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Creative networking events around Denver: agency mixers, design meetups, talks, openings and film festivals, in one calendar you can subscribe to.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,26 +52,59 @@ button { font: inherit; color: inherit; }
 .top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: rgba(234,232,226,.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 11px; color: var(--fg-3); white-space: nowrap; }
-.brand .mark { color: var(--green); font-size: 14px; }
+/* The dot is drawn in CSS (a ring with a centre) so it sits exactly on the text's middle; the old ◉ character rode high */
+.brand .mark { color: var(--green); width: 11px; height: 11px; flex: none; border-radius: 50%; box-sizing: border-box; border: 1.5px solid currentColor; background: radial-gradient(circle, currentColor 0 1.5px, transparent 2px); position: relative; }
+/* Radar: a sweep turns inside the ring, and a faint ping rings out once per turn */
+.brand .mark::before, .brand .mark::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+.brand .mark::after { inset: 0; background: conic-gradient(from 0deg, transparent 0 250deg, currentColor 360deg); opacity: .55; animation: radar-sweep 2.4s linear infinite; }
+.brand .mark::before { inset: -1.5px; border: 1px solid currentColor; opacity: 0; animation: radar-ping 2.4s ease-out infinite; }
+@keyframes radar-sweep { to { transform: rotate(1turn); } }
+@keyframes radar-ping { 0% { transform: scale(1); opacity: .6; } 70%, 100% { transform: scale(2.1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .brand .mark::before, .brand .mark::after { animation: none; } }
 .brand .alt { color: var(--fg-3); font-family: var(--mono); font-weight: 400; font-size: 11px; }
+.brand .ccc { color: var(--green); }
 .sub-btn { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--panel); font-size: 12px; font-weight: 500; cursor: pointer; white-space: nowrap; }
 .sub-btn:hover, .sub-btn:focus-visible { border-color: var(--green); background: var(--green); color: #fff; }
 .sub-btn:hover .ic, .sub-btn:focus-visible .ic { color: #fff; }
 .sub-btn .ic { color: var(--green); }
+.top-actions { display: flex; align-items: center; gap: 6px; }
+.sub-btn.ghost { background: none; border-color: transparent; color: var(--fg-2); }
+.sub-btn.ghost:hover, .sub-btn.ghost:focus-visible { background: none; border-color: var(--line-2); color: var(--fg); }
+@media (max-width: 440px) { .sub-btn.ghost { padding: 0 8px; } }
 
 /* Intro */
 .intro { padding-block: 48px 28px; }
 .intro h1 { font-family: var(--serif); font-size: clamp(50px, 10vw, 100px); font-weight: 400; letter-spacing: -.02em; line-height: .95; margin: 0 0 2px -.07em; text-wrap: balance; }
 .intro h1 b { font-weight: 400; font-style: italic; color: var(--green); }
 .intro h1 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; font-size: .3em; position: relative; top: -1.77em;  /* glyph top meets the cap height */ margin-left: .06em; line-height: 0; }
-/* The subheader wraps to the title's width */
-.title-block { width: fit-content; max-width: 100%; }
-.title-block h2 { width: 0; min-width: 100%; }
-.title-block h2.fit { white-space: nowrap; width: max-content; min-width: 0; }
-.intro h2 { font-size: 17px; font-weight: 500; color: var(--fg); letter-spacing: -.015em; margin: 0 0 6px; }
-.intro h2 .note { font-size: .72em; font-weight: 400; color: var(--fg-2, var(--fg)); letter-spacing: 0; }
+/* Logo intro. In .logo state only the C's, the parentheses and the asterisk show. */
+.intro h1 .paren { display: none; }
+.intro h1.logo .paren, .intro h1.opening .paren { display: inline-block; overflow: hidden; vertical-align: top; transition: width .55s cubic-bezier(.65,0,.35,1) .25s, opacity .4s ease .25s; }
+.intro h1.logo .rest, .intro h1.opening .rest { display: inline-block; overflow: hidden; white-space: pre; vertical-align: top; width: 0; transition: width 1s cubic-bezier(.65,0,.35,1); }
+.intro h1.opening .paren { opacity: 0; }
+/* The middle C is upright in the logo, then leans into italic as the title opens:
+   an upright copy sits over the italic C, leans over, then swaps to the italic one. */
+/* "(*not actually a club)" waits for the title to finish opening, then fades on */
+.intro h2 .note { transition: opacity .6s ease; }
+.intro h1.logo ~ .sub-block .note { opacity: 0; }
+.intro h1 .mc { position: relative; }
+/* During the intro the real C is a spacer and two copies sit on top of it in the same box:
+   an upright one and an italic one. Both lean together, pivoting on the baseline, while they
+   cross-fade, so the C reads as one letter tipping into italic. --mc-base, --mc-dx and
+   --mc-tilt are measured by the script at the end of the page. */
+.intro h1 .mc-up, .intro h1 .mc-it { display: none; }
+.intro h1.logo .mc { color: transparent; }
+.intro h1.logo .mc-up, .intro h1.logo .mc-it { display: inline; position: absolute; left: 0; top: 0; line-height: normal; color: var(--green); transform-origin: 0 var(--mc-base, 80%); transition: transform .8s cubic-bezier(.45,0,.25,1), opacity .8s cubic-bezier(.45,0,.55,1); }
+.intro h1.logo .mc-up { font-style: normal; }
+.intro h1.logo .mc-it { font-style: italic; opacity: 0; transform: translateX(var(--mc-dx, 0px)) skewX(var(--mc-tilt, 12deg)); }
+.intro h1.opening .mc-up { opacity: 0; transform: translateX(calc(-1 * var(--mc-dx, 0px))) skewX(calc(-1 * var(--mc-tilt, 12deg))); }
+.intro h1.opening .mc-it { opacity: 1; transform: none; }
+.intro h2 { font-size: 17px; font-weight: 500; color: var(--fg); letter-spacing: -.015em; margin: -10px 0 6px; }
+.intro h2 .note { display: block; text-align: right; max-width: 100%; font-size: .72em; font-weight: 400; color: var(--fg-2, var(--fg)); letter-spacing: 0; }
 .intro h2 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; }
 .intro p { color: var(--fg-3); margin: 0; max-width: 60ch; font-size: 12px; }
+/* The paragraph runs as wide as the full title (set by the script at the end of the page) */
+.sub-block p { max-width: 100%; }
 .intro .count { color: var(--green); font-family: var(--mono); }
 
 /* Filters */
@@ -169,6 +202,19 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
 .copy { height: 32px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--raise); font-size: 12px; cursor: pointer; }
 .copy:hover, .copy.done { color: var(--green); border-color: var(--green); }
 .note { font-size: 11px; color: var(--fg-3); margin: 0; }
+
+/* Suggest-a-group dialog */
+.sug-form { display: grid; gap: 12px; }
+.sug-form label { display: grid; gap: 5px; font-size: 11px; color: var(--fg-3); }
+.sug-form label b { font-weight: 500; color: var(--fg-2); }
+.sug-form input, .sug-form textarea { width: 100%; box-sizing: border-box; padding: 7px 9px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--bg); color: var(--fg); font: 13px var(--sans); }
+.sug-form textarea { min-height: 72px; resize: vertical; }
+.sug-form input:focus, .sug-form textarea:focus { outline: none; border-color: var(--green); }
+.sug-form .hp { display: none; }
+.sug-send { justify-self: start; height: 32px; padding: 0 14px; border-radius: 6px; border: 1px solid var(--green); background: var(--green); color: #fff; font-size: 12px; font-weight: 500; cursor: pointer; }
+.sug-send:disabled { opacity: .5; cursor: default; }
+.sug-msg { font-size: 12px; margin: 0; color: var(--fg-2); }
+.sug-msg.err { color: #b3261e; }
 .note.preview { color: var(--green); }
 
 @media (max-width: 520px) {
@@ -184,18 +230,27 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#" aria-label="Colorado Creative Club, top of page"><span class="mark">◉</span><span class="alt">Denver · design / ads / art / film / music</span></a>
+    <a class="brand" href="#" aria-label="Colorado Creative Club, top of page"><span class="mark" aria-hidden="true"></span><span class="alt"><span class="ccc">(CCC)*</span> Denver · design / ads / art / film / music</span></a>
+    <div class="top-actions">
+    <button class="sub-btn ghost" id="sugOpen" type="button" aria-haspopup="dialog">Suggest a group</button>
     <button class="sub-btn" id="subOpen" type="button" aria-haspopup="dialog"><span class="ic">＋</span>Subscribe to Cal</button>
+    </div>
   </div>
 </header>
 
 <div class="wrap">
   <section class="intro">
     <div class="title-block">
-    <h1>Colorado <b>Creative</b> Club<span class="ast" aria-hidden="true">*</span></h1>
-    <h2><span class="note">[<span class="ast">*</span> not actually a club ]</span><br>Just a calendar of creative networking events in Denver and the Front Range.</h2>
-    </div>
+    <h1 aria-label="Colorado Creative Club"><span class="paren" aria-hidden="true">(</span>C<span class="rest">olorado </span><b><span class="mc">C<span class="mc-up" aria-hidden="true">C</span><span class="mc-it" aria-hidden="true">C</span></span><span class="rest">reative </span></b>C<span class="rest">lub</span><span class="paren" aria-hidden="true">)</span><span class="ast" aria-hidden="true">*</span></h1>
+    <script>
+    // Logo intro: the page opens on (CCC)*, then the words slide open into the full title.
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.currentScript.previousElementSibling.classList.add("logo");
+    </script>
+    <div class="sub-block">
+    <h2><span class="note">(<span class="ast">*</span>not actually a club)</span>Creative networking events in Denver and the Front Range</h2>
     <p id="lede">Agency happy hours, design meetups, creative talks and industry nights in one list. Subscribe and they show up in your own calendar.</p>
+    </div>
+    </div>
   </section>
 
   <nav class="filters" aria-label="Filter events">
@@ -245,6 +300,25 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
       </div>
     </div>
     <p class="note" id="subNote">Paste it into any calendar's “subscribe by URL” option.</p>
+  </div>
+</dialog>
+
+<dialog id="sugDlg" aria-labelledby="sugTitle">
+  <div class="dlg-head">
+    <h2 id="sugTitle">Suggest a group</h2>
+    <button class="x" id="sugClose" type="button" aria-label="Close">✕</button>
+  </div>
+  <div class="dlg-body">
+    <p>Know an org, meetup, venue or calendar that should be on here? Send it over. Suggestions come straight to me, not to the public site.</p>
+    <form class="sug-form" id="sugForm">
+      <label><b>Group or organization</b><input name="group" required maxlength="200" placeholder="e.g. Denver Type Club"></label>
+      <label><b>Link</b><input name="link" maxlength="500" placeholder="Website, Instagram, Meetup or calendar link"></label>
+      <label><b>What kind of events?</b><textarea name="details" maxlength="2000" placeholder="Monthly mixers, talks, screenings…"></textarea></label>
+      <label><b>Your email</b> (optional, in case I have questions)<input name="email" type="email" maxlength="200"></label>
+      <input class="hp" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="sug-send" type="submit">Send suggestion</button>
+      <p class="sug-msg" id="sugMsg" role="status"></p>
+    </form>
   </div>
 </dialog>
 
@@ -414,6 +488,34 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     $("#subOpen").addEventListener("click", () => { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); });
     $("#subClose").addEventListener("click", () => dlg.close());
     dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+
+    // Suggest a group: posts to Web3Forms, which emails it privately. The access key only lets
+    // the form send to its owner's inbox, so it is safe in the page; the email address never appears here.
+    const SUGGEST_KEY = "057b64af-b256-4fa5-a8db-f512f22cbd6e";
+    const sug = $("#sugDlg"), form = $("#sugForm"), msg = $("#sugMsg");
+    $("#sugOpen").addEventListener("click", () => { if (sug.showModal) sug.showModal(); else sug.setAttribute("open", ""); });
+    $("#sugClose").addEventListener("click", () => sug.close());
+    sug.addEventListener("click", (ev) => { if (ev.target === sug) sug.close(); });
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const d = Object.fromEntries(new FormData(form));
+      if (d.botcheck) return;
+      const send = form.querySelector(".sug-send");
+      msg.className = "sug-msg"; msg.textContent = "Sending…"; send.disabled = true;
+      try {
+        if (!SUGGEST_KEY) throw new Error("not set up");
+        const r = await fetch("https://api.web3forms.com/submit", {
+          method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ access_key: SUGGEST_KEY, subject: "CCC suggestion: " + d.group, from_name: "Colorado Creative Club",
+            "Group": d.group, "Link": d.link || "—", "Events": d.details || "—", "Their email": d.email || "—", replyto: d.email || undefined }),
+        });
+        const j = await r.json();
+        if (!j.success) throw new Error(j.message || "failed");
+        form.reset(); msg.textContent = "Thanks! Your suggestion was sent.";
+      } catch (e) {
+        msg.className = "sug-msg err"; msg.textContent = "Sorry, that didn't send. Please try again in a bit.";
+      } finally { send.disabled = false; }
+    });
     $("#copyBtn").addEventListener("click", () => {
       const input = $("#feedUrl"), btn = $("#copyBtn");
       const done = () => { btn.textContent = "Copied"; btn.classList.add("done"); setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1600); };
@@ -463,21 +565,70 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     .catch(() => { $("#list").innerHTML = `<div class="empty">The event list didn't load. Run python3 build.py, then reload.</div>`; });
 })();
 
-// Size the subheader so it runs exactly the title's width on one line.
-// On narrow screens, where that would be too small to read, it wraps at its normal size.
+
+// Logo intro, part two: hold on (CCC)*, then open each word to its full width.
 (() => {
-  const h1 = document.querySelector(".intro h1"), h2 = document.querySelector(".title-block h2");
-  if (!h1 || !h2) return;
+  const h1 = document.querySelector(".intro h1.logo");
+  if (!h1) return;
+  const rests = [...h1.querySelectorAll(".rest")], parens = [...h1.querySelectorAll(".paren")];
+  const widthOf = el => el.scrollWidth;  // includes the trailing space after each word
+  // Measure the two C's so the upright and italic copies pivot on the same baseline and stay centred on each other.
+  const tilt = 12;  // Instrument Serif's italic angle, roughly
   const fit = () => {
-    h2.style.fontSize = ""; h2.classList.remove("fit");
-    const base = parseFloat(getComputedStyle(h2).fontSize);
-    h2.classList.add("fit");
-    const r = document.createRange(); r.selectNodeContents(h1);  // the title text itself, not its box
-    const size = base * r.getBoundingClientRect().width / h2.scrollWidth;
-    if (size >= 11) h2.style.fontSize = size.toFixed(2) + "px"; else h2.classList.remove("fit");
+    const cs = getComputedStyle(h1), ctx = document.createElement("canvas").getContext("2d");
+    const font = s => `${s} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    ctx.font = font("normal"); const up = ctx.measureText("C");
+    ctx.font = font("italic"); const it = ctx.measureText("C");
+    const mid = m => (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2;
+    const lean = Math.tan(tilt * Math.PI / 180) * it.actualBoundingBoxAscent / 2;  // how far the italic's middle sits right of its foot
+    h1.style.setProperty("--mc-base", up.fontBoundingBoxAscent + "px");
+    h1.style.setProperty("--mc-dx", (mid(up) - (mid(it) - lean)).toFixed(2) + "px");
+    h1.style.setProperty("--mc-tilt", tilt + "deg");
   };
   fit();
-  document.fonts.ready.then(fit);
-  addEventListener("resize", fit);
+  const open = () => {
+    parens.forEach(p => p.style.width = widthOf(p) + "px");
+    const targets = rests.map(widthOf);
+    h1.classList.add("opening");
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      rests.forEach((r, i) => r.style.width = targets[i] + "px");
+      parens.forEach(p => p.style.width = "0px");
+    }));
+    setTimeout(() => {  // hand back to normal text so the title wraps on phones
+      h1.classList.remove("logo", "opening");
+      [...rests, ...parens].forEach(el => el.style.width = "");
+    }, 1150);
+  };
+  document.fonts.ready.then(() => { fit(); setTimeout(open, 2000); });
+})();
+
+// Make the paragraph under the subheader, and the right-aligned note, exactly as wide as the full title.
+// Measured with the logo intro switched off, so it never reflows during the animation.
+(() => {
+  const h1 = document.querySelector(".intro h1"), p = document.querySelector("#lede"), note = document.querySelector(".intro h2 .note");
+  if (!h1 || !p) return;
+  const size = () => {
+    const logo = h1.classList.contains("logo"), opening = h1.classList.contains("opening");
+    const held = [...h1.querySelectorAll(".rest, .paren")].map(el => [el, el.style.width]);
+    h1.classList.remove("logo", "opening"); held.forEach(([el]) => el.style.width = "");
+    const r = document.createRange(); r.selectNodeContents(h1);
+    const w = Math.ceil(r.getBoundingClientRect().width) + "px";
+    p.style.width = w;
+    if (note) {  // the note ends where "Club" ends, not at the asterisk
+      const lub = [...h1.querySelectorAll(".rest")].pop(), r2 = document.createRange();
+      r2.setStart(h1, 0); r2.setEnd(lub, lub.childNodes.length);
+      // measure the empty space the font leaves after the b's ink, so the note lines up with the ink itself
+      const cs = getComputedStyle(h1), ctx = document.createElement("canvas").getContext("2d");
+      ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      const m = ctx.measureText("b"), bearing = m.width - m.actualBoundingBoxRight;
+      const inkRight = r2.getBoundingClientRect().right - (parseFloat(cs.letterSpacing) || 0) - bearing;  // undo the title's tight letter spacing
+      note.style.width = (inkRight - note.parentElement.getBoundingClientRect().left) + "px";  // the title is nudged left; the note's box isn't
+    }
+    if (logo) h1.classList.add("logo"); if (opening) h1.classList.add("opening");
+    held.forEach(([el, w]) => el.style.width = w);
+  };
+  size();
+  document.fonts.ready.then(size);
+  addEventListener("resize", size);
 })();
 </script>
