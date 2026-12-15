@@ -1,5 +1,21 @@
 [
  {
+  "UID": "78e48438-4d24-4440-abdf-036c41ae0079",
+  "SUMMARY": "Star Trek Meetup with Denver Ten Forward",
+  "DTSTART": [
+   "2026-12-16T18:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-16T21:00",
+   false
+  ],
+  "LOCATION": "Fiction Beer Company, 7101 E Colfax Ave, Denver",
+  "URL": "https://fictionbeer.com/events/2026/12/16/star-trek-meetup-with-denver-ten-forward",
+  "DESCRIPTION": "https://www.facebook.com/events/1186853307117920 https://www.facebook.com/events/1186853307117920 https://www.facebook.com/events/1186853307117920 We're excited to welcome local meetup group Denver Ten Forward back into our taproom! If you're a Trekkie, swing by on December 16th for a beer and to chat about all things Star Trek with fellow fans. Go to the Facebook Event",
+  "CATEGORY": "meetups"
+ },
+ {
   "UID": "173dd269-4021-422a-a03f-88d723cd54f4",
   "SUMMARY": "\"Saturnalia\" Short Film Block",
   "DTSTART": [
