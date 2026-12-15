@@ -71,10 +71,10 @@ button { font: inherit; color: inherit; }
 .sub-btn .arrow { font-family: var(--sans); font-size: 13px; line-height: 1; }  /* the mono arrow is tiny */
 
 /* Intro */
-.intro { padding-block: 48px 28px; }
+.intro { padding-block: 30px 28px; }
 .intro h1 { font-family: var(--serif); font-size: clamp(50px, 10vw, 100px); font-weight: 400; letter-spacing: -.02em; line-height: .95; margin: 0 0 2px -.07em; text-wrap: balance; }
 .intro h1 b { font-weight: 400; font-style: italic; color: var(--green); }
-.intro h1 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; font-size: .3em; position: relative; top: -1.77em;  /* glyph top meets the cap height */ margin-left: .06em; line-height: 0; }
+.intro h1 .ast { font-family: "Sedan SC", var(--serif); font-weight: 400; font-size: .24em; position: relative; top: -2.37em;  /* glyph top meets the cap height */ margin-left: .06em; line-height: 0; }
 /* Logo intro. In .logo state only the C's, the parentheses and the asterisk show. */
 .intro h1 .paren { display: none; }
 .intro h1.logo .paren, .intro h1.opening .paren { display: inline-block; overflow: hidden; vertical-align: top; transition: width .55s cubic-bezier(.65,0,.35,1) .25s, opacity .4s ease .25s; }
@@ -216,7 +216,7 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
 .note.preview { color: var(--green); }
 
 @media (max-width: 520px) {
-  .intro { padding-block: 28px 20px; }
+  .intro { padding-block: 18px 20px; }
   .intro h2 { font-size: 14px; }
   .ev { grid-template-columns: 58px minmax(0, 1fr); gap: 12px; }
   .date .d { font-size: 34px; }
@@ -597,7 +597,7 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
       [...rests, ...parens].forEach(el => el.style.width = "");
     }, 1150);
   };
-  document.fonts.ready.then(() => { fit(); setTimeout(open, 2000); });
+  document.fonts.ready.then(() => { fit(); setTimeout(open, 1500); });
 })();
 
 // Make the paragraph under the subheader, and the right-aligned note, exactly as wide as the full title.
