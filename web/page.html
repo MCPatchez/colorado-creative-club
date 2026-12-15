@@ -1,6 +1,14 @@
 <title>(CCC)* Colorado Creative Club</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Creative networking events around Denver: agency mixers, design meetups, talks, openings and film festivals, in one calendar you can subscribe to.">
+<script>
+// Intro: everything but the logo starts hidden, then fades on once the title has opened.
+// The 6 s timer is a safety net so the page can never stay hidden.
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("intro-wait");
+  setTimeout(() => document.documentElement.classList.remove("intro-wait"), 6000);
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
@@ -85,6 +93,10 @@ button { font: inherit; color: inherit; }
 /* "(*not actually a club)" waits for the title to finish opening, then fades on */
 .intro h2 .note { transition: opacity .6s ease; }
 .intro h1.logo ~ .sub-block .note { opacity: 0; }
+/* The rest of the page fades on after the logo opens, one block slightly after another */
+.intro h1.opening { transition: transform 1s cubic-bezier(.65,0,.35,1); }  /* only slide once it opens, never while being centred */
+.reveal { transition: opacity .7s ease calc(var(--i, 0) * 90ms); }
+html.intro-wait .reveal { opacity: 0; transition: none; }
 .intro h1 .mc { position: relative; }
 /* During the intro the real C is a spacer and two copies sit on top of it in the same box:
    an upright one and an italic one. Both lean together, pivoting on the baseline, while they
@@ -226,7 +238,7 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
 @media (prefers-reduced-motion: reduce) { .toggle input, .toggle input::after { transition: none; } }
 </style>
 
-<header class="top">
+<header class="top reveal" style="--i:0">
   <div class="wrap">
     <a class="brand" href="#" aria-label="Colorado Creative Club, top of page"><span class="mark" aria-hidden="true"></span><span class="alt"><span class="ccc">(CCC)*</span> Denver · design / ads / art / film / music</span></a>
     <div class="top-actions">
@@ -242,16 +254,29 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     <h1 aria-label="Colorado Creative Club"><span class="paren" aria-hidden="true">(</span>C<span class="rest">olorado </span><b><span class="mc">C<span class="mc-up" aria-hidden="true">C</span><span class="mc-it" aria-hidden="true">C</span></span><span class="rest">reative </span></b>C<span class="rest">lub</span><span class="paren" aria-hidden="true">)</span><span class="ast" aria-hidden="true">*</span></h1>
     <script>
     // Logo intro: the page opens on (CCC)*, then the words slide open into the full title.
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.currentScript.previousElementSibling.classList.add("logo");
+    // The logo starts centred on the page, then slides left into place as the words open.
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const h = document.currentScript.previousElementSibling;
+      h.classList.add("logo");
+      h.centre = () => {
+        if (!h.classList.contains("logo") || h.classList.contains("opening")) return;
+        h.style.transform = "";
+        // visible edges: the opening parenthesis and the asterisk (the hidden words would skew a text measure)
+        const left = h.querySelector(".paren").getBoundingClientRect().left, right = h.querySelector(".ast").getBoundingClientRect().right;
+        h.style.transform = `translateX(${(innerWidth / 2 - (left + right) / 2).toFixed(1)}px)`;
+      };
+      h.centre();
+      addEventListener("resize", h.centre);
+    }
     </script>
     <div class="sub-block">
-    <h2><span class="note">(<span class="ast">*</span>not actually a club)</span>Creative networking events in Denver and the Front Range</h2>
-    <p id="lede">Agency happy hours, design meetups, creative talks and industry nights in one list. Subscribe and they show up in your own calendar.</p>
+    <h2><span class="note">(<span class="ast">*</span>not actually a club)</span><span class="reveal" style="--i:1">Creative networking events in Denver and the Front Range</span></h2>
+    <p id="lede" class="reveal" style="--i:2">Agency happy hours, design meetups, creative talks and industry nights in one list. Subscribe and they show up in your own calendar.</p>
     </div>
     </div>
   </section>
 
-  <nav class="filters" aria-label="Filter events">
+  <nav class="filters reveal" style="--i:3" aria-label="Filter events">
     <div class="tabs" id="tabs" role="group" aria-label="Category"></div>
     <div class="tools">
       <label class="toggle"><input type="checkbox" id="confirmedOnly"> Confirmed</label>
@@ -260,12 +285,12 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     </div>
   </nav>
 
-  <div class="main">
+  <div class="main reveal" style="--i:4">
     <main id="list" aria-live="polite"><div class="empty">Loading…</div></main>
   </div>
 </div>
 
-<footer>
+<footer class="reveal" style="--i:5">
   <div class="wrap">
     <span id="updated">Updated —</span>
     <span>Missing something? Add it to data/curated.json</span>
@@ -590,14 +615,16 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     h1.classList.add("opening");
     requestAnimationFrame(() => requestAnimationFrame(() => {
       rests.forEach((r, i) => r.style.width = targets[i] + "px");
+      h1.style.transform = "";  // slide from the centre to its home on the left
       parens.forEach(p => p.style.width = "0px");
     }));
     setTimeout(() => {  // hand back to normal text so the title wraps on phones
       h1.classList.remove("logo", "opening");
+      document.documentElement.classList.remove("intro-wait");
       [...rests, ...parens].forEach(el => el.style.width = "");
     }, 1150);
   };
-  document.fonts.ready.then(() => { fit(); setTimeout(open, 1500); });
+  document.fonts.ready.then(() => { fit(); h1.centre && h1.centre(); setTimeout(open, 1000); });
 })();
 
 // Make the paragraph under the subheader, and the right-aligned note, exactly as wide as the full title.
@@ -607,7 +634,8 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
   if (!h1 || !p) return;
   const size = () => {
     const logo = h1.classList.contains("logo"), opening = h1.classList.contains("opening");
-    const held = [...h1.querySelectorAll(".rest, .paren")].map(el => [el, el.style.width]);
+    const held = [...h1.querySelectorAll(".rest, .paren")].map(el => [el, el.style.width]), shift = h1.style.transform;
+    h1.style.transform = "";
     h1.classList.remove("logo", "opening"); held.forEach(([el]) => el.style.width = "");
     const r = document.createRange(); r.selectNodeContents(h1);
     const w = Math.ceil(r.getBoundingClientRect().width) + "px";
@@ -624,6 +652,7 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     }
     if (logo) h1.classList.add("logo"); if (opening) h1.classList.add("opening");
     held.forEach(([el, w]) => el.style.width = w);
+    h1.style.transform = shift;
   };
   size();
   document.fonts.ready.then(size);
