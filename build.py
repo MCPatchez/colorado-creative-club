@@ -623,6 +623,86 @@ def write_ics(path, events, name, stamp):
     path.write_text("\r\n".join(fold(l) for l in lines) + "\r\n", encoding="utf-8")
 
 
+# ------------------------------------------------------------------- SEO bits
+
+PUBLIC_URL = "https://coloradocreative.club/"
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July",
+               "August", "September", "October", "November", "December"]
+
+
+def html_esc(text):
+    return html.escape(text or "", quote=True)
+
+
+def iso_denver(value):
+    """'2027-03-02T19:00' -> '2027-03-02T19:00:00-07:00'; dates stay as dates."""
+    if "T" not in value:
+        return value
+    return dt.datetime.fromisoformat(value).replace(tzinfo=DENVER).isoformat()
+
+
+def event_schema(events):
+    """schema.org Event data so Google can show the events in its event listings."""
+    items = []
+    for e in events:
+        if e["status"] != "confirmed":
+            continue
+        loc = e.get("location") or "Denver, CO"
+        item = {
+            "@type": "Event",
+            "name": e["title"],
+            "startDate": iso_denver(e["start"]),
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "location": {"@type": "Place", "name": loc.split(",")[0].strip(),
+                         "address": loc if "," in loc else f"{loc}, Denver, CO"},
+        }
+        if e.get("end"):
+            item["endDate"] = iso_denver(e["end"])
+        if e.get("description"):
+            item["description"] = e["description"][:500]
+        if e.get("url"):
+            item["url"] = e["url"]
+        items.append(item)
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "name": "Colorado Creative Club", "url": PUBLIC_URL},
+        *items]}
+    return ('<script type="application/ld+json">'
+            + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+
+
+def prerender(events):
+    """The event list as plain HTML, so search engines see it without running the
+    page's script. The script redraws it with filters as soon as it loads."""
+    out, current = [], None
+    for e in events:
+        d = dt.date.fromisoformat(e["start"][:10])
+        key = (d.year, d.month)
+        if key != current:
+            if current:
+                out.append("</section>")
+            current = key
+            out.append(f'<section class="month"><div class="month-head"><h2>{MONTH_NAMES[d.month - 1]} {d.year}</h2></div>')
+        title = html_esc(e["title"])
+        if e.get("url"):
+            title = f'<a href="{html_esc(e["url"])}">{title}</a>'
+        when = f"{d:%a %b} {d.day}"
+        if "T" in e["start"]:
+            t = dt.datetime.fromisoformat(e["start"])
+            when += f", {t.hour % 12 or 12}{':%02d' % t.minute if t.minute else ''}{'am' if t.hour < 12 else 'pm'}"
+        elif e.get("end") and e["end"] != e["start"]:
+            b = dt.date.fromisoformat(e["end"][:10])
+            when += f" – {b:%b} {b.day}"
+        meta = [CATEGORIES[e["category"]], when] + ([e["location"]] if e.get("location") else [])
+        out.append(f'<article class="ev"><div class="ev-body"><h3>{title}</h3>'
+                   f'<div class="meta">{" · ".join(html_esc(m) for m in meta)}</div>'
+                   + (f'<p class="desc">{html_esc(e["description"][:300])}</p>' if e.get("description") else "")
+                   + "</div></article>")
+    if current:
+        out.append("</section>")
+    return "".join(out)
+
+
 # ----------------------------------------------------------------------- main
 
 def main():
@@ -742,6 +822,14 @@ def main():
     for icon in (ROOT / "web" / "icons").iterdir():  # favicon files go at the site root
         shutil.copy(icon, SITE / icon.name)
     page = (ROOT / "web" / "page.html").read_text()
+    page = page.replace("<!--PRERENDER-->", prerender(merged), 1)
+    page = page.replace("</title>", "</title>\n" + event_schema(merged), 1)
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {PUBLIC_URL}sitemap.xml\n")
+    (SITE / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"  <url><loc>{PUBLIC_URL}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n"
+        "</urlset>\n")
     (SITE / "index.html").write_text(
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
