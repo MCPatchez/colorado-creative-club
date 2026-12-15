@@ -633,6 +633,16 @@ def main():
         except Exception as exc:  # one broken feed shouldn't stop the build
             print(f"  {src['id']}: skipped ({exc})", file=sys.stderr)
 
+    # Venue notices aren't events: "Museum closed Christmas Day", "Closed for installation",
+    # holiday hours, cancellations. Drop them from every feed. ("Closing show" and
+    # "closing reception" are real events and stay.)
+    notice = re.compile(r"\bclosed\b|\bclosure\b|\b(holiday|winter|summer|modified|reduced) hours\b"
+                        r"|\bcancell?ed\b|\bpostponed\b|\bno (class|classes|meetup|meeting|event)\b", re.I)
+    dropped = [e for e in events if e.get("feedId") and notice.search(e["title"])]
+    events = [e for e in events if e not in dropped]
+    if dropped:
+        print(f"  left out {len(dropped)} closure/hours notices")
+
     # A curated guess can name the feed that will list it for real:
     # "replacedBy": {"feed": "<feed id>", "title": "<regex>", "days": 45}.
     # Once that feed has a matching event within that many days, the guess goes.
