@@ -120,6 +120,36 @@
   "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">YAW School Days Off Art Camps</p>"
  },
  {
+  "UID": "6b216b9158911f2ea2b37a93",
+  "SUMMARY": "YAW Art Camp",
+  "DTSTART": [
+   "2027-02-17T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-17T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder Museum Of Contemporary Art",
+  "URL": "https://www.bmoca.org/events/yaw-artcamp-feb17-2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">YAW School Days Off Art Camps</p>"
+ },
+ {
+  "UID": "6b21a20613b57f2c2e838730",
+  "SUMMARY": "Spark! ",
+  "DTSTART": [
+   "2027-02-17T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-17T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-feb17-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
+ },
+ {
   "UID": "6b1897a269f5cf0bccf04919",
   "SUMMARY": "Earth, Fire & Water",
   "DTSTART": [
@@ -208,6 +238,21 @@
   "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder, Colorado, 80302",
   "URL": "https://www.bmoca.org/events/unearthed-spring2027",
   "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Unearthed: Using Colorado Wild Clay</p>"
+ },
+ {
+  "UID": "6b21a368d00a3552bef20cf2",
+  "SUMMARY": "Spark! ",
+  "DTSTART": [
+   "2027-04-21T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-04-21T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-apr21-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
  },
  {
   "UID": "6b19980b6ee7137b876cbb9e",
@@ -300,6 +345,21 @@
   "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 2 - Art Across Time</p>"
  },
  {
+  "UID": "6b21a3b3442bf2575d422fed",
+  "SUMMARY": "Spark!",
+  "DTSTART": [
+   "2027-06-16T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-06-16T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-jun16-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
+ },
+ {
   "UID": "6b19e8ae9a6add227ca00d6e",
   "SUMMARY": "Summer Art Camp Week 3 - Working w/Nature",
   "DTSTART": [
@@ -375,6 +435,21 @@
   "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Summer Art Camp Week 6 - Body Language</p>"
  },
  {
+  "UID": "6b21a4086c16d452ef0b6e87",
+  "SUMMARY": "Spark! ",
+  "DTSTART": [
+   "2027-08-18T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-08-18T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-aug18-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
+ },
+ {
   "UID": "6afce2fd0000e93adab18b85",
   "SUMMARY": "Museum closed for Installation",
   "DTSTART": [
@@ -388,5 +463,35 @@
   "LOCATION": "",
   "URL": "https://www.bmoca.org/events/museum-closed-for-installation-sept-2027",
   "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for installation September 7 - 15, 2027</p>"
+ },
+ {
+  "UID": "6b21a4574869a47101d19b90",
+  "SUMMARY": "Spark! ",
+  "DTSTART": [
+   "2027-10-20T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-10-20T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-oct20-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
+ },
+ {
+  "UID": "6b21a45dd5116d366b2b64f9",
+  "SUMMARY": "Spark! ",
+  "DTSTART": [
+   "2027-12-15T10:00",
+   false
+  ],
+  "DTEND": [
+   "2027-12-15T11:30",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th St, Boulder",
+  "URL": "https://www.bmoca.org/events/spark-dec15-2027",
+  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\">SPARK! is a program specifically designed to make BMoCA’s art exhibitions accessible for people with early-stage Alzheimer’s or dementia and their caregivers.</p>"
  }
 ]
