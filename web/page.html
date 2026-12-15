@@ -63,14 +63,12 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) { .brand .mark::before, .brand .mark::after { animation: none; } }
 .brand .alt { color: var(--fg-3); font-family: var(--mono); font-weight: 400; font-size: 11px; }
 .brand .ccc { color: var(--green); }
-.sub-btn { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--panel); font-size: 12px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.sub-btn { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--line-2); background: var(--panel); color: var(--fg-2); font-family: var(--mono); font-size: 11px; font-weight: 400; cursor: pointer; white-space: nowrap; }  /* same type as the "design / ads / art" line */
 .sub-btn:hover, .sub-btn:focus-visible { border-color: var(--green); background: var(--green); color: #fff; }
 .sub-btn:hover .ic, .sub-btn:focus-visible .ic { color: #fff; }
 .sub-btn .ic { color: var(--green); }
 .top-actions { display: flex; align-items: center; gap: 6px; }
-.sub-btn.ghost { background: none; border-color: transparent; color: var(--fg-2); }
-.sub-btn.ghost:hover, .sub-btn.ghost:focus-visible { background: none; border-color: var(--line-2); color: var(--fg); }
-@media (max-width: 440px) { .sub-btn.ghost { padding: 0 8px; } }
+.sub-btn .arrow { font-family: var(--sans); font-size: 13px; line-height: 1; }  /* the mono arrow is tiny */
 
 /* Intro */
 .intro { padding-block: 48px 28px; }
@@ -232,8 +230,8 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
   <div class="wrap">
     <a class="brand" href="#" aria-label="Colorado Creative Club, top of page"><span class="mark" aria-hidden="true"></span><span class="alt"><span class="ccc">(CCC)*</span> Denver · design / ads / art / film / music</span></a>
     <div class="top-actions">
-    <button class="sub-btn ghost" id="sugOpen" type="button" aria-haspopup="dialog">Suggest a group</button>
-    <button class="sub-btn" id="subOpen" type="button" aria-haspopup="dialog"><span class="ic">＋</span>Subscribe to Cal</button>
+    <button class="sub-btn" id="sugOpen" type="button" aria-haspopup="dialog" aria-label="Suggest a group"><span class="ic arrow">↙</span>Suggest</button>
+    <button class="sub-btn" id="subOpen" type="button" aria-haspopup="dialog"><svg class="ic" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="1" y="2" width="10" height="9" rx="1.5"/><path d="M1 5h10M4 .8v2.4M8 .8v2.4"/></svg>Subscribe</button>
     </div>
   </div>
 </header>
