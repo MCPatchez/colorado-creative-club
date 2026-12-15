@@ -36,6 +36,7 @@ TZ = "America/Denver"
 DENVER = ZoneInfo(TZ)
 NAME = "Colorado Creative Club"
 SHORT_NAME = "Colorado Creative Club"
+LONG_RUN_DAYS = 7  # all-day events longer than this show only on opening day in calendar feeds
 ENTRY_PREFIX = "(CCC)* "  # put on every subscribed entry so it is clear which calendar it came from
 
 CATEGORIES = {
@@ -577,18 +578,30 @@ def write_ics(path, events, name, stamp):
     ]
     lines += VTIMEZONE.splitlines()
     for e in events:
-        title = e["title"] if e["status"] != "expected" else f"{e['title']} (expected date)"
+        title = e["title"]
         desc = e.get("description") or ""
         if e.get("timeTBA"):
             desc = "Start time not announced yet. " + desc
         if e["status"] == "expected":
             desc = "Date not announced yet. Estimated from past years. " + desc
+        if e["allDay"] and e.get("end"):
+            # A month-long festival would otherwise paint a bar across every day.
+            # Show it once, on opening day, and say how long it runs.
+            a, b = dt.date.fromisoformat(e["start"]), dt.date.fromisoformat(e["end"])
+            if (b - a).days + 1 > LONG_RUN_DAYS:
+                runs = f"{a:%b} {a.day}–{b.day}" if a.month == b.month else f"{a:%b} {a.day} – {b:%b} {b.day}"
+                title = f"{title} opens (runs {runs})"
+                desc = f"Runs {runs}. Listed once, on opening day. " + desc
+        if e["status"] == "expected":
+            title += " (expected date)"
         if e.get("url"):
             desc += f"\n\nMore info: {e['url']}"
         lines += ["BEGIN:VEVENT", f"UID:{e['id']}@milehighcreative", f"DTSTAMP:{stamp}"]
         if e["allDay"]:
             s = dt.date.fromisoformat(e["start"])
             last = dt.date.fromisoformat(e["end"]) if e.get("end") else s
+            if (last - s).days + 1 > LONG_RUN_DAYS:
+                last = s
             lines += [f"DTSTART;VALUE=DATE:{s:%Y%m%d}",
                       f"DTEND;VALUE=DATE:{last + dt.timedelta(days=1):%Y%m%d}"]
         else:

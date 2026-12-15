@@ -1,5 +1,5 @@
 {
-  "_readme": "Hand-curated events. status: 'confirmed' = organizer has announced the date; 'expected' = estimated from the event's usual yearly pattern. Dates are YYYY-MM-DD (all day) or YYYY-MM-DDTHH:MM (Denver time). 'end' is inclusive for all-day events. region: 'denver' (default) or 'frontrange'. Categories: ad, design, art, film, music, meetups, fests. A date with no time shows as 'Time TBA' unless you add \"allDay\": true (for things that really run all day). Add the start time as soon as the organizer posts it; the build prints a reminder for confirmed events still missing one. \"replacedBy\": {\"feed\": \"<feed id>\", \"title\": \"<regex>\", \"days\": 45} drops a guess once that feed lists a matching event within that many days.",
+  "_readme": "Hand-curated events. status: 'confirmed' = organizer has announced the date; 'expected' = estimated from the event's usual yearly pattern. Dates are YYYY-MM-DD (all day) or YYYY-MM-DDTHH:MM (Denver time). 'end' is inclusive for all-day events. region: 'denver' (default) or 'frontrange'. Categories: ad, design, art, film, music, meetups, fests. A date with no time shows as 'Time TBA' unless you add \"allDay\": true (for things that really run all day). Add the start time as soon as the organizer posts it; the build prints a reminder for confirmed events still missing one. \"replacedBy\": {\"feed\": \"<feed id>\", \"title\": \"<regex>\", \"days\": 45} drops a guess once that feed lists a matching event within that many days. Month-long or multi-week festivals and series (e.g. Month of Photography): don't add one entry spanning the whole stretch. Add the specific dated events inside it (openings, receptions, artist talks, launch parties, portfolio reviews), each on its own day. Leave out the run-long exhibitions, webinars and paid workshops. As a fallback, calendar feeds show any all-day entry longer than LONG_RUN_DAYS (7) only on its opening day.",
   "events": [
     {
       "id": "dam-drop-in-drawing-2026-11",
@@ -172,15 +172,170 @@
       "description": "Women in Film & Media Colorado's yearly weekend of panels, workshops and crew networking, with an opening-night mixer."
     },
     {
-      "id": "mop-2027",
-      "title": "Month of Photography Denver",
-      "start": "2027-03-01",
-      "end": "2027-03-31",
+      "id": "mop27-dread-scott",
+      "title": "Dread Scott: Emancipation Proclamation – Opening Reception",
+      "start": "2027-03-02T19:00",
+      "end": "2027-03-02T21:00",
       "category": "film",
       "status": "confirmed",
-      "location": "Citywide; hub at CPAC, 1200 Lincoln St",
-      "url": "https://denvermop.org/",
-      "description": "Biennial photo festival with 100+ exhibitions, openings, talks and portfolio reviews at galleries across Denver. Watch the event calendar for openings."
+      "location": "east window",
+      "url": "https://denvermop.org/events/dread-scott-emancipation-proclamation-opening-reception-dread-scott-in-person/",
+      "description": "Part of Month of Photography Denver. Opening reception with Dread Scott in person."
+    },
+    {
+      "id": "mop27-home-jurors",
+      "title": "HOME: Walk and Talk with the Jurors",
+      "start": "2027-03-04T18:00",
+      "end": "2027-03-04T19:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Arvada Center, 6901 Wadsworth Blvd, Arvada",
+      "url": "https://denvermop.org/events/home-walk-talk-with-jurors/",
+      "description": "Part of Month of Photography Denver. Gallery walk-through of the HOME: States of Belonging exhibition with its jurors."
+    },
+    {
+      "id": "mop27-dinosaur",
+      "title": "Stay off the Dinosaur – Opening Reception",
+      "start": "2027-03-05T17:30",
+      "end": "2027-03-05T19:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Groundworks Art Lab",
+      "url": "https://denvermop.org/events/stay-off-the-dinosaur-and-other-encounters-in-the-great-west-opening-reception/",
+      "description": "Part of Month of Photography Denver. Opening for 'Stay off the Dinosaur (And Other Encounters in the Great West)'."
+    },
+    {
+      "id": "mop27-american-pageant",
+      "title": "The American Pageant: The Myth of Manifest Destiny – Opening",
+      "start": "2027-03-05T18:00",
+      "end": "2027-03-05T21:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Pirate Contemporary Art, 7130 W 16th Ave, Lakewood",
+      "url": "https://denvermop.org/events/american-pageant-myth-manifest-destiny/",
+      "description": "Part of Month of Photography Denver. Photo show opening at Pirate."
+    },
+    {
+      "id": "mop27-bayer-havey",
+      "title": "Bayer | Havey: Denver – Walk and Talk",
+      "start": "2027-03-09T18:00",
+      "end": "2027-03-09T19:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Arvada Center, 6901 Wadsworth Blvd, Arvada",
+      "url": "https://denvermop.org/events/bayer-havey-denver-walk-talk/",
+      "description": "Part of Month of Photography Denver. Gallery talk on the Bayer | Havey: Denver exhibition."
+    },
+    {
+      "id": "mop27-hagemann",
+      "title": "Artist Talk: Colorado's Eastern Plains with Eric Hagemann",
+      "start": "2027-03-09T18:00",
+      "end": "2027-03-09T19:30",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Belmar Library, Lakewood",
+      "url": "https://denvermop.org/events/colorado-eastern-plains-creating-a-sense-of-place/",
+      "description": "Part of Month of Photography Denver. Talk on 'Sentinels', photographs of Colorado's eastern plains."
+    },
+    {
+      "id": "mop27-emily-grace-king",
+      "title": "Walk and Talk with Emily Grace King",
+      "start": "2027-03-09T19:00",
+      "end": "2027-03-09T20:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Arvada Center, 6901 Wadsworth Blvd, Arvada",
+      "url": "https://denvermop.org/events/walk-talk-with-emily-grace-king/",
+      "description": "Part of Month of Photography Denver. Gallery walk-through with photographer Emily Grace King."
+    },
+    {
+      "id": "mop27-fuentes-reception",
+      "title": "Juan Fuentes: What the Land Embraces – Artist Reception",
+      "start": "2027-03-11T18:00",
+      "end": "2027-03-11T20:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "O'Sullivan Art Gallery, Regis University",
+      "url": "https://denvermop.org/events/artist-reception-lo-que-la-tierra-abraza-what-the-land-embraces-by-juan-fuentes/",
+      "description": "Part of Month of Photography Denver. Reception for 'Lo que la tierra abraza / What the Land Embraces'."
+    },
+    {
+      "id": "mop27-portfolio-reviews",
+      "title": "Month of Photography Portfolio Reviews",
+      "start": "2027-03-12",
+      "end": "2027-03-13",
+      "category": "film",
+      "status": "confirmed",
+      "location": "The Slate Hotel, Denver",
+      "url": "https://denvermop.org/events/month-of-photography-portfolio-reviews/",
+      "description": "Part of Month of Photography Denver. Two days of one-on-one portfolio reviews with curators, editors and gallerists. Registration required.",
+      "allDay": true
+    },
+    {
+      "id": "mop27-book-fair",
+      "title": "Photography Showcase & Book Fair",
+      "start": "2027-03-12T18:00",
+      "end": "2027-03-12T20:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Studio Loft, Ellie Caulkins Opera House, Denver",
+      "url": "https://denvermop.org/events/showcase-book-fair/",
+      "description": "Part of Month of Photography Denver. Evening showcase of portfolio-review photographers plus photobook fair."
+    },
+    {
+      "id": "mop27-afterlife",
+      "title": "The Afterlife of Photographs: Archive to Photobook with Fall Line Press",
+      "start": "2027-03-13T12:00",
+      "end": "2027-03-13T13:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "The Slate Hotel, Denver",
+      "url": "https://denvermop.org/events/the-afterlife-of-photographs-from-archive-to-photobook-with-fall-line-press/",
+      "description": "Part of Month of Photography Denver. Talk with Fall Line Press on making photobooks from archives."
+    },
+    {
+      "id": "mop27-photo-walk-stpats",
+      "title": "CPAC Photo Walk: St. Patrick's Day Parade",
+      "start": "2027-03-13T13:00",
+      "end": "2027-03-13T16:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Union Station, Denver",
+      "url": "https://denvermop.org/events/in-public-photo-walks-with-cpac-st-patricks-day-parade/",
+      "description": "Part of Month of Photography Denver. Group street-photography walk with CPAC."
+    },
+    {
+      "id": "mop27-big-picture",
+      "title": "Big Picture Colorado Wheatpaste Launch Party",
+      "start": "2027-03-14T14:00",
+      "end": "2027-03-14T17:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "The Temple, Denver",
+      "url": "https://denvermop.org/events/big-picture-colorado-2027-29-season-wheatpaste-launch-party/",
+      "description": "Part of Month of Photography Denver. Launch party for the 2027–29 season of large-scale wheatpasted photos."
+    },
+    {
+      "id": "mop27-fuentes-talk",
+      "title": "Artist Talk: Juan Fuentes, What the Land Embraces",
+      "start": "2027-03-25T19:00",
+      "end": "2027-03-25T20:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "O'Sullivan Art Gallery, Regis University",
+      "url": "https://denvermop.org/events/artist-talk-lo-que-la-tierra-abraza-what-the-land-embraces-by-juan-fuentes/",
+      "description": "Part of Month of Photography Denver. Artist talk in the gallery."
+    },
+    {
+      "id": "mop27-alto-collage",
+      "title": "Alto Gallery Salon Collage Workshop & Closing",
+      "start": "2027-03-27T14:00",
+      "end": "2027-03-27T19:00",
+      "category": "film",
+      "status": "confirmed",
+      "location": "Alto Gallery",
+      "url": "https://denvermop.org/events/salon-collage-workshop-and-exhibition-closing-event/",
+      "description": "Part of Month of Photography Denver. Collage workshop with the Denver Collage Club and closing of 'Reconstructed Visions'."
     },
     {
       "id": "biff-2027",

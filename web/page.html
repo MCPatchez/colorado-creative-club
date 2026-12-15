@@ -385,7 +385,8 @@ select { height: 32px; padding: 0 8px; border-radius: 6px; border: 1px solid var
     const s = parts(e.start);
     let dates;
     if (e.allDay) {
-      const last = e.end ? parts(e.end).date : s.date;
+      let last = e.end ? parts(e.end).date : s.date;
+      if ((last - s.date) / 864e5 + 1 > 7) last = s.date;  // long runs: opening day only, like the feeds
       const after = new Date(last.getFullYear(), last.getMonth(), last.getDate() + 1);
       dates = `${ymd(s)}/${after.getFullYear()}${pad(after.getMonth() + 1)}${pad(after.getDate())}`;
     } else {
