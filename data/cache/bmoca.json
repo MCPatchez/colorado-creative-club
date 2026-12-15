@@ -90,6 +90,36 @@
   "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Exhibiting Artists Talk with curators Steven Yazzie and Jill Desmond</p>"
  },
  {
+  "UID": "6b20793576d544577686d2ae",
+  "SUMMARY": "YAW Art Camp",
+  "DTSTART": [
+   "2027-02-15T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-15T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder Museum Of Contemporary Art",
+  "URL": "https://www.bmoca.org/events/yaw-artcamp-feb15-2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">YAW School Days Off Art Camps</p>"
+ },
+ {
+  "UID": "6b216b35467fee1ff4fce49e",
+  "SUMMARY": "YAW Art Camp ",
+  "DTSTART": [
+   "2027-02-16T09:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-16T16:00",
+   false
+  ],
+  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder Museum Of Contemporary Art",
+  "URL": "https://www.bmoca.org/events/yaw-artcamp-feb16-2027",
+  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">YAW School Days Off Art Camps</p>"
+ },
+ {
   "UID": "6b1897a269f5cf0bccf04919",
   "SUMMARY": "Earth, Fire & Water",
   "DTSTART": [
