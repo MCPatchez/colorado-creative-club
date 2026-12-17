@@ -21,26 +21,6 @@
  },
  {
   "DTSTART": [
-   "2026-11-11T18:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-16T19:30",
-   false
-  ],
-  "DTSTAMP": "20261013T214727Z",
-  "CREATED": "20261013T214727Z",
-  "LAST-MODIFIED": "20261013T214727Z",
-  "UID": "1751-1794420000-1797449400@artgymdenver.com",
-  "SUMMARY": "Sharpie Play Art for those in recovery",
-  "DESCRIPTION": "Wednesdays | November 11 – December 16 | 6-7:30PM \nwith Quána Madison \nGet ready to play, experiment, and discover just how magical a simple Sharpie can be! In this six-week, hands-on workshop, you’ll dive into creative techniques that turn everyday markers into powerful art tools. Each week offers fresh prompts and low-pressure exercises designed to spark your imagination as you explore different kinds of marks, patterns, and images on a variety of fun surfaces. \nTo Register, click here",
-  "URL": "https://artgymdenver.com/event/sharpie-play-art-for-those-in-recovery/",
-  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
-  "CATEGORIES": "Classroom,Upcoming",
-  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/02/3.26-CAiR-workshop-web-image.jpg"
- },
- {
-  "DTSTART": [
    "2026-12-12T18:00",
    false
   ],

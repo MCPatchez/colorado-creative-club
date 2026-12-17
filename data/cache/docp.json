@@ -1,21 +1,5 @@
 [
  {
-  "UID": "49bcb820-59d6-48d0-bbc9-e8d217ff77d0",
-  "SUMMARY": "Open Studio",
-  "DTSTART": [
-   "2026-12-16T09:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-16T18:00",
-   false
-  ],
-  "LOCATION": "Department of Creative Pursuits, 2150 Market St, Denver",
-  "URL": "https://departmentdenver.com/events/49bcb820-59d6-48d0-bbc9-e8d217ff77d0",
-  "DESCRIPTION": "Free (RSVP). What is DOCP? Come tour the space, meet the owners & residents. Plus, learn about our memberships and what's offered. \nOpen to the public. RSVP suggested.",
-  "CATEGORY": "meetups"
- },
- {
   "UID": "d9f9f6ff-1409-4f1a-8710-95e360210169",
   "SUMMARY": "FF023",
   "DTSTART": [
@@ -61,6 +45,22 @@
   "LOCATION": "Department of Creative Pursuits, 2150 Market St, Denver",
   "URL": "https://departmentdenver.com/events/ba949a9f-4061-4d90-a2c3-39ad63bf5ab7",
   "DESCRIPTION": "$15, free for members. Business workshop",
+  "CATEGORY": "meetups"
+ },
+ {
+  "UID": "49bcb820-59d6-48d0-bbc9-e8d217ff77d0",
+  "SUMMARY": "Open Studio",
+  "DTSTART": [
+   "2026-12-16T09:00",
+   false
+  ],
+  "DTEND": [
+   "2026-12-16T18:00",
+   false
+  ],
+  "LOCATION": "Department of Creative Pursuits, 2150 Market St, Denver",
+  "URL": "https://departmentdenver.com/events/49bcb820-59d6-48d0-bbc9-e8d217ff77d0",
+  "DESCRIPTION": "Free (RSVP). What is DOCP? Come tour the space, meet the owners & residents. Plus, learn about our memberships and what's offered. \nOpen to the public. RSVP suggested.",
   "CATEGORY": "meetups"
  },
  {
