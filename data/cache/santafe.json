@@ -105,6 +105,21 @@
   "DESCRIPTION": ""
  },
  {
+  "UID": "6b24996f5f4e2150805760a0",
+  "SUMMARY": "Holy Moly: Breaking News, Juried Show at Niza Knoll Gallery",
+  "DTSTART": [
+   "2026-12-11T12:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-30T16:00",
+   false
+  ],
+  "LOCATION": "Niza Knoll Gallery, 915 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/11/holy-moly-breaking-news-juried-show-at-niza-knoll-gallery",
+  "DESCRIPTION": ""
+ },
+ {
   "UID": "6b0495494953b04936db87ce",
   "SUMMARY": "All In at Sync Gallery",
   "DTSTART": [
@@ -150,6 +165,51 @@
   "DESCRIPTION": ""
  },
  {
+  "UID": "6b249b5174e1a961b197e4ad",
+  "SUMMARY": "By Degrees Exhibition at Bitfactory Gallery",
+  "DTSTART": [
+   "2026-12-18T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-09T15:00",
+   false
+  ],
+  "LOCATION": "Bitfactory Gallery &amp; Studios, 851 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2026/12/18/by-degrees-exhibition-at-bitfactory-gallery",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b249ba7b43d2241b8b2b592",
+  "SUMMARY": "Abrir Camino: First Friday Limpias and Readings at Curios Nature & Co",
+  "DTSTART": [
+   "2027-01-01T12:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-01T21:00",
+   false
+  ],
+  "LOCATION": "Curios Nature &amp; Co, 773 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2027/1/1/abrir-camino-first-friday-limpias-and-readings-at-curios-nature-amp-co",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b2499d492e3961a34f04e99",
+  "SUMMARY": "Altered Egos: Performing Transformation at CVA, MSU Denver",
+  "DTSTART": [
+   "2027-01-07T12:00",
+   false
+  ],
+  "DTEND": [
+   "2027-03-20T20:00",
+   false
+  ],
+  "LOCATION": "Center for Visual Art, MSU Denver, 965 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2027/1/7/altered-egos-performing-transformation-at-cva-msu-denver",
+  "DESCRIPTION": ""
+ },
+ {
   "UID": "6b1b8214297e4b25734943c9",
   "SUMMARY": "Crisosto Apache + Arthur Sze: In Conversation at RMCAD",
   "DTSTART": [
@@ -162,6 +222,36 @@
   ],
   "LOCATION": "RMCAD, 1600 Pierce Street, Lakewood, CO, 80214",
   "URL": "https://denversartdistrict.org/events/2027/1/12/crisosto-apache-arthur-sze-in-conversation-at-rmcad",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b249a453630ee561c1c19e3",
+  "SUMMARY": "Behind the Curtain with Gabriela Muñoz at CVA, MSU Denver",
+  "DTSTART": [
+   "2027-01-21T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-21T19:00",
+   false
+  ],
+  "LOCATION": "Center for Visual Art, MSU Denver, 965 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2027/1/21/behind-the-curtain-with-gabriela-muoz-at-cva-msu-denver",
+  "DESCRIPTION": ""
+ },
+ {
+  "UID": "6b249aa7542ea35460a61642",
+  "SUMMARY": "Artist Panel and Reception at CVA, MSU Denver",
+  "DTSTART": [
+   "2027-02-25T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-25T19:00",
+   false
+  ],
+  "LOCATION": "Center for Visual Art, MSU Denver, 965 Santa Fe Drive, Denver, CO, 80204",
+  "URL": "https://denversartdistrict.org/events/2027/2/25/artist-panel-and-reception-at-cva-msu-denver",
   "DESCRIPTION": ""
  }
 ]
