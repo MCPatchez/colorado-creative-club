@@ -1,35 +1,5 @@
 [
  {
-  "UID": "6b1c3ffadc84094e34b40b66",
-  "SUMMARY": "Studio Project Fall Reception",
-  "DTSTART": [
-   "2026-12-18T16:30",
-   false
-  ],
-  "DTEND": [
-   "2026-12-18T18:30",
-   false
-  ],
-  "LOCATION": "",
-  "URL": "https://www.bmoca.org/events/studio-project-fall-reception-2026",
-  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Studio Project Fall Reception</p>"
- },
- {
-  "UID": "6a59052e3d5dfe03103c4a20",
-  "SUMMARY": "Drawing Club",
-  "DTSTART": [
-   "2026-12-18T17:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-18T20:00",
-   false
-  ],
-  "LOCATION": "Boulder Museum of Contemporary Art, 1750 13th Street, Boulder Museum Of Contemporary Art",
-  "URL": "https://www.bmoca.org/events/drawing-club-oct16-tecg8",
-  "DESCRIPTION": "<p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Drawing Club @ BMoCA</p>"
- },
- {
   "UID": "6aff76c6140e1e3785f06bdc",
   "SUMMARY": "Museum closed Christmas Day",
   "DTSTART": [

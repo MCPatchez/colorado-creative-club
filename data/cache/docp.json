@@ -1,21 +1,5 @@
 [
  {
-  "UID": "37de6846-080b-430f-8bae-f1df95c8d527",
-  "SUMMARY": "The Creative Social",
-  "DTSTART": [
-   "2026-12-19T17:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-19T21:00",
-   false
-  ],
-  "LOCATION": "Department of Creative Pursuits, 2150 Market St, Denver",
-  "URL": "https://departmentdenver.com/events/37de6846-080b-430f-8bae-f1df95c8d527",
-  "DESCRIPTION": "Free (RSVP). Come hang out, meet other creatives, and tour the space.\nCamera and gear not required but suggested.",
-  "CATEGORY": "meetups"
- },
- {
   "UID": "ba949a9f-4061-4d90-a2c3-39ad63bf5ab7",
   "SUMMARY": "Business Workshop",
   "DTSTART": [

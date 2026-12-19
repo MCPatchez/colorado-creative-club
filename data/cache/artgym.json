@@ -38,5 +38,25 @@
   "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
   "CATEGORIES": "Gallery,Upcoming",
   "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/11/stawicki-freeman-Eblast.jpg"
+ },
+ {
+  "DTSTART": [
+   "2027-01-03T12:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-03T13:00",
+   false
+  ],
+  "DTSTAMP": "20261218T211828Z",
+  "CREATED": "20261015T215211Z",
+  "LAST-MODIFIED": "20261218T211828Z",
+  "UID": "1809-1798977600-1798981200@artgymdenver.com",
+  "SUMMARY": "Bad Art Class",
+  "DESCRIPTION": "Sunday | January 3 | Noon-1PM  \nWith Graysen Winchester \nIn this class, we will be creating art with the intention of being bad on purpose. The goal is to free ourselves from the fear of failure in art and prioritize the joy in the process of creation over the product. Collectively, we will investigate what shapes our taste and what we define as “bad art“. Drawings will be judged collectively and anything that is voted to be too “good” must be destroyed. Each session will explore new topics and mediums for us to fail at. Come to laugh, play, and let go of perfectionism.  \nRegister here",
+  "URL": "https://artgymdenver.com/event/bad-art-class-2/",
+  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
+  "CATEGORIES": "Classroom,Upcoming",
+  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/10/Winchester-image-for-event-page.jpg"
  }
 ]

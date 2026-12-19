@@ -1,17 +1,5 @@
 [
  {
-  "UID": "173dd269-4021-422a-a03f-88d723cd54f4",
-  "SUMMARY": "\"Saturnalia\" Short Film Block",
-  "DTSTART": [
-   "2026-12-18T17:00",
-   false
-  ],
-  "LOCATION": "Wolf Luv Studios, 1516 Teller Street, Lakewood",
-  "URL": "https://40westarts.org/events#!event/2026/12/18/-quot-saturnalia-quot-short-film-block",
-  "DESCRIPTION": "Wolf Luv Studios Presents: \"Saturnalia\" Short Film Block Films on the theme of Winter Solstice and Pagan Traditions will be looping all night. Come by any time to catch a few films, grab some popcorn & soda, and warm yourself to the impeccable winter vibes.",
-  "CATEGORY": "film"
- },
- {
   "UID": "a1f81fe8-8560-46a0-93f4-85ceee02f330",
   "SUMMARY": "Crisosto Apache + Arthur Sze: In Conversation",
   "DTSTART": [
@@ -22,22 +10,6 @@
   "URL": "https://40westarts.org/events#!event/2027/1/12/crisosto-apache-arthur-sze-in-conversation",
   "DESCRIPTION": "Join the 25th Poet Laureate of the United States, Arthur Sze , and current Colorado Poet Laureate Crisosto Apache for an evening of poetry and conversation as part of RMCAD’s 2026/2027 Friction Series. A celebrated poet, translator, and editor, Sze will sit down on stage with Apache—an RMCAD Associate Professor and Sze’s former student—to discuss their shared lineage, craft, and contemporary poetry. An audience Q&A and book signing will immediately follow. What to Expect: Book Sales & Signing: Copies of Sze’s and Apache’s work will be available for purchase courtesy of The Shop at Matter. Student Giveaway: Current RMCAD students attending in person or online are automatically entered to win a signed book. Refreshments: Complimentary refreshments will be served for in-person guests.",
   "CATEGORY": "meetups"
- },
- {
-  "UID": "f0a14cee-081c-41cd-a7ad-3769685ef7e6",
-  "SUMMARY": "Finn's Studio December Creative of the Month – Closing Show",
-  "DTSTART": [
-   "2026-12-18T16:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-18T19:00",
-   false
-  ],
-  "LOCATION": "500 16th St Mall suite 136, Denver",
-  "URL": "https://finnsstudio.com/news",
-  "DESCRIPTION": "Join Finn’s Studio for a closing show celebrating December’s Creative of the Month, photographer Houston Wiltsey , on Friday, December 18th, from 4:00–7:00 PM. Enjoy an opportunity to view his photography at Denver Pavilions, located at 500 16th Street, Suite 136, Denver, CO.",
-  "CATEGORY": "art"
  },
  {
   "UID": "df664fb8-b451-4645-ae59-81b9f38b76d7",

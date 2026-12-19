@@ -8,14 +8,14 @@
    "2026-02-12T21:00",
    false
   ],
-  "DTSTAMP": "20261218T172638Z",
+  "DTSTAMP": "20261219T163531Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-qzoNEMxnfaSqXtu@events.lu.ma",
   "SUMMARY": "AI Film Society Mixer",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/be21w6o7\n\nAddress:\nCheck event page for more details.\n\nHosted by Sam Joos",
   "LOCATION": "https://luma.com/event/evt-qzoNEMxnfaSqXtu",
   "GEO": "39.77095961321065;-104.9649582049763",
-  "SEQUENCE": "219777998",
+  "SEQUENCE": "219861331",
   "STATUS": "TENTATIVE"
  },
  {
@@ -27,14 +27,14 @@
    "2026-04-02T19:30",
    false
   ],
-  "DTSTAMP": "20261218T172638Z",
+  "DTSTAMP": "20261219T163531Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-nYihDyTAaqnU0B0@events.lu.ma",
   "SUMMARY": "AI Film Society: Pixels & Pints Mixer 🍻",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/0sxn43l8\n\nAddress:\nCheck event page for more details.\n\nHosted by Sam Joos",
   "LOCATION": "https://luma.com/event/evt-nYihDyTAaqnU0B0",
   "GEO": "39.76449629566082;-104.97650370051487",
-  "SEQUENCE": "219777998",
+  "SEQUENCE": "219861331",
   "STATUS": "TENTATIVE"
  }
 ]
