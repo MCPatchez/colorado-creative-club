@@ -21,26 +21,6 @@
  },
  {
   "DTSTART": [
-   "2026-12-12T18:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-19T17:00",
-   false
-  ],
-  "DTSTAMP": "20261206T195629Z",
-  "CREATED": "20261104T233923Z",
-  "LAST-MODIFIED": "20261206T195629Z",
-  "UID": "1893-1797098400-1797699600@artgymdenver.com",
-  "SUMMARY": "A Dialogue Between Two Friends",
-  "DESCRIPTION": "Saturday, December 12 – Saturday, December 19 \nOpening Reception: Saturday, December 12 | 6-9PM \nJeff Stawicki and Mark Freeman \nA group exhibition of mixed media paintings by Jeff Stawicki and clay sculptural pieces by Mark Freeman. \n ",
-  "URL": "https://artgymdenver.com/event/a-dialogue-between-two-friends/",
-  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
-  "CATEGORIES": "Gallery,Upcoming",
-  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/11/stawicki-freeman-Eblast.jpg"
- },
- {
-  "DTSTART": [
    "2027-01-03T12:00",
    false
   ],
