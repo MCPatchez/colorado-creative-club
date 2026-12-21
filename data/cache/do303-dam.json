@@ -64,5 +64,16 @@
   "LOCATION": "Denver Art Museum, 100 W 14th Ave Pkwy, Denver",
   "URL": "https://do303.com/events/2027/3/16/anderman-photography-lecture-steve-fitch-tickets",
   "DESCRIPTION": ""
+ },
+ {
+  "UID": "2027/4/20/logan-lecture-gary-simmons-tickets",
+  "SUMMARY": "Logan Lecture: Gary Simmons",
+  "DTSTART": [
+   "2027-04-20T18:00",
+   false
+  ],
+  "LOCATION": "Denver Art Museum, 100 W 14th Ave Pkwy, Denver",
+  "URL": "https://do303.com/events/2027/4/20/logan-lecture-gary-simmons-tickets",
+  "DESCRIPTION": ""
  }
 ]
