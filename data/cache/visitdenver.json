@@ -26,5 +26,21 @@
   "URL": "https://www.msudenver.edu/cva/events/#opening-night",
   "DESCRIPTION": "Celebrate the opening of Altered Egos: Performing Transformation with the Center for Visual Art, artists from the exhibition, and the curator. Enjoy a first look at the exhibition along with refreshments and music while socializing with artists and art-lovers alike. Experience conversation-worthy art and a fun night out! A l tered Egos: Performing Transformation features the lens-based work of 9 local and international artists who explore how world events, interactions with others, and inner reflection reshape personal identity, whether temporarily or permanently. Through alter egos, costume, and performance, the works challenge beauty standards, gender norms, and cultural stereotypes while examining the physical and emotional traces we carry within ourselves. The exhibition will be on view at CVA from January 7 - March 20, 2027 Register to attend with a $10 donation that helps support the exhibition. CVA members attend for free! Not a CVA member? Sign up now to enjoy the benefits of being part of CVA's community.",
   "CATEGORY": "art"
+ },
+ {
+  "UID": "ca182011-ed15-49a0-9961-bdf09dac96bc",
+  "SUMMARY": "Opening Reception: 'TrueWest'",
+  "DTSTART": [
+   "2027-01-08T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-08T21:00",
+   false
+  ],
+  "LOCATION": "Truss House at RiNo ArtPark, 3400 Arkins Ct, Denver",
+  "URL": "https://rinoartdistrict.multipass.com/true-west",
+  "DESCRIPTION": "TrueWest opens on Friday, January 8, 2027, from 5:00 to 9:00 PM at Truss House. Curated by Denver-based painter Michael Dowling, the group exhibition brings together 30 established and emerging artists from Colorado and beyond to examine the American West as both a physical place and a cultural mythology shaped by history, identity, landscape, and imagination. Moving beyond traditional Western imagery, participating artists approach the region both directly and through unexpected symbolism, creating an eclectic gathering of perspectives that considers what the West has been, what it is, and what it might become. Attendees can view the work during opening night with a donation bar available.",
+  "CATEGORY": "art"
  }
 ]

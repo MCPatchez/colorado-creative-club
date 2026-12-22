@@ -38,5 +38,65 @@
   "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
   "CATEGORIES": "Classroom,Upcoming",
   "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/10/Winchester-image-for-event-page.jpg"
+ },
+ {
+  "DTSTART": [
+   "2027-01-13T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-17T19:30",
+   false
+  ],
+  "DTSTAMP": "20261222T170854Z",
+  "CREATED": "20261222T170854Z",
+  "LAST-MODIFIED": "20261222T170854Z",
+  "UID": "2046-1799863200-1802892600@artgymdenver.com",
+  "SUMMARY": "Discover Your Artistic Style for those in recovery",
+  "DESCRIPTION": "Wednesdays | January 13 – February 17 | 6-7:30PM \nwith Anna Lansdon \nDiscover Your Artistic Style – A Multimedia Creative Exploration \nThis workshop invites you to elevate your art practice by exploring your personal visual identity. Together we will explore different mediums and art styles, with the goal of creating a personalized visual vocabulary. \nNo experience necessary.  Open to those with all levels of experience in all visual mediums.",
+  "URL": "https://artgymdenver.com/event/discover-your-artistic-style-for-those-in-recovery/",
+  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
+  "CATEGORIES": "Classroom,Upcoming",
+  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/12/Discover-YOur-Artistic-Style-image.jpg"
+ },
+ {
+  "DTSTART": [
+   "2027-01-16T13:30",
+   false
+  ],
+  "DTEND": [
+   "2027-02-20T15:00",
+   false
+  ],
+  "DTSTAMP": "20261222T174614Z",
+  "CREATED": "20261222T165519Z",
+  "LAST-MODIFIED": "20261222T174614Z",
+  "UID": "2043-1800106200-1803135600@artgymdenver.com",
+  "SUMMARY": "Visual Journaling for those in recovery",
+  "DESCRIPTION": "Saturdays | Jan 16 – Feb 20th | 1:30-3:00PM \nWith Holly Harper \nVisual journaling is a practice that combines traditional journaling with art-making, resulting in a magical mixture of words and imagery on the page. \nWith writing in a journal, sometimes words are hard to find. And sometimes words simply aren’t enough. Visual journaling offers another way into deep self expression. Through the use of painting, collage and guided writing prompts, we’ll explore this vibrant process together. \nFor more details click here",
+  "URL": "https://artgymdenver.com/event/visual-journaling-for-those-in-recovery/",
+  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
+  "CATEGORIES": "Classroom,Upcoming",
+  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.51.44-AM.jpg"
+ },
+ {
+  "DTSTART": [
+   "2027-01-29T18:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-29T19:30",
+   false
+  ],
+  "DTSTAMP": "20261222T161955Z",
+  "CREATED": "20261222T160004Z",
+  "LAST-MODIFIED": "20261222T161955Z",
+  "UID": "1982-1801245600-1801251000@artgymdenver.com",
+  "SUMMARY": "A conversation with the Artist",
+  "DESCRIPTION": "Friday, January 29 | 6PM \nA conversation between artist David Stallings and Palestine Children’s Relief Fund speakers Salma Ait-Chafhi and Reema Wahdan about what’s happening in Gaza and how David’s film While We Were Shopping brings attention to it.  \nWatch David’s film from his exhibit, While We Were Shopping, here \n  \n  \n ",
+  "URL": "https://artgymdenver.com/event/while-we-were-shopping-a-conversation/",
+  "LOCATION": "@Art Gym, 1460 Leyden St, Denver, CO, 80220, United States",
+  "CATEGORIES": "@Art Gym Events,Gallery,Upcoming",
+  "ATTACH": "https://artgymdenver.com/wp-content/uploads/2026/12/woman-with-babe-scaled.jpeg"
  }
 ]
