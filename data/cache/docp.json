@@ -1,21 +1,5 @@
 [
  {
-  "UID": "ba949a9f-4061-4d90-a2c3-39ad63bf5ab7",
-  "SUMMARY": "Business Workshop",
-  "DTSTART": [
-   "2026-12-28T17:30",
-   false
-  ],
-  "DTEND": [
-   "2026-12-28T20:00",
-   false
-  ],
-  "LOCATION": "Department of Creative Pursuits, 2150 Market St, Denver",
-  "URL": "https://departmentdenver.com/events/ba949a9f-4061-4d90-a2c3-39ad63bf5ab7",
-  "DESCRIPTION": "$15, free for members. Business workshop",
-  "CATEGORY": "meetups"
- },
- {
   "UID": "d9f9f6ff-1409-4f1a-8710-95e360210169",
   "SUMMARY": "FF023",
   "DTSTART": [
