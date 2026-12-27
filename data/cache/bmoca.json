@@ -1,20 +1,5 @@
 [
  {
-  "UID": "6aff76c6140e1e3785f06bdc",
-  "SUMMARY": "Museum closed Christmas Day",
-  "DTSTART": [
-   "2026-12-25T09:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-25T17:00",
-   false
-  ],
-  "LOCATION": "",
-  "URL": "https://www.bmoca.org/events/museum-closed-christmas-2026",
-  "DESCRIPTION": "<p class=\"\" style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Museum is closed for Christmas, December 25, 2026.</p>"
- },
- {
   "UID": "6afce0a45d11f327e96c6e16",
   "SUMMARY": "Museum closed for Installation",
   "DTSTART": [
