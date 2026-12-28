@@ -15,21 +15,6 @@
   "DESCRIPTION": ""
  },
  {
-  "UID": "6b0498b6519aca7c32b29215",
-  "SUMMARY": "Holiday Art Market at D'art Gallery",
-  "DTSTART": [
-   "2026-11-11T12:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-27T16:00",
-   false
-  ],
-  "LOCATION": "D&#39;art Gallery, 900 Santa Fe Drive, Denver, CO, 80204",
-  "URL": "https://denversartdistrict.org/events/2026/11/11/holiday-art-market-at-dart-gallery",
-  "DESCRIPTION": ""
- },
- {
   "UID": "6b04960eaa907c56707df1cf",
   "SUMMARY": "39th Annual Holiday Exhibition at Artists on Santa Fe Gallery",
   "DTSTART": [
@@ -42,21 +27,6 @@
   ],
   "LOCATION": "Artists on Santa Fe Gallery &amp; Studios, 747 Santa Fe Drive, Denver, CO, 80204",
   "URL": "https://denversartdistrict.org/events/2026/11/20/39th-annual-holiday-exhibition-at-artists-on-santa-fe-gallery",
-  "DESCRIPTION": ""
- },
- {
-  "UID": "6b0f52535587c0701b33a2fb",
-  "SUMMARY": "D'art 360 Gallery Holiday Art Market",
-  "DTSTART": [
-   "2026-12-03T12:00",
-   false
-  ],
-  "DTEND": [
-   "2026-12-27T16:00",
-   false
-  ],
-  "LOCATION": "D&#39;art Gallery, 858 Santa Fe Drive, Denver, CO, 80204",
-  "URL": "https://denversartdistrict.org/events/2026/12/3/dart-360-gallery-holiday-art-market",
   "DESCRIPTION": ""
  },
  {
