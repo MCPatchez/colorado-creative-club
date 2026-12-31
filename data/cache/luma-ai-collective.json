@@ -8,14 +8,14 @@
    "2026-10-17T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tI2usyJBWqesONF@events.lu.ma",
   "SUMMARY": "Hacktoberfest Hack Day Hampton x RevolutionVA",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-10-17\n\nAddress:\n757 Makerspace - Hampton\nHampton, VA\nUnited States\n\nHosted by The AI Collective & 🧜‍♀️ The AI Collective Hampton Roads",
   "LOCATION": "757 Makerspace - Hampton, 16 Murray St, Hampton, VA 23651, USA",
   "GEO": "37.0065712;-76.3101284",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -27,14 +27,14 @@
    "2026-10-17T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-pjhqWlGk2KDT6X1@events.lu.ma",
   "SUMMARY": "AI Walk n Talk - Sandy Springs (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-10-10\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 14 others",
   "LOCATION": "https://luma.com/event/evt-pjhqWlGk2KDT6X1",
   "GEO": "33.9887685359127;-84.3240898080191",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -46,14 +46,14 @@
    "2026-10-17T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-YsFeb8R98OED36y@events.lu.ma",
   "SUMMARY": "Autonomous Agents: What You Need To Know (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/auto-agents\n\nAddress:\nBusiness Development Center\nThis will be in the Technology Training Center (the big room) through the doors on the corner of Cherokee and Manufacturers.\nChattanooga, TN\nUnited States\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "Business Development Center, 100 Cherokee Blvd., Chattanooga, TN 37405, USA",
   "GEO": "35.0635788;-85.3111175",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -65,13 +65,13 @@
    "2026-10-19T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XOi3TkPk846Zxka@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Oct 19",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-tjg3\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-XOi3TkPk846Zxka",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -83,14 +83,14 @@
    "2026-10-19T17:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-uQMk1KGcM0dHS0B@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Sacramento",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-sacramento\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green, Jesse Delgado & Sac Tech Week",
   "LOCATION": "https://luma.com/event/evt-uQMk1KGcM0dHS0B",
   "GEO": "38.58607458331667;-121.28473908930535",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -102,14 +102,14 @@
    "2026-10-20T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ppioDDDa72bBH4I@events.lu.ma",
   "SUMMARY": "AI, Cyber and Compliance (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-cyber-compliance\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-ppioDDDa72bBH4I",
   "GEO": "44.438826491866166;26.105466453942398",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -121,14 +121,14 @@
    "2026-10-20T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-uBHhwWzdPafi457@events.lu.ma",
   "SUMMARY": "Hack for Humanity PHL @ Founders Alley (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/hack-for-humanity-phl\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-uBHhwWzdPafi457",
   "GEO": "39.93864662856228;-75.19881143214606",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -140,13 +140,13 @@
    "2026-10-20T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-zZG2lxJ2pxNIFsK@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Oct 20",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-es4e\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-zZG2lxJ2pxNIFsK",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -158,14 +158,14 @@
    "2026-10-20T20:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-0sOB1FwFJzzjFIV@events.lu.ma",
   "SUMMARY": "AI Collective Chicago - Fall Demo Night 🍂",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-chi-20261020-demo\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-0sOB1FwFJzzjFIV",
   "GEO": "41.88117031056396;-87.62646123287121",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -177,14 +177,14 @@
    "2026-10-21T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-N0n8AjCJHr5zrKq@events.lu.ma",
   "SUMMARY": "Make-a-thon Stockholm: Build it with Figma Make ( With The AI Collective Sweden Chapter & DaasTek)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-figma-make-open-build\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Neelima Misra & Viyan Portnoff",
   "LOCATION": "https://luma.com/event/evt-N0n8AjCJHr5zrKq",
   "GEO": "59.335105319956824;18.01763322884014",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -196,13 +196,13 @@
    "2026-10-21T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-EFvHPfMImeMlNUU@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Oct 21",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-h97i\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-EFvHPfMImeMlNUU",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -214,14 +214,14 @@
    "2026-10-21T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Lm0gn5IrwY3Dexb@events.lu.ma",
   "SUMMARY": "Building with AI: Vibe2Pitch #2 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-10-21\n\nAddress:\nUniversity of Connecticut-Stamford Campus\nStamford, CT\nUnited States\n\nHosted by The AI Collective & 7 others",
   "LOCATION": "University of Connecticut-Stamford Campus, 1 University Pl, Stamford, CT 06901, USA",
   "GEO": "41.0560153;-73.54241549999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -233,14 +233,14 @@
    "2026-10-21T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-8sAXReSu7dGJjBX@events.lu.ma",
   "SUMMARY": "Dev & Business Matchmaking (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sa-10-21\n\nAddress:\nFIAP - Paulista\nSão Paulo, SP\nBrazil\n\nHosted by The AI Collective, Luiz Real & Edd Martins",
   "LOCATION": "FIAP - Paulista, Av. Paulista, 1106 - 7º andar - Bela Vista, São Paulo - SP, 01311-000, Brazil",
   "GEO": "-23.564084299999998;-46.6523865",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -252,14 +252,14 @@
    "2026-10-21T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-B3SYVCWI2mS6Bct@events.lu.ma",
   "SUMMARY": "AI for Lawyers & Attorneys: A Community Discussion w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-10-21\n\nAddress:\nTech North Atlanta\nAlpharetta, GA\nUnited States\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Tech North Atlanta, 925 North Point Pkwy Ste 130, Alpharetta, GA 30005, USA",
   "GEO": "34.078179;-84.26253059999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -271,14 +271,14 @@
    "2026-10-21T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-U9cH494ZVA9TGl2@events.lu.ma",
   "SUMMARY": "Experiential AI - Data, Security & Safety, AI Transformation (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-in-10-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-U9cH494ZVA9TGl2",
   "GEO": "39.86670130700668;-86.14513357287923",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -290,13 +290,13 @@
    "2026-10-22T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OxSBJMtraLgmuQW@events.lu.ma",
   "SUMMARY": "Batchery AI Startup Studio Office Hours (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-10-22\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Connecticut AI Collective & Kal Deutsch",
   "LOCATION": "https://luma.com/event/evt-OxSBJMtraLgmuQW",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -308,14 +308,14 @@
    "2026-10-22T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-iDZTW13Faw7P2PV@events.lu.ma",
   "SUMMARY": "Vibin' Out with Hartford AI Collective (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-10-22\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-iDZTW13Faw7P2PV",
   "GEO": "41.798433190775;-72.7107739323915",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -327,13 +327,13 @@
    "2026-10-22T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OQDWRC0pCEjTBB4@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Thursday, Oct 22",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-3btu\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-OQDWRC0pCEjTBB4",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -345,14 +345,14 @@
    "2026-10-22T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2ZYElGk5ePSEzwK@events.lu.ma",
   "SUMMARY": "Sandy Springs AI Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-10-22\n\nAddress:\nMutation Brewing and Distilling Company\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Mutation Brewing and Distilling Company, 5825 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9143451;-84.37880539999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -364,14 +364,14 @@
    "2026-10-22T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-eHOMQUNnWwAFT4n@events.lu.ma",
   "SUMMARY": "Women Shaping AI - From Conversation to Collective Action",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/e14x3s9a\n\nAddress:\nCheck event page for more details.\n\nHosted by Nirnaya Lohani, Leslie Koch & The AI Collective",
   "LOCATION": "https://luma.com/event/evt-eHOMQUNnWwAFT4n",
   "GEO": "40.435069347296036;-111.89387176390275",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -383,14 +383,14 @@
    "2026-10-22T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-KiMW7WynBokGkAN@events.lu.ma",
   "SUMMARY": "Multimodal Engineering Night - SF Community Meetup",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/a8sc4fa8\n\nAddress:\nCheck event page for more details.\n\nHosted by Adam Becker & 7 others",
   "LOCATION": "https://luma.com/event/evt-KiMW7WynBokGkAN",
   "GEO": "37.762300651504844;-122.38589395184226",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -402,14 +402,14 @@
    "2026-10-23T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wsrcQagXOiLOLET@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Guam",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-guam\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Jordan Elizaga",
   "LOCATION": "https://luma.com/event/evt-wsrcQagXOiLOLET",
   "GEO": "13.477157360406082;144.75647348951912",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -421,14 +421,14 @@
    "2026-10-23T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-iDkITFloEGBAmm9@events.lu.ma",
   "SUMMARY": "AI Collective Dutch Universities Chapter : Breaking Into Tech",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/4372klri\n\nAddress:\nNew University (NU) building Vrije Universiteit Amsterdam\nAmsterdam, Netherlands\n\nHosted by Noah Omar & 3 others",
   "LOCATION": "New University (NU) building Vrije Universiteit Amsterdam, De Boelelaan 1111, 1081 HV Amsterdam, Netherlands",
   "GEO": "52.334587299999995;4.8633861",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -440,13 +440,13 @@
    "2026-10-23T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-6TNMH9HpTBwcRwW@events.lu.ma",
   "SUMMARY": "Land AI — AI for Smarter Land Decisions",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/landai\n\nHosted by The AI Collective, Data Nyansa & David Asante-Darko",
   "LOCATION": "https://luma.com/event/evt-6TNMH9HpTBwcRwW",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -458,13 +458,13 @@
    "2026-10-23T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-QUFB5NFT2BnCBCJ@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Oct 23",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-q5f8\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-QUFB5NFT2BnCBCJ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -476,14 +476,14 @@
    "2026-10-23T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-CS37GIZHR8uutk9@events.lu.ma",
   "SUMMARY": "AI Collective & Suneet Bhatt Presents: Making Sense of Purpose",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ny-10-23\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Tejas Ravindra & Suneet Bhatt",
   "LOCATION": "https://luma.com/event/evt-CS37GIZHR8uutk9",
   "GEO": "40.762420560374096;-73.97195213657173",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -495,14 +495,14 @@
    "2026-10-23T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cbC4VBXQSnuw3l7@events.lu.ma",
   "SUMMARY": "The AI Era & What It Means To Be Human: Dinner & Dialogue",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/19sc1btx\n\nAddress:\nCheck event page for more details.\n\nHosted by Catherine McMillan & 4 others",
   "LOCATION": "https://luma.com/event/evt-cbC4VBXQSnuw3l7",
   "GEO": "40.75882329429632;-73.97894570207376",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -514,13 +514,13 @@
    "2026-10-23T22:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-rKvN9fFHB25nV8W@events.lu.ma",
   "SUMMARY": "Move with AIC x XCETRA (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ch-10-24\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-rKvN9fFHB25nV8W",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -532,14 +532,14 @@
    "2026-10-24T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-7YFCKInjIUaWcdQ@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Colombo, Sri Lanka",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-colombo-sri-lanka\n\nAddress:\nUniversity of Colombo School of Computing (UCSC)\nColombo, Sri Lanka\n\nHosted by AJ Green & 4 others",
   "LOCATION": "University of Colombo School of Computing (UCSC), UCSC Building Complex, 35 Reid Ave, Colombo 7, Sri Lanka",
   "GEO": "6.9022182;79.8611554",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -551,14 +551,14 @@
    "2026-10-24T03:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-s6WsQgaEbazwDOT@events.lu.ma",
   "SUMMARY": "Find Work Fast 2.0: Singapore-Malaysia Edition",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-avoc\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-s6WsQgaEbazwDOT",
   "GEO": "3.142211918941598;101.70067550662998",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -570,14 +570,14 @@
    "2026-10-24T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-HFNFJKCBzLfTr9N@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Islamabad",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-islamabad\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green & 5 others",
   "LOCATION": "https://luma.com/event/evt-HFNFJKCBzLfTr9N",
   "GEO": "33.733362644390255;73.09566721937858",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -589,14 +589,14 @@
    "2026-10-24T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Bw5ij5aGWG1PZJO@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Fredericksburg, Virginia",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-fredericksburg\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Fabio Garcia",
   "LOCATION": "https://luma.com/event/evt-Bw5ij5aGWG1PZJO",
   "GEO": "38.305487829249756;-77.47259044199106",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -608,14 +608,14 @@
    "2026-10-24T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-BBMeoO7vrS4xywH@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Detroit",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/detroith4h\n\nAddress:\nCheck event page for more details.\n\nHosted by Donovan Brown & 12 others",
   "LOCATION": "https://luma.com/event/evt-BBMeoO7vrS4xywH",
   "GEO": "42.36320396498661;-83.07093109743728",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -627,14 +627,14 @@
    "2026-10-24T13:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-bJtAnttehwga2ln@events.lu.ma",
   "SUMMARY": "Turn AI into Business Results - A Practical Prompt Workshop (w/ The AI Collective ATL)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-10-24\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 14 others",
   "LOCATION": "https://luma.com/event/evt-bJtAnttehwga2ln",
   "GEO": "33.8376833606459;-84.38068427890862",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -646,14 +646,14 @@
    "2026-10-25T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wgxiSRMhlpVuvP3@events.lu.ma",
   "SUMMARY": "Agentic Usage and Best Practices Discussion (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ma-10-25\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Maximilian Bänsch",
   "LOCATION": "https://luma.com/event/evt-wgxiSRMhlpVuvP3",
   "GEO": "49.48219353291498;8.477167510035827",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -665,14 +665,14 @@
    "2026-10-26T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-D7oSdqv0lytBSUj@events.lu.ma",
   "SUMMARY": "AI + Coffee in Cumming (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-10-26\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Sonal Shah Chandler & Mark Michelson",
   "LOCATION": "https://luma.com/event/evt-D7oSdqv0lytBSUj",
   "GEO": "34.154242775490616;-84.1717080239087",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -684,14 +684,14 @@
    "2026-10-26T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VZcj2J4Cbn2elGZ@events.lu.ma",
   "SUMMARY": "Who's Watching the AI? Insurance, Regulation & Hartford's Next Chapter (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-10-26\n\nAddress:\n10 Constitution Plaza\nhttps://nisreencain.com/s/AIC-directions\nHartford, CT\nUnited States\n\nHosted by The AI Collective, Nisreen Cain & Yvette Standberry",
   "LOCATION": "10 Constitution Plaza, Hartford, CT 06103, USA",
   "GEO": "41.766373099999996;-72.6701382",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -703,13 +703,13 @@
    "2026-10-26T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-kxdxH3hBhqk5NVa@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Oct 26",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-apjg\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-kxdxH3hBhqk5NVa",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -721,14 +721,14 @@
    "2026-10-26T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-JuQAqfDHDz7kNwq@events.lu.ma",
   "SUMMARY": "AI Open Mic and Networking (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-cl-10-26\n\nAddress:\nMissing Falls Brewery\nAkron, OH\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Missing Falls Brewery, 540 S Main St Ste 112, Akron, OH 44311, USA",
   "GEO": "41.0705056;-81.52679309999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -740,13 +740,13 @@
    "2026-10-27T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OQqOifrE4xfaj7A@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Oct 27",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-hwiv\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-OQqOifrE4xfaj7A",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -758,14 +758,14 @@
    "2026-10-27T16:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-P8hjgdJ7RSxxEcT@events.lu.ma",
   "SUMMARY": "Office Hours (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/tol-office-hours-10-27-26\n\nAddress:\nTolHouse\nToledo, OH\nUnited States\n\nHosted by The AI Collective & Justin Beaudry",
   "LOCATION": "TolHouse, 1447 N Summit St, Toledo, OH 43604, USA",
   "GEO": "41.6610659;-83.5183677",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -777,13 +777,13 @@
    "2026-10-28T07:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-71gFZhTrTj6puIX@events.lu.ma",
   "SUMMARY": "AI Careers Beyond Coding: Start Your Next Chapter in 90 Days(w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-si-10-28\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-71gFZhTrTj6puIX",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -795,13 +795,13 @@
    "2026-10-28T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-7F3C0C3ytSqWHMl@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Oct 28",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-6ieo\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-7F3C0C3ytSqWHMl",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -813,14 +813,14 @@
    "2026-10-28T13:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-rGH5iCxeKJ6LEte@events.lu.ma",
   "SUMMARY": "The AI Collective Poland: AI-Human Synergy (Wrocław)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-po-10-28\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-rGH5iCxeKJ6LEte",
   "GEO": "51.09017146968304;17.027220516410267",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -832,14 +832,14 @@
    "2026-10-28T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-bXi5ldKiQxytYFc@events.lu.ma",
   "SUMMARY": "AI Tasting Room (w/ The AI Collective Fayetteville)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fa-10-28\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-bXi5ldKiQxytYFc",
   "GEO": "33.44917862424556;-84.4577245508982",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -851,14 +851,14 @@
    "2026-10-29T05:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-bSdzBUM0F1N3KF5@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Bangladesh",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-bangladesh\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green & Mohammed Asif",
   "LOCATION": "https://luma.com/event/evt-bSdzBUM0F1N3KF5",
   "GEO": "23.822894600103922;90.4315721635408",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -870,14 +870,14 @@
    "2026-10-29T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-A4jGJcDp29pNig5@events.lu.ma",
   "SUMMARY": "Hack for Humanity : London (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/hack-for-humanity-london-aic\n\nAddress:\nCorgi Cafe\nLondon, United Kingdom\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "Corgi Cafe, 74 Great Eastern St, London EC2A 3JL, UK",
   "GEO": "51.525692199999995;-0.0824866",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -889,13 +889,13 @@
    "2026-10-29T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-8tIYJ2mUgotBa1A@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Thursday, Oct 29",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-ffuz\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-8tIYJ2mUgotBa1A",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -907,13 +907,13 @@
    "2026-10-29T11:10",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-WO935eQeLToWpKY@events.lu.ma",
   "SUMMARY": "Responsible AI, AI Policy and Running a Startup with Andrew Gamino-Cheong, Trustible: AI Collective Podcast Live (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-kb48\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-WO935eQeLToWpKY",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -925,13 +925,13 @@
    "2026-10-29T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-G1sGYRBmczdpgEC@events.lu.ma",
   "SUMMARY": "Harness²: Recursive Agent Harnessing with Ruiyao Xu, Northwestern: AI Collective Podcast Live",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/c5frl1fn\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green",
   "LOCATION": "https://luma.com/event/evt-G1sGYRBmczdpgEC",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -943,14 +943,14 @@
    "2026-10-29T15:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-YxjMCaUUEmClGMi@events.lu.ma",
   "SUMMARY": "Founding meeting, Denmark chapter - in Copenhagen (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-de-10-29\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Claus Mackinney-Valentin & Neelima Misra",
   "LOCATION": "https://luma.com/event/evt-YxjMCaUUEmClGMi",
   "GEO": "55.67668571885366;12.574385510996137",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -962,14 +962,14 @@
    "2026-10-29T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-I2e50xikKDu3qWk@events.lu.ma",
   "SUMMARY": "Novedades IA Bucaramanga",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/novedades\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Sthefany Diaz Arias",
   "LOCATION": "https://luma.com/event/evt-I2e50xikKDu3qWk",
   "GEO": "7.124385467045045;-73.1180326878342",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -981,14 +981,14 @@
    "2026-10-29T16:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tfhTEA71RgnRHDl@events.lu.ma",
   "SUMMARY": "AI After Hours: Demo Night 🚀 (w / AI Collective Halifax)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-demonight\n\nAddress:\n1800 Argyle St unit 801\nHalifax, NS\nCanada\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "1800 Argyle St unit 801, Halifax, NS B3J 3N8, Canada",
   "GEO": "44.6483385;-63.575904400000006",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1000,14 +1000,14 @@
    "2026-10-30T02:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wws2NBE1A66vP6H@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Adelaide",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-adelaide\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green & 11 others",
   "LOCATION": "https://luma.com/event/evt-wws2NBE1A66vP6H",
   "GEO": "-34.92765498221352;138.6049799510049",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1019,13 +1019,13 @@
    "2026-10-30T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OPKLmgTnNeWLXgp@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Oct 30",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-xg7t\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-OPKLmgTnNeWLXgp",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1037,14 +1037,14 @@
    "2026-10-30T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XRAIaV428zPd9sZ@events.lu.ma",
   "SUMMARY": "Stripe Community x Ecom North: AI Images in Ecommerce @ Ideogram",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-image\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 8 others",
   "LOCATION": "https://luma.com/event/evt-XRAIaV428zPd9sZ",
   "GEO": "43.65102522083217;-79.38047231045437",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1056,14 +1056,14 @@
    "2026-10-30T22:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ETuC3N20eLprprb@events.lu.ma",
   "SUMMARY": "Expert Today, Expired Tomorrow?",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261031\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jean Ng & FIRUZ ALIMOV",
   "LOCATION": "https://luma.com/event/evt-ETuC3N20eLprprb",
   "GEO": "3.0306966705303893;101.61484965227396",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1075,14 +1075,14 @@
    "2026-10-31T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-CUqVoYIW9bJWKoe@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Abidjan",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-abidjan\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green & 5 others",
   "LOCATION": "https://luma.com/event/evt-CUqVoYIW9bJWKoe",
   "GEO": "5.354530556776851;-4.010477824948055",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1094,14 +1094,14 @@
    "2026-10-31T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-jf8Emc4LLoKpo90@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Research Triangle",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-research-triangle\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-jf8Emc4LLoKpo90",
   "GEO": "35.783804308725365;-78.68126724477729",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1113,14 +1113,14 @@
    "2026-11-02T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-CTbtnmRFGDkapqM@events.lu.ma",
   "SUMMARY": "AI Day at FGCU: Southwest Florida AI Expo Day Hosted by FGCU (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-na-11-2\n\nAddress:\nHarvey and Janet Cohen Student Union\nFort Myers, FL\nUnited States\n\nHosted by The AI Collective & Chris Young",
   "LOCATION": "Harvey and Janet Cohen Student Union, 11090 Fgcu Blvd N, Fort Myers, FL 33965, USA",
   "GEO": "26.4660389;-81.7719822",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1132,13 +1132,13 @@
    "2026-11-02T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-uJzKDFxZTQB2236@events.lu.ma",
   "SUMMARY": "UCD Builds - Pilots and Prototypes (w/ The AI Collective and Lovable)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-10-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Ashley Nichols",
   "LOCATION": "https://luma.com/event/evt-uJzKDFxZTQB2236",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1150,13 +1150,13 @@
    "2026-11-02T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AanmdJB2qk4tQeX@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 2",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-pee8\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-AanmdJB2qk4tQeX",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1168,14 +1168,14 @@
    "2026-11-02T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-eMuvDF5X29IxYZX@events.lu.ma",
   "SUMMARY": "Vibe Night in Sandy Springs (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-2\n\nAddress:\nHudson Grille Sandy Springs\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Hudson Grille Sandy Springs, 6317 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9274497;-84.3784171",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1187,14 +1187,14 @@
    "2026-11-02T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cdjimq5XabroyPD@events.lu.ma",
   "SUMMARY": "Movie Night: The AI Doc",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aidoc-fll\n\nAddress:\nSavor Cinema Fort Lauderdale\nParking is provided in garage on west side of theater (follow signs).\nFort Lauderdale, FL\nUnited States\n\nHosted by The AI Collective, Aman Sharma & Charles Whiteman",
   "LOCATION": "Savor Cinema Fort Lauderdale, 503 SE 6th St, Fort Lauderdale, FL 33301, USA",
   "GEO": "26.1150164;-80.1382521",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1206,14 +1206,14 @@
    "2026-11-02T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-9OlaO8MvDCRnI5c@events.lu.ma",
   "SUMMARY": "AI & Humans | The Conscious Future",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-bos-humans\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 7 others",
   "LOCATION": "https://luma.com/event/evt-9OlaO8MvDCRnI5c",
   "GEO": "42.36320396498661;-71.08959361687741",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1225,13 +1225,13 @@
    "2026-11-02T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-IQRkkDPErtVT2zC@events.lu.ma",
   "SUMMARY": "Lunch with a Side of AI (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-nz-11-3\n\nHosted by The AI Collective, Nadia Ellis & Amanda Long",
   "LOCATION": "https://luma.com/event/evt-IQRkkDPErtVT2zC",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1243,14 +1243,14 @@
    "2026-11-02T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-5v4yxP100WRnUhx@events.lu.ma",
   "SUMMARY": "AI Meetup Peachtree Corners (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gw-11-2\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Dave Smith DTM & Mark Michelson",
   "LOCATION": "https://luma.com/event/evt-5v4yxP100WRnUhx",
   "GEO": "33.98157400375713;-84.21502940325847",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1262,14 +1262,14 @@
    "2026-11-03T12:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-z3rbD1whgFvgVAk@events.lu.ma",
   "SUMMARY": "El Pulso de la Innovación: IA y el Futuro de los Sistemas de Salud",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/zgeljoa3\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Beatriz Mariana Nuñez & Camilo Ramírez",
   "LOCATION": "https://luma.com/event/evt-z3rbD1whgFvgVAk",
   "GEO": "10.430272992525673;-66.85395541647193",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1281,13 +1281,13 @@
    "2026-11-03T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-eQ9tPswvEDl3CgH@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Nov 3",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-54bg\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-eQ9tPswvEDl3CgH",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1299,14 +1299,14 @@
    "2026-11-03T13:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-fy28QTuW3NfubRc@events.lu.ma",
   "SUMMARY": "Future of work & AI Roundtable (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/Futureofwork_roundtable\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-fy28QTuW3NfubRc",
   "GEO": "41.40273392221911;2.1917005262106386",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1318,13 +1318,13 @@
    "2026-11-03T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-LFeTkot9xgTmOV8@events.lu.ma",
   "SUMMARY": "Stamford AI Meetup | Lightning Talks/Open Mic | w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-11-3\n\nAddress:\nPoint Cafè - 2200 Atlantic St., Stamford (Harbor Point)\n\nHosted by The AI Collective, Darrell DeMakes & Tara DeMakes",
   "LOCATION": "Point Cafè - 2200 Atlantic St., Stamford (Harbor Point)",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1336,14 +1336,14 @@
    "2026-11-04T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-MAl8Ld07qoOPe76@events.lu.ma",
   "SUMMARY": "AI, Human & Trust: Rethinking Decision-Making",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fi-11-4\n\nAddress:\nDesign Factory\nAalto Design Factory, The Hub venue\nEspoo, Finland\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Design Factory, Puumiehenkuja 5A, 02150 Espoo, Finland",
   "GEO": "60.188037200000004;24.824360499999997",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1355,14 +1355,14 @@
    "2026-11-04T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-bP253rO9Pa65ybr@events.lu.ma",
   "SUMMARY": "AI Sovereignty in Practice: Global, Local or Hybrid? (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-sovereignty\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Neelima Misra & Karin Nissfolk",
   "LOCATION": "https://luma.com/event/evt-bP253rO9Pa65ybr",
   "GEO": "59.335105319956824;18.05995297805643",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1374,13 +1374,13 @@
    "2026-11-04T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-QW6806TDKTrZbCh@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Nov 4",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-zdpw\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-QW6806TDKTrZbCh",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1392,13 +1392,13 @@
    "2026-11-04T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-UIXrplPWppKOxzG@events.lu.ma",
   "SUMMARY": "AIC Education: From AI Tools to AI Teammates (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gl-11-4\n\nHosted by The AI Collective, Abraham & Lena Shakurova",
   "LOCATION": "https://luma.com/event/evt-UIXrplPWppKOxzG",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1410,14 +1410,14 @@
    "2026-11-04T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-hKEEa11EnG7WHcb@events.lu.ma",
   "SUMMARY": "Brookhaven Monthly Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-4\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 13 others",
   "LOCATION": "https://luma.com/event/evt-hKEEa11EnG7WHcb",
   "GEO": "33.86286422319037;-84.33140794223827",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1429,14 +1429,14 @@
    "2026-11-04T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-b1tA7EY7ed948IF@events.lu.ma",
   "SUMMARY": "AI & the Next Generation: Opportunities, Risks, and What’s Ahead (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-tr-11-4\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-b1tA7EY7ed948IF",
   "GEO": "37.708341660338135;-121.85972490621803",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1448,14 +1448,14 @@
    "2026-11-05T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AOgOFneJs0qSo64@events.lu.ma",
   "SUMMARY": "AI x Energy: From Algorithms to Real-World Impact (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-po-11-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-AOgOFneJs0qSo64",
   "GEO": "50.046964307126586;19.928731482634134",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1467,14 +1467,14 @@
    "2026-11-05T12:15",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-7C0ZQLywR0fDGN6@events.lu.ma",
   "SUMMARY": "Hackathon: Build night for HR people! (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-11-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Jenny Andersson",
   "LOCATION": "https://luma.com/event/evt-7C0ZQLywR0fDGN6",
   "GEO": "55.61193492945361;12.996355401436603",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1486,14 +1486,14 @@
    "2026-11-05T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Sw0i9B1BEHCTo7b@events.lu.ma",
   "SUMMARY": "The AI SOCIAL: presented by AI Collective Bucharest & Beta Nights by ambasada",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-social\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 7 others",
   "LOCATION": "https://luma.com/event/evt-Sw0i9B1BEHCTo7b",
   "GEO": "44.438826491866166;26.105466453942398",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1505,13 +1505,13 @@
    "2026-11-05T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DuCA017IVSyLIuL@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Thursday, Nov 5",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-3011\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-DuCA017IVSyLIuL",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1523,14 +1523,14 @@
    "2026-11-05T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ak8XxT3ylqQ1g0N@events.lu.ma",
   "SUMMARY": "The AI Collective #3 Prague Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-collective-meetup-3-prague\n\nAddress:\nTOK\nHlavní město Praha, Czechia\n\nHosted by The AI Collective, Mikoláš Belec & Lisa Ljubčič",
   "LOCATION": "TOK, Nitranská 985/13, 130 00 Praha 3-Vinohrady, Czechia",
   "GEO": "50.0764498;14.450232199999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1542,14 +1542,14 @@
    "2026-11-05T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Y4QRsXJ29vijmPq@events.lu.ma",
   "SUMMARY": "Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ma-11-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-Y4QRsXJ29vijmPq",
   "GEO": "32.62540469243375;-83.6903363587827",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1561,14 +1561,14 @@
    "2026-11-05T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VkFEPNGT2ZAKlkd@events.lu.ma",
   "SUMMARY": "Beyond the Chat Window (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sp-11-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "https://luma.com/event/evt-VkFEPNGT2ZAKlkd",
   "GEO": "27.63239937647387;-80.39205513134297",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1580,14 +1580,14 @@
    "2026-11-05T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-BPZblyJIJJvSSdL@events.lu.ma",
   "SUMMARY": "ATL Build League",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-5-a\n\nAddress:\nMutation Brewing and Distilling Company\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & Meredith Sommers",
   "LOCATION": "Mutation Brewing and Distilling Company, 5825 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9143451;-84.37880539999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1599,14 +1599,14 @@
    "2026-11-05T19:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XtDWw9rd4pFJLmL@events.lu.ma",
   "SUMMARY": "OpenAI DevDay Exchange Community: Kansas City",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/CodexKC2026\n\nAddress:\nTech Central\nKansas City, MO\nUnited States\n\nHosted by Daniel Green & The AI Collective",
   "LOCATION": "Tech Central, 710 Central St, Kansas City, MO 64105, USA",
   "GEO": "39.1054263;-94.58654589999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1618,14 +1618,14 @@
    "2026-11-06T07:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XGRPYQFKWklZGzk@events.lu.ma",
   "SUMMARY": "Beyond the Narrative: Leadership, Workforce Transformation and the Conversations That Matter",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261106\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-XGRPYQFKWklZGzk",
   "GEO": "3.131420120708256;101.68704841582775",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1637,13 +1637,13 @@
    "2026-11-06T05:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-UScN9TtaoEvRwK3@events.lu.ma",
   "SUMMARY": "Building Together: Master Mentor Programme (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-5\n\nHosted by The AI Collective",
   "LOCATION": "https://luma.com/event/evt-UScN9TtaoEvRwK3",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1655,14 +1655,14 @@
    "2026-11-06T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-q3f1DOKmQ1oiCc5@events.lu.ma",
   "SUMMARY": "Building Together: Your Path To Becoming An FDE (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-6\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, TheBlock . & Chada El Islam Benmahcene",
   "LOCATION": "https://luma.com/event/evt-q3f1DOKmQ1oiCc5",
   "GEO": "25.222231104360674;55.28596991185634",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1674,13 +1674,13 @@
    "2026-11-06T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-BO1GNYKwbg43EtM@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Nov 6",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-ciey\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-BO1GNYKwbg43EtM",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1692,14 +1692,14 @@
    "2026-11-06T12:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-uuEd40vDgWsF3Lr@events.lu.ma",
   "SUMMARY": "Lunch In Lawrenceville Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gw-11-6\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Dave Smith DTM & Mark Michelson",
   "LOCATION": "https://luma.com/event/evt-uuEd40vDgWsF3Lr",
   "GEO": "33.95639314121267;-83.98800130106375",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1711,14 +1711,14 @@
    "2026-11-07T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-otM8OWDG8ju3U5J@events.lu.ma",
   "SUMMARY": "Build Night: Ship Something Businesses Need",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/build-night\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-otM8OWDG8ju3U5J",
   "GEO": "48.845477437147764;2.377807133421385",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1730,14 +1730,14 @@
    "2026-11-07T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-3BvL5S4AvzBGBAE@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Portland, OR",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-pdx\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 14 others",
   "LOCATION": "https://luma.com/event/evt-3BvL5S4AvzBGBAE",
   "GEO": "45.50721451696711;-122.67769302060313",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1749,14 +1749,14 @@
    "2026-11-08T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-S7pEPwssH2qbFCM@events.lu.ma",
   "SUMMARY": "Suwanee - Claude SMB Trainer Workshop (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gw-11-8\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-S7pEPwssH2qbFCM",
   "GEO": "34.060713857468315;-84.04790910297079",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1768,13 +1768,13 @@
    "2026-11-09T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GMe9QbvBI0h51QJ@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 9",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-mn5j\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-GMe9QbvBI0h51QJ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1786,13 +1786,13 @@
    "2026-11-09T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VpQxGO9M0yYQaCK@events.lu.ma",
   "SUMMARY": "AI Roundtable #29: Work Rewritten: AI, Jobs, Opportunity, and Impact (w/ The AI Collective KC & Voyage Consulting)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kc-roundtable29\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-VpQxGO9M0yYQaCK",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1804,14 +1804,14 @@
    "2026-11-10T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-xhDJ7MqWC9hXAsC@events.lu.ma",
   "SUMMARY": "AI Deathbots : A harmless way to live eternally?",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ta-11-10\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-xhDJ7MqWC9hXAsC",
   "GEO": "25.042367800471638;121.55578594432438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1823,14 +1823,14 @@
    "2026-11-10T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-CooCYRlCWlB9qd2@events.lu.ma",
   "SUMMARY": "Built with AI: The Defensive Pedal Story (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-br-11-10\n\nAddress:\nCentrul de Afaceri, Transfer Tehnologic și Incubator de Afaceri (CATTIA) Brașov\nBrașov, Romania\n\nHosted by The AI Collective & Sabina",
   "LOCATION": "Centrul de Afaceri, Transfer Tehnologic și Incubator de Afaceri (CATTIA) Brașov, Strada Institutului 35, 500484 Brașov, Romania",
   "GEO": "45.6698698;25.5453691",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1842,13 +1842,13 @@
    "2026-11-10T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VedzpsZg0ssgTKU@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Nov 10",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-xy5g\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-VedzpsZg0ssgTKU",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1860,14 +1860,14 @@
    "2026-11-10T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-uNpE9N7035NSE2Z@events.lu.ma",
   "SUMMARY": "⚡ US Grid Instability Threatens AI Growth (w/AI Collective Hartford)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-11-10\n\nAddress:\n10 Constitution Plaza\nhttps://nisreencain.com/s/AIC-directions\nHartford, CT\nUnited States\n\nHosted by The AI Collective & Nisreen Cain",
   "LOCATION": "10 Constitution Plaza, Hartford, CT 06103, USA",
   "GEO": "41.766373099999996;-72.6701382",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1879,14 +1879,14 @@
    "2026-11-10T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-8rCNaBqXW50titg@events.lu.ma",
   "SUMMARY": "Vibe Night Midtown - Claude + Codex (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-10\n\nAddress:\nHudson Grille Midtown\nUpstairs\nAtlanta, GA\nUnited States\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "Hudson Grille Midtown, 942 Peachtree St NE, Atlanta, GA 30309, USA",
   "GEO": "33.7804666;-84.3843203",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1898,14 +1898,14 @@
    "2026-11-10T20:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-8RTiAM45RYZlqeP@events.lu.ma",
   "SUMMARY": "Finweek KL Founding Edition",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-finweek-kl-2026\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jean Ng & FIRUZ ALIMOV",
   "LOCATION": "https://luma.com/event/evt-8RTiAM45RYZlqeP",
   "GEO": "3.149406451097164;101.69268644169568",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1917,13 +1917,13 @@
    "2026-11-11T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vhCjwyfSfOgFRQP@events.lu.ma",
   "SUMMARY": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-4\n\nHosted by The AI Collective",
   "LOCATION": "https://luma.com/event/evt-vhCjwyfSfOgFRQP",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1935,13 +1935,13 @@
    "2026-11-11T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-rslY6YSeBOMsHO3@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Nov 11",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-3qom\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-rslY6YSeBOMsHO3",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1953,14 +1953,14 @@
    "2026-11-11T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-5tgfW2uIjd1adjh@events.lu.ma",
   "SUMMARY": "AI 201: Why the Prompt Was Never the Problem (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-11-1\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-5tgfW2uIjd1adjh",
   "GEO": "34.064311123546105;-84.29079767921547",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1972,14 +1972,14 @@
    "2026-11-11T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-iQX8cOADQosDgnE@events.lu.ma",
   "SUMMARY": "AI Learning and Sharing (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-in-11-11\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-iQX8cOADQosDgnE",
   "GEO": "39.909868499940046;-86.07584383101234",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -1991,14 +1991,14 @@
    "2026-11-11T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-CWK517ouuTo81hA@events.lu.ma",
   "SUMMARY": "The Human Side of AI",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/human-side-ai\n\nAddress:\nUnion Craft Brewing\nBaltimore, MD\nUnited States\n\nHosted by The AI Collective, Khalif Cooper & Snehalraj Chugh",
   "LOCATION": "Union Craft Brewing, 1700 W 41st St #420, Baltimore, MD 21211, USA",
   "GEO": "39.3365704;-76.6444502",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2010,13 +2010,13 @@
    "2026-11-11T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-5RAbNSf2zNssESZ@events.lu.ma",
   "SUMMARY": "AI Collective Detroit x Codalio : Building apps with Codalio",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-de-11-11\n\nHosted by The AI Collective & 9 others",
   "LOCATION": "https://luma.com/event/evt-5RAbNSf2zNssESZ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2028,13 +2028,13 @@
    "2026-11-11T20:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-fvlLOXjYocCJY49@events.lu.ma",
   "SUMMARY": "Put AI to Work with ChatGPT Dots",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/e9q4tcbr\n\nHosted by Bill Raymond & 3 others",
   "LOCATION": "https://luma.com/event/evt-fvlLOXjYocCJY49",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2046,14 +2046,14 @@
    "2026-11-12T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-HKllaEfj1us4Du3@events.lu.ma",
   "SUMMARY": "Lovable night: Not just vibe idea but live it! (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/LovableTaipeiNov\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-HKllaEfj1us4Du3",
   "GEO": "25.042367800471638;121.55578594432438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2065,14 +2065,14 @@
    "2026-11-12T06:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-P5tLPOhWHDfQd3y@events.lu.ma",
   "SUMMARY": "Agentic AI Developer Meet – Hyderabad",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/9aq40j1m\n\nAddress:\nT-Hub\nThe Oasis, 7th Floor, T-Hub\nHyderabad, India\n\nHosted by Shiv Gupta, The AI Collective & AJ Green",
   "LOCATION": "T-Hub, Plot No 1/C, Sy No 83/1, Raidurgam, Knowledge City Rd, panmaktha, Madhapur, Hyderabad, Serilingampalle (M), Telangana 500032, India",
   "GEO": "17.4339057;78.3788131",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2084,13 +2084,13 @@
    "2026-11-12T08:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wTYo2LTwam9A61L@events.lu.ma",
   "SUMMARY": "Build an AI Search Agent in Claude Cowork, No Code (Free Live Lesson)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/9lqxm8i0\n\nHosted by Anna, The AI Collective & AJ Green",
   "LOCATION": "https://luma.com/event/evt-wTYo2LTwam9A61L",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2102,13 +2102,13 @@
    "2026-11-12T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-M6XQzwa0Xi5JwOd@events.lu.ma",
   "SUMMARY": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-11-12\n\nAddress:\nShippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2120,13 +2120,13 @@
    "2026-11-12T10:45",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-sl8385voKsJNaht@events.lu.ma",
   "SUMMARY": "Collective Intelligence with AJ & Catherine: Thursday, Nov 12",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-lr6x\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-sl8385voKsJNaht",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2138,13 +2138,13 @@
    "2026-11-12T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wCBOSEv9Wur0ZMC@events.lu.ma",
   "SUMMARY": "Lunch & Hack: The Browser Is Becoming an AI Runtime (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gl-11-12\n\nHosted by The AI Collective & Adelina Martiniuc",
   "LOCATION": "https://luma.com/event/evt-wCBOSEv9Wur0ZMC",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2156,14 +2156,14 @@
    "2026-11-12T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-fVhDGvUMLSnpNBP@events.lu.ma",
   "SUMMARY": "Embed payments into your platform or marketplace",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/stripe-connect\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-fVhDGvUMLSnpNBP",
   "GEO": "43.64742795475439;-79.38244838776497",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2175,14 +2175,14 @@
    "2026-11-13T02:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-MvSVfYJgl6dvp2x@events.lu.ma",
   "SUMMARY": "BeyondFest 2026",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-beyondfest26\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jean Ng & FIRUZ ALIMOV",
   "LOCATION": "https://luma.com/event/evt-MvSVfYJgl6dvp2x",
   "GEO": "3.145809185019374;101.70427820865649",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2194,13 +2194,13 @@
    "2026-11-13T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-I6po9LtHptnGWy8@events.lu.ma",
   "SUMMARY": "Building Trust Together: Global AI Governance Dialogue Series (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-13\n\nHosted by The AI Collective & AI Governance Corridor",
   "LOCATION": "https://luma.com/event/evt-I6po9LtHptnGWy8",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2212,13 +2212,13 @@
    "2026-11-13T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-oUoYnSnYuJ7wIpN@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Nov 13",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-wmhn\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-oUoYnSnYuJ7wIpN",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2230,14 +2230,14 @@
    "2026-11-13T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-xeKtMYSJRYeGIWd@events.lu.ma",
   "SUMMARY": "The Next Frontier | Launchpad",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/xe05zhe1\n\nAddress:\n5555 Greenwich Rd\nVirginia Beach, VA\nUnited States\n\nHosted by Rinny J & 8 others",
   "LOCATION": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
   "GEO": "36.8425487;-76.1788416",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2249,14 +2249,14 @@
    "2026-11-14T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-4YiWD2zoFAppgLr@events.lu.ma",
   "SUMMARY": "AI Walk n Talk - Sandy Springs (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-14\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 15 others",
   "LOCATION": "https://luma.com/event/evt-4YiWD2zoFAppgLr",
   "GEO": "33.9887685359127;-84.3240898080191",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2268,14 +2268,14 @@
    "2026-11-14T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VAOXH7BZ2f6vr7s@events.lu.ma",
   "SUMMARY": "Hack for Humanity: Salt Lake City",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/h4h-salt-lake-city\n\nAddress:\nCheck event page for more details.\n\nHosted by AJ Green & 4 others",
   "LOCATION": "https://luma.com/event/evt-VAOXH7BZ2f6vr7s",
   "GEO": "40.7660178264519;-111.89234118345537",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2287,14 +2287,14 @@
    "2026-11-14T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OpI2IXkKV4qJO4D@events.lu.ma",
   "SUMMARY": "The Next Frontier | Mission Control",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/rcgp5z5x\n\nAddress:\n5555 Greenwich Rd\nVirginia Beach, VA\nUnited States\n\nHosted by Rinny J & 8 others",
   "LOCATION": "5555 Greenwich Rd, Virginia Beach, VA 23462, USA",
   "GEO": "36.8425487;-76.1788416",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2306,13 +2306,13 @@
    "2026-11-15T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-dp0FYHETqERaWA8@events.lu.ma",
   "SUMMARY": "How AI Is Reshaping the World of Pre-Sales - Chennai Edition (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ch-11-15\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-dp0FYHETqERaWA8",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2324,14 +2324,14 @@
    "2026-11-16T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-HFAnmgcKipHipsK@events.lu.ma",
   "SUMMARY": "AI build & distribution workshop @ SLUSH",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fi-11-16\n\nAddress:\nHive Helsinki\nArrival instructions: Type 'Hive Helsinki' in your maps application to see the exact location of the entrance.\nThe entire campus is accessible.\nHelsinki, Finland\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Hive Helsinki, Haapaniemenkatu 5, 00530 Helsinki, Finland",
   "GEO": "60.18068449999999;24.9584314",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2343,13 +2343,13 @@
    "2026-11-16T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AObtrZzp5pBxvqV@events.lu.ma",
   "SUMMARY": "AI & Beyond - Navigating Opportunities in an AI-Driven World (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-ws-series-2\n\nHosted by The AI Collective, Neelima Misra & Nithya Narayanan",
   "LOCATION": "https://luma.com/event/evt-AObtrZzp5pBxvqV",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2361,13 +2361,13 @@
    "2026-11-16T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-OMGXQbOez1tiVeB@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 16",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-gt6z\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-OMGXQbOez1tiVeB",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2379,13 +2379,13 @@
    "2026-11-17T16:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-SPw2EENLbIPAMB1@events.lu.ma",
   "SUMMARY": "PROMPT: New York",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/d49b833j\n\nHosted by Emrah Kurtulmus & CT Turanli",
   "LOCATION": "https://luma.com/event/evt-SPw2EENLbIPAMB1",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2397,14 +2397,14 @@
    "2026-11-16T17:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VIgm8X0OcIL2wa7@events.lu.ma",
   "SUMMARY": "AI and the Future of Work (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sa-11-16\n\nAddress:\nOracle do Brasil Sistemas\nSão Paulo, SP\nBrazil\n\nHosted by The AI Collective, Luiz Real & Edd Martins",
   "LOCATION": "Oracle do Brasil Sistemas, R. Dr. José Aureo Bustamante, 455 - Chácara Santo Antônio (Zona Sul), São Paulo - SP, 04710-090, Brazil",
   "GEO": "-23.623945199999998;-46.6972474",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2416,14 +2416,14 @@
    "2026-11-20",
    true
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2qHFv5XIrPkPqqy@events.lu.ma",
   "SUMMARY": "Smart Nation Expo 2026",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-sne2026\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-2qHFv5XIrPkPqqy",
   "GEO": "3.1781845797194137;101.6695022117251",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2435,14 +2435,14 @@
    "2026-11-17T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-RAp0BO7hQilm0J6@events.lu.ma",
   "SUMMARY": "Code Meets Animation: LottieFiles x The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ta-11-17\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-RAp0BO7hQilm0J6",
   "GEO": "25.042367800471638;121.55578594432438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2454,13 +2454,13 @@
    "2026-11-17T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-SLnRxJaSc3APfiT@events.lu.ma",
   "SUMMARY": "Building Trust Together: The AI Governance Dialogue (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-17\n\nHosted by The AI Collective & AI Governance Corridor",
   "LOCATION": "https://luma.com/event/evt-SLnRxJaSc3APfiT",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2472,13 +2472,13 @@
    "2026-11-17T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cFkB2NkRcS2w5xU@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Nov 17",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-nr5q\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-cFkB2NkRcS2w5xU",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2490,14 +2490,14 @@
    "2026-11-18T02:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-PiBjiykQ8dchfYA@events.lu.ma",
   "SUMMARY": "GBS Global Summit 2026",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-ggs2026\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-PiBjiykQ8dchfYA",
   "GEO": "3.138614652863822;101.64663497623218",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2509,14 +2509,14 @@
    "2026-11-18T04:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-saszhj6lQHIVkaa@events.lu.ma",
   "SUMMARY": "Solo Travellers' Tea Break",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261118\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-saszhj6lQHIVkaa",
   "GEO": "3.138614652863822;101.65023767825869",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2528,13 +2528,13 @@
    "2026-11-18T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-3CtqKWoMhwqp50o@events.lu.ma",
   "SUMMARY": "Collective Intelligence with AJ & Catherine: Wednesday, Nov 18",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-ey6f\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-3CtqKWoMhwqp50o",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2546,13 +2546,13 @@
    "2026-11-18T12:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-6YqNoKFO4uJK5W0@events.lu.ma",
   "SUMMARY": "AI Collective Connect: Madrid × Barcelona (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/AICollective_Madrid_Barcelona\n\nHosted by The AI Collective & 7 others",
   "LOCATION": "https://luma.com/event/evt-6YqNoKFO4uJK5W0",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2564,14 +2564,14 @@
    "2026-11-18T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-F9edBQxjs3N54YC@events.lu.ma",
   "SUMMARY": "Agent Demo Night (w/ The AI Collective Atlanta)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-18\n\nAddress:\nTech North Atlanta\nAlpharetta, GA\nUnited States\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "Tech North Atlanta, 925 North Point Pkwy Ste 130, Alpharetta, GA 30005, USA",
   "GEO": "34.078179;-84.26253059999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2583,14 +2583,14 @@
    "2026-11-18T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GQFLY0j6fGr4CIo@events.lu.ma",
   "SUMMARY": "Building With AI | ART-ificial Intelligence | w/The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-11-18\n\nAddress:\nSerendipity Labs - Stamford\nStamford, CT\nUnited States\n\nHosted by Isadore Johnson & 4 others",
   "LOCATION": "Serendipity Labs - Stamford, 700 Canal St First Floor, Stamford, CT 06902, USA",
   "GEO": "41.0446451;-73.53203479999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2602,14 +2602,14 @@
    "2026-11-18T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-jdo5V0Z6S8CAomn@events.lu.ma",
   "SUMMARY": "Fayetteville AI Tasting Monthly Meeting (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fa-11-18\n\nAddress:\nRevival Wines\nFayetteville, GA\nUnited States\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "Revival Wines, 140 W Lanier Ave, Fayetteville, GA 30214, USA",
   "GEO": "33.4484657;-84.4559491",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2621,13 +2621,13 @@
    "2026-11-18T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ef1ewezdW777hbC@events.lu.ma",
   "SUMMARY": "Ship Happens 🚀 Turn Your Idea Into an AI Business in 4 Weeks: Launch & Week 1 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ny-11-18\n\nHosted by The AI Collective & Kirsten Co",
   "LOCATION": "https://luma.com/event/evt-ef1ewezdW777hbC",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2639,14 +2639,14 @@
    "2026-11-18T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-zPNg5Q96GCdlKqF@events.lu.ma",
   "SUMMARY": "Engineering the Future of Media - Seattle Community Meetup",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/zzs80ht1\n\nAddress:\nCheck event page for more details.\n\nHosted by Adam Becker & 5 others",
   "LOCATION": "https://luma.com/event/evt-zPNg5Q96GCdlKqF",
   "GEO": "47.615212438546706;-122.35335971894872",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2658,14 +2658,14 @@
    "2026-11-18T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vd4qCsAwVm1Rdxt@events.lu.ma",
   "SUMMARY": "AI and the New Abundance and Scarcity, with Mustafa Suleyman, Sarah Guo and Aaron Bastani",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/d1kj9otd\n\nAddress:\nThe Commonwealth Club\nSan Francisco, CA\nUnited States\n\nHosted by Commonwealth Club World Affairs & 4 others",
   "LOCATION": "The Commonwealth Club, 110 The Embarcadero, San Francisco, CA 94105, USA",
   "GEO": "37.7933452;-122.3925028",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2677,13 +2677,13 @@
    "2026-11-19T16:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-pMpJb4eLyzM1cvd@events.lu.ma",
   "SUMMARY": "TRACE THE UNSEEN: Reclaimed!",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/etc-climate-nyc\n\nAddress:\nCheck event page for more details.\n\nHosted by Ethical Tech CoLab & 5 others",
   "LOCATION": "https://luma.com/event/evt-pMpJb4eLyzM1cvd",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2695,13 +2695,13 @@
    "2026-11-19T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-8vy6vi8ySC79v2d@events.lu.ma",
   "SUMMARY": "Batchery AI Startup Studio Office Hours (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-11-19\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Connecticut AI Collective",
   "LOCATION": "https://luma.com/event/evt-8vy6vi8ySC79v2d",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2713,14 +2713,14 @@
    "2026-11-19T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-rO6HFT7NRwHo46H@events.lu.ma",
   "SUMMARY": "Vibin' Out with Hartford AI Collective w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-11-19\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-rO6HFT7NRwHo46H",
   "GEO": "41.798433190775;-72.7107739323915",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2732,13 +2732,13 @@
    "2026-11-19T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-qRLBds6HtL6DDmn@events.lu.ma",
   "SUMMARY": "Collective Intelligence with AJ & Catherine: Thursday, Nov 19",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-y97s\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-qRLBds6HtL6DDmn",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2750,14 +2750,14 @@
    "2026-11-19T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-C1KM4qrJVafpiEV@events.lu.ma",
   "SUMMARY": "AI SCALE-UP: From First AI Initiatives to Company-Wide Transformation",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-scale-up\n\nAddress:\nInfinum\nZagreb, Croatia\n\nHosted by Tanja Dzido & 5 others",
   "LOCATION": "Infinum, Strojarska cesta 22, 10000, Zagreb, Croatia",
   "GEO": "45.803647999999995;15.9901766",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2769,14 +2769,14 @@
    "2026-11-19T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Z0z5motfSCLEvJc@events.lu.ma",
   "SUMMARY": "Sandy Springs AI Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-19-2\n\nAddress:\nMutation Brewing and Distilling Company\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Mutation Brewing and Distilling Company, 5825 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9143451;-84.37880539999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2788,14 +2788,14 @@
    "2026-11-19T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-W9PmRHrllH16NlF@events.lu.ma",
   "SUMMARY": "AI and the Future of Work : A community mixer",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-si-11-19\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Meheret Egzerab & chaitanya gunupudi",
   "LOCATION": "https://luma.com/event/evt-W9PmRHrllH16NlF",
   "GEO": "38.99616291618369;-77.0294560088458",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2807,14 +2807,14 @@
    "2026-11-19T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DnET1dbY4CHYIo4@events.lu.ma",
   "SUMMARY": "Get Together. Explore AI. (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-duluth-nov2026\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Nick Cybela & Mark Michelson",
   "LOCATION": "https://luma.com/event/evt-DnET1dbY4CHYIo4",
   "GEO": "34.00315760022383;-84.14305172185192",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2826,14 +2826,14 @@
    "2026-11-19T19:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-dCWhkKwxBCQDcen@events.lu.ma",
   "SUMMARY": "AI Alien Alert! An Out-of-This-World App Build Night (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-alien-alert-757\n\nAddress:\nCafe Stella\nLimited street parking is available\nNorfolk, VA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Cafe Stella, 1907 Colonial Ave, Norfolk, VA 23517, USA",
   "GEO": "36.867894;-76.2925307",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2845,14 +2845,14 @@
    "2026-11-19T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tJE6qoHB1AtULei@events.lu.ma",
   "SUMMARY": "People, Pints, + Possibilities @ Creature Comforts",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-11-17\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Charlie Ye & Kristen Morales",
   "LOCATION": "https://luma.com/event/evt-tJE6qoHB1AtULei",
   "GEO": "33.95999040729045;-83.37618215770134",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2864,13 +2864,13 @@
    "2026-11-19T19:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2xtcL6NKTpZMDku@events.lu.ma",
   "SUMMARY": "Your Automations Just Became a Legal Question (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-cos-nov-townhall\n\nAddress:\nACA, 905 Garden of the Gods Rd, Suite E\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "ACA, 905 Garden of the Gods Rd, Suite E",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2882,14 +2882,14 @@
    "2026-11-19T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-A6Oo0V7f40t8PzJ@events.lu.ma",
   "SUMMARY": "GTM & AI Dinner",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/gtm-ai-sf\n\nAddress:\nPalio\nSan Francisco, CA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Palio, 640 Sacramento St, San Francisco, CA 94111, USA",
   "GEO": "37.7938689;-122.40367440000001",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2901,14 +2901,14 @@
    "2026-11-19T22:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-yFw0Y2vicAC8ZE4@events.lu.ma",
   "SUMMARY": "SoCal ThinkingAI Executive Dinner: Driving ROI with Agents",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/tj89s7k9\n\nAddress:\nPaul Martin's American Grill\nEl Segundo, CA\nUnited States\n\nHosted by Daniel Usedom & 3 others",
   "LOCATION": "Paul Martin's American Grill, 2361 Rosecrans Ave, El Segundo, CA 90245, USA",
   "GEO": "33.902383199999996;-118.38094629999998",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2920,13 +2920,13 @@
    "2026-11-20T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-5zJGCtd3EyPo56t@events.lu.ma",
   "SUMMARY": "Governing Together: Cultural Blind Spots in Global AI Governance (w/ The AI Collective) (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-20\n\nHosted by The AI Collective & AI Governance Corridor",
   "LOCATION": "https://luma.com/event/evt-5zJGCtd3EyPo56t",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2938,13 +2938,13 @@
    "2026-11-20T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-m2WyX4usvhIF2hK@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Nov 20",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-bz50\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-m2WyX4usvhIF2hK",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2956,14 +2956,14 @@
    "2026-11-21T01:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-4MQDVDKwGZO3dRW@events.lu.ma",
   "SUMMARY": "AI Paper Discussion ft. AIC Delhi Paper Club",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-de-11-7\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-4MQDVDKwGZO3dRW",
   "GEO": "28.546104960230224;77.27653281765447",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2975,14 +2975,14 @@
    "2026-11-21T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Sru73Einfc5XKrd@events.lu.ma",
   "SUMMARY": "AI Over Coffee (w/ The AI Collective - Abu Dhabi)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-11-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-Sru73Einfc5XKrd",
   "GEO": "24.527958751348976;54.368718765445664",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -2994,14 +2994,14 @@
    "2026-11-21T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-lfWs5Aje4xdu6kg@events.lu.ma",
   "SUMMARY": "AI Architect Me!",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ch-11-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-lfWs5Aje4xdu6kg",
   "GEO": "35.06435109316918;-85.31277468502785",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3013,13 +3013,13 @@
    "2026-11-23T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-4csaOZKt3NiBvOQ@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 23",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-em4z\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-4csaOZKt3NiBvOQ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3031,14 +3031,14 @@
    "2026-11-23T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-qC1ZkEM7NjlIN7Y@events.lu.ma",
   "SUMMARY": "Build Your First AI Agent with n8n | AI Collective x n8n Douglasville",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-do-11-23\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Cheryl Tibbs & Mark Michelson",
   "LOCATION": "https://luma.com/event/evt-qC1ZkEM7NjlIN7Y",
   "GEO": "33.75134897477916;-84.74978367464668",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3050,13 +3050,13 @@
    "2026-11-24T05:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-IEXavRs9KvsZTJ0@events.lu.ma",
   "SUMMARY": "Be Part of the Collective Transformation (w/ The AI Collective Nordics)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-ws-series-3\n\nHosted by The AI Collective & Neelima Misra",
   "LOCATION": "https://luma.com/event/evt-IEXavRs9KvsZTJ0",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3068,14 +3068,14 @@
    "2026-11-24T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-llO5PafANUQLGjZ@events.lu.ma",
   "SUMMARY": "Lovable Promptathon Bucharest: From Vibe to Live (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ta-11-24\n\nAddress:\nBuilders House\n1st floor (Etaj 1), Open Space area\nBucurești, Romania\n\nHosted by The AI Collective & 8 others",
   "LOCATION": "Builders House, Afi Park 1, Bulevardul General Paul Teodorescu 4, et. 1, 061344 București, Romania",
   "GEO": "44.4307121;26.0540725",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3087,13 +3087,13 @@
    "2026-11-24T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-JUcqkT7kGgvIS7Y@events.lu.ma",
   "SUMMARY": "Governing Together: AI Governance in Pakistan: Policies, Progress and Global Relevance (w/ The AI Collective) (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-24\n\nHosted by The AI Collective & AI Governance Corridor",
   "LOCATION": "https://luma.com/event/evt-JUcqkT7kGgvIS7Y",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3105,13 +3105,13 @@
    "2026-11-24T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AugGgSt8JozkbRV@events.lu.ma",
   "SUMMARY": "Marketing Agents: How AI Agents Are Taking On Marketing Work",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-11-24\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-AugGgSt8JozkbRV",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3123,13 +3123,13 @@
    "2026-11-24T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2ww88d7v3XpT4gu@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Tuesday, Nov 24",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-jymn\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-2ww88d7v3XpT4gu",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3141,14 +3141,14 @@
    "2026-11-24T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-aK7OJ1KVuf4LtEv@events.lu.ma",
   "SUMMARY": "Toronto Revenue Leaders Dinner",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/toronto-revenue-leaders-nov24\n\nAddress:\nLucie\nToronto, ON\nCanada\n\nHosted by The AI Collective, Melody Yang & Alykhan Kara",
   "LOCATION": "Lucie, 100 Yonge St, Toronto, ON M5C 2W1, Canada",
   "GEO": "43.649751599999995;-79.3785138",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3160,13 +3160,13 @@
    "2026-11-25T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XULaC5zGCiNGkWG@events.lu.ma",
   "SUMMARY": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-11-25\n\nHosted by The AI Collective",
   "LOCATION": "https://luma.com/event/evt-XULaC5zGCiNGkWG",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3178,13 +3178,13 @@
    "2026-11-25T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GUTJIfcwvhHjbyp@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Nov 25",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-b9wy\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-GUTJIfcwvhHjbyp",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3196,14 +3196,14 @@
    "2026-11-26T02:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-1FDGHEnrfEPFKRM@events.lu.ma",
   "SUMMARY": "Network event with the AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ad-11-12\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Nick Marlow & Guillaume Leroux",
   "LOCATION": "https://luma.com/event/evt-1FDGHEnrfEPFKRM",
   "GEO": "-34.92405771613574;138.6113853241198",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3215,14 +3215,14 @@
    "2026-11-26T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ZgHu3XgbZVYqyNI@events.lu.ma",
   "SUMMARY": "Why Should I Care About the EU AI Act?",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fi-why-should-i-care-about-the-eu-ai-act\n\nAddress:\nMaria 01\nEvent Space, Building 1 (main building)\nHelsinki, Finland\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "Maria 01, Lapinlahdenkatu 16, 00180 Helsinki, Finland",
   "GEO": "60.16675379999999;24.9219224",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3234,14 +3234,14 @@
    "2026-11-28T04:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-3YhAM7t5lwNKDen@events.lu.ma",
   "SUMMARY": "LEADERSHIP LINKEDIN NETWORKING SUMMIT 2026",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/pr9k3uap\n\nAddress:\nNina Next Space\nThành phố Hồ Chí Minh, Vietnam\n\nHosted by Lê Uyên Thảo & 4 others",
   "LOCATION": "Nina Next Space, 180/1 Đ. Nguyễn Tất Thành, Xóm Chiếu, Hồ Chí Minh, Vietnam",
   "GEO": "10.7627773;106.70775719999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3253,14 +3253,14 @@
    "2026-11-28T05:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Htx7MDTwhhasRBi@events.lu.ma",
   "SUMMARY": "Domain Experts, Assemble: A Lovable x AI Collective Build Day (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-is-9-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-Htx7MDTwhhasRBi",
   "GEO": "33.733362644390255;73.09566721937858",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3272,14 +3272,14 @@
    "2026-11-28T04:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-U7GTbfJZwAdOiQO@events.lu.ma",
   "SUMMARY": "GTM Rewind 2026: What Worked. What Flopped. What’s Next.",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gtm-rewind\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Women in Product Marketing™ & Archita Menon",
   "LOCATION": "https://luma.com/event/evt-U7GTbfJZwAdOiQO",
   "GEO": "12.937567448738946;77.69149536063975",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3291,14 +3291,14 @@
    "2026-11-28T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-zJcuExdCJpOWm6s@events.lu.ma",
   "SUMMARY": "Meet and Greet",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261128\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jean Ng & FIRUZ ALIMOV",
   "LOCATION": "https://luma.com/event/evt-zJcuExdCJpOWm6s",
   "GEO": "3.149406451097164;101.69268644169568",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3310,14 +3310,14 @@
    "2026-11-29T13:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-FzoXpUk8piWVFb0@events.lu.ma",
   "SUMMARY": "AI SPY: Projekcija dokumentarca i debatno veče (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-se-11-29\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-FzoXpUk8piWVFb0",
   "GEO": "44.80574763179982;20.45546729761702",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3329,13 +3329,13 @@
    "2026-11-30T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ZictTn2VzKsvK4B@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Monday, Nov 30",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-2c9z\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-ZictTn2VzKsvK4B",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3347,14 +3347,14 @@
    "2026-12-01T04:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2UyPHCBgrVDwgDZ@events.lu.ma",
   "SUMMARY": "C-Suite Dinner: AI Disasters in Critical Infrastuctures (w/ The AI Collective, FACCI and Visione Group)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ad-12-1\n\nAddress:\nGEORGES\nAdelaide, SA\nAustralia\n\nHosted by The AI Collective & Guillaume Leroux",
   "LOCATION": "GEORGES, 20 Waymouth St, Adelaide SA 5000, Australia",
   "GEO": "-34.9256701;138.5988405",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3366,13 +3366,13 @@
    "2026-12-01T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-r9AbyNmq7o7yv7r@events.lu.ma",
   "SUMMARY": "Governing Together: Building Human Capability in the Age of AI (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-12-1\n\nHosted by The AI Collective & AI Governance Corridor",
   "LOCATION": "https://luma.com/event/evt-r9AbyNmq7o7yv7r",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3384,14 +3384,14 @@
    "2026-12-01T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-VOwpcm2vKwiBRzB@events.lu.ma",
   "SUMMARY": "Vibe Night in Sandy Springs (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-us-12-1\n\nAddress:\nHudson Grille Sandy Springs\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Hudson Grille Sandy Springs, 6317 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9274497;-84.3784171",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3403,13 +3403,13 @@
    "2026-12-01T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-gOzAOVTeqlx2kcj@events.lu.ma",
   "SUMMARY": "Stamford AI Meetup | AI Assistants: Dot | Duet | GrokBot | Muse | w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-12-1\n\nAddress:\nPoint Cafè - 2200 Atlantic St., Stamford (Harbor Point)\n\nHosted by The AI Collective & Darrell DeMakes",
   "LOCATION": "Point Cafè - 2200 Atlantic St., Stamford (Harbor Point)",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3421,14 +3421,14 @@
    "2026-12-02T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-qUGv2h03rWXmX1F@events.lu.ma",
   "SUMMARY": "Checking the checkers: AI, Evidence and Health Claims (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-health-claims-evidence-checking\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Neelima Misra & Lola Phoenix",
   "LOCATION": "https://luma.com/event/evt-qUGv2h03rWXmX1F",
   "GEO": "59.335105319956824;18.05995297805643",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3440,13 +3440,13 @@
    "2026-12-02T11:45",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-T39cmr7zAIb1Q4W@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Wednesday, Dec 2",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-8i73\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-T39cmr7zAIb1Q4W",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3458,14 +3458,14 @@
    "2026-12-02T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tmAC6iaDHyFpH3D@events.lu.ma",
   "SUMMARY": "AI Open Mic and Networking (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-cl-12-2\n\nAddress:\nMissing Falls Brewery\nAkron, OH\nUnited States\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Missing Falls Brewery, 540 S Main St Ste 112, Akron, OH 44311, USA",
   "GEO": "41.0705056;-81.52679309999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3477,14 +3477,14 @@
    "2026-12-02T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-gSF4Iu4OCFF5A3e@events.lu.ma",
   "SUMMARY": "Brookhaven Monthly Meetup (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-12-2b\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-gSF4Iu4OCFF5A3e",
   "GEO": "33.86286422319037;-84.33140794223827",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3496,14 +3496,14 @@
    "2026-12-02T20:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DQisopGtHNvKpHw@events.lu.ma",
   "SUMMARY": "Fund or Fold: How VCs Actually Decide",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/fundorfold\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 9 others",
   "LOCATION": "https://luma.com/event/evt-DQisopGtHNvKpHw",
   "GEO": "37.791078780127094;-122.40045520642346",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3515,13 +3515,13 @@
    "2026-12-02T20:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-zDPHl0OT91DQ9NN@events.lu.ma",
   "SUMMARY": "Practical AI at Work: Stay on brand with AI Images",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/l7lm0xx0\n\nHosted by Bill Raymond & 3 others",
   "LOCATION": "https://luma.com/event/evt-zDPHl0OT91DQ9NN",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3533,14 +3533,14 @@
    "2026-12-03T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-QQHNJAPGXHAkgJw@events.lu.ma",
   "SUMMARY": "The Agora: an open Forum on AI (Eng/中文)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ta-12-3\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-QQHNJAPGXHAkgJw",
   "GEO": "25.042367800471638;121.55578594432438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3552,13 +3552,13 @@
    "2026-12-03T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vq68NeVmLEQdg6R@events.lu.ma",
   "SUMMARY": "Building a Startup 101 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-vq68NeVmLEQdg6R",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3570,13 +3570,13 @@
    "2026-12-03T08:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-L3b7Lsdtl67nysV@events.lu.ma",
   "SUMMARY": "The Town Hall Experience",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/the-townhall-experience\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jermiah Jerome & Victoria Michaux",
   "LOCATION": "https://luma.com/event/evt-L3b7Lsdtl67nysV",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3588,14 +3588,14 @@
    "2026-12-03T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-yuLGSGL2d6lwrQx@events.lu.ma",
   "SUMMARY": "OpenAI Technical Practitioner Training (Lawrence, KS)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/OpenAITraining\n\nAddress:\n2033 Becker Dr\nLawrence, KS\nUnited States\n\nHosted by The AI Collective, Ted Kihm & Daniel Green",
   "LOCATION": "2033 Becker Dr, Lawrence, KS 66047, USA",
   "GEO": "38.9479618;-95.26804179999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3607,13 +3607,13 @@
    "2026-12-03T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wv9xZpw50iCWaU0@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Thursday, Dec 3",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-6mz7\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-wv9xZpw50iCWaU0",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3625,14 +3625,14 @@
    "2026-12-03T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-KJWiTl4FjvpRPrx@events.lu.ma",
   "SUMMARY": "AI on the Software Development Life Cycle | The AI Collective × Amsterdam JUG",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ne-12-3\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-KJWiTl4FjvpRPrx",
   "GEO": "52.33842279867301;4.871945834559909",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3644,14 +3644,14 @@
    "2026-12-03T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-UamvCUgoBxsxGnG@events.lu.ma",
   "SUMMARY": "From AI Ideas to Impact: Stories, Growth & a Year-End Celebration (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-tr-12-3\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-UamvCUgoBxsxGnG",
   "GEO": "37.765897917582635;-121.96051167964404",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3663,13 +3663,13 @@
    "2026-12-04T03:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-pBKW8j8QhoYmrfT@events.lu.ma",
   "SUMMARY": "Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-ai-ready-2\n\nHosted by The AI Collective, Neelima Misra & Data & AI Stockholm",
   "LOCATION": "https://luma.com/event/evt-pBKW8j8QhoYmrfT",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3681,14 +3681,14 @@
    "2026-12-04T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tQKCu5Y41ynH0KK@events.lu.ma",
   "SUMMARY": "Your Career Post AI (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-si-12-4\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-tQKCu5Y41ynH0KK",
   "GEO": "1.2932171549622211;103.85307346326834",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3700,14 +3700,14 @@
    "2026-12-04T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-YPB5nxiTDME2gp6@events.lu.ma",
   "SUMMARY": "Rogue AI Agents: Hype or Real Risk? What AI safety is, and why every Zimbabwean should care. (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/ai-safety-lecture01\n\nAddress:\n31 Josiah Chinamano Ave\nHarare, Zimbabwe\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "31 Josiah Chinamano Ave, Harare, Zimbabwe",
   "GEO": "-17.8196095;31.0416377",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3719,13 +3719,13 @@
    "2026-12-04T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-xYKL07Bh8Lk4OkE@events.lu.ma",
   "SUMMARY": "The AI Collective Podcast with AJ & Catherine: Friday, Dec 4",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-5nj1\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, AJ Green & Catherine McMillan",
   "LOCATION": "https://luma.com/event/evt-xYKL07Bh8Lk4OkE",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3737,14 +3737,14 @@
    "2026-12-04T13:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-pwHswfovhvkhKSq@events.lu.ma",
   "SUMMARY": "Founder Fridays: The AI Collective x Unstuck Labs",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-dc-12-4\n\nAddress:\nUnstuck Labs\nCome and meet us on 8th floor!\nArlington, VA\nUnited States\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Unstuck Labs, 3100 Clarendon Blvd 800, 8th floor, Arlington, VA 22201, USA",
   "GEO": "38.886741199999996;-77.0950622",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3756,14 +3756,14 @@
    "2026-12-05T04:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-mjEH9jF0gzbZE23@events.lu.ma",
   "SUMMARY": "GTM Rewind 2.0",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gtm-rewind-2\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Women in Product Marketing™",
   "LOCATION": "https://luma.com/event/evt-mjEH9jF0gzbZE23",
   "GEO": "12.937567448738946;77.69149536063975",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3775,14 +3775,14 @@
    "2026-12-05T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-j2BLd6wOKIzRd3O@events.lu.ma",
   "SUMMARY": "Movie Hits–Themed Christmas Celebration Party",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-secretparty\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-j2BLd6wOKIzRd3O",
   "GEO": "3.149406451097164;101.71070013210038",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3794,14 +3794,14 @@
    "2026-12-05T08:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-gKF4KnwqW6vP2TO@events.lu.ma",
   "SUMMARY": "Movie Hits Music Night",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261205\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-gKF4KnwqW6vP2TO",
   "GEO": "3.149406451097164;101.71070013210038",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3813,14 +3813,14 @@
    "2026-12-05T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-1LLMwxCDrIrKCVW@events.lu.ma",
   "SUMMARY": "LAUNCH WKND feat. Lovable and Vernon & Friends (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ch-12-5\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Vernon T. Foster II & Himanshu Palerwal",
   "LOCATION": "https://luma.com/event/evt-1LLMwxCDrIrKCVW",
   "GEO": "37.56804828330468;-77.46605650315797",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3832,14 +3832,14 @@
    "2026-12-06T00:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wsiDDBkIp12prag@events.lu.ma",
   "SUMMARY": "AI Founders & Leaders Brunch",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-brunch\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-wsiDDBkIp12prag",
   "GEO": "12.90878932011671;77.61076825292679",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3851,14 +3851,14 @@
    "2026-12-12",
    true
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-RgjYr1aigJ20Bnb@events.lu.ma",
   "SUMMARY": "GITEX GLOBAL 2026 | The AI Collective is an Ecosystem Partner (this is not the official registration website, see description)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/gitex2026\n\nAddress:\nDubai World Trade Centre\nSummit: 7 Dec at Dubai World Trade Centre (invite-only). Expo: 8–11 Dec at Dubai Exhibition Centre, Expo City Dubai.\nDubai, United Arab Emirates\n\nHosted by The AI Collective, Oumaima Talouka & Sana Bagersh",
   "LOCATION": "Dubai World Trade Centre, Sheikh Zayed Rd - Trade Center Second - Dubai - United Arab Emirates",
   "GEO": "25.223345899999998;55.2869344",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3870,14 +3870,14 @@
    "2026-12-07T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vQRFmsf6B8HlUxd@events.lu.ma",
   "SUMMARY": "Niural AI presents Founders’ Social",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-founders-social\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Rajat Kharbanda & Women in Product Marketing™",
   "LOCATION": "https://luma.com/event/evt-vQRFmsf6B8HlUxd",
   "GEO": "12.96274831128342;77.58133811843118",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3889,13 +3889,13 @@
    "2026-12-07T17:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vjP1GzbAMNW01HM@events.lu.ma",
   "SUMMARY": "Lunch with a Side of AI (w/ AI Collective NZ)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-nz-12-1\n\nHosted by The AI Collective & Nadia Ellis",
   "LOCATION": "https://luma.com/event/evt-vjP1GzbAMNW01HM",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3907,14 +3907,14 @@
    "2026-12-08T06:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-1l7ZFrfsFo1nHBF@events.lu.ma",
   "SUMMARY": "The AI Collective Kuala Lumpur | 2026 Year End Community Gathering",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261208\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-1l7ZFrfsFo1nHBF",
   "GEO": "3.160198249330506;101.74234160303433",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3926,14 +3926,14 @@
    "2026-12-08T10:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cApGwNzoQ8GPWBv@events.lu.ma",
   "SUMMARY": "Vision AI - How crowded spaces are powered by VAELLA (and they are hiring!)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-fi-12-8\n\nAddress:\nMaria 01\nEvent space, 2nd floor, Building 1 (Main building)\nHelsinki, Finland\n\nHosted by The AI Collective & Bambi Dang",
   "LOCATION": "Maria 01, Lapinlahdenkatu 16, 00180 Helsinki, Finland",
   "GEO": "60.16675379999999;24.9219224",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3945,14 +3945,14 @@
    "2026-12-08T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ZjUCp4rBJKMaMCh@events.lu.ma",
   "SUMMARY": "Holiday Mixer (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-toledo-holiday-mixer\n\nAddress:\nMaumee Bay Brew Pub Warehouse\nToledo, OH\nUnited States\n\nHosted by The AI Collective, Justin Beaudry & Keith Instone",
   "LOCATION": "Maumee Bay Brew Pub Warehouse, 201 Morris St, Toledo, OH 43604, USA",
   "GEO": "41.6428833;-83.5384521",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3964,14 +3964,14 @@
    "2026-12-08T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tiBEvByuvoFy2F6@events.lu.ma",
   "SUMMARY": "Prompt and Connect",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-12-8\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-tiBEvByuvoFy2F6",
   "GEO": "33.92761501259042;-84.38021604826764",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -3983,13 +3983,13 @@
    "2026-12-09T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-datsoj3VXMxzG4t@events.lu.ma",
   "SUMMARY": "Building Together: Share Your Work, Find Your People (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-12-09\n\nHosted by The AI Collective",
   "LOCATION": "https://luma.com/event/evt-datsoj3VXMxzG4t",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4001,13 +4001,13 @@
    "2026-12-09T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ipe4CllaTt2woV7@events.lu.ma",
   "SUMMARY": "Planning event (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-de-12-9\n\nHosted by The AI Collective & Claus Mackinney-Valentin",
   "LOCATION": "https://luma.com/event/evt-ipe4CllaTt2woV7",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4019,14 +4019,14 @@
    "2026-12-09T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-WY03XtuTbBHPZnI@events.lu.ma",
   "SUMMARY": "AI Hype vs Reality and Governance (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-in-12-9\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Gervais Johnson & Bill",
   "LOCATION": "https://luma.com/event/evt-WY03XtuTbBHPZnI",
   "GEO": "39.93145209640673;-86.15905862729511",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4038,14 +4038,14 @@
    "2026-12-09T20:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-YIuQpAteQiRVdF8@events.lu.ma",
   "SUMMARY": "AI Dinner Club - The AI Collective SLC Edition ✨",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sl-12-9\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-YIuQpAteQiRVdF8",
   "GEO": "40.67608617450736;-111.88516166433898",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4057,14 +4057,14 @@
    "2026-12-09T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-XZBnIOBETuVqeJT@events.lu.ma",
   "SUMMARY": "AI x Bio Pitch Contest",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/dec9thaixbiopitch\n\nAddress:\nAWS Builder Loft\nSan Francisco, CA\nUnited States\n\nHosted by Bonneville Labs, Ash Kumra & AWS Builder Loft",
   "LOCATION": "AWS Builder Loft, 525 Market St, Courtyard Entrance, 525 Market St, San Francisco, CA 94105, USA",
   "GEO": "37.7904122;-122.39934480000001",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4076,14 +4076,14 @@
    "2026-12-10T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-TYBEtdbx1pVSVkH@events.lu.ma",
   "SUMMARY": "The 2027 AI Playbook - Tangible Business Outcomes",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/1bhgtplz\n\nAddress:\nCheck event page for more details.\n\nHosted by Marion - La Creme de la STEM ™ & 6 others",
   "LOCATION": "https://luma.com/event/evt-TYBEtdbx1pVSVkH",
   "GEO": "40.72285063351853;-74.00303250049443",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4095,13 +4095,13 @@
    "2026-12-10T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-aXqiwI7XPpl8XAE@events.lu.ma",
   "SUMMARY": "Vibin' Out Mornin' - Stamford | w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-12-10\n\nAddress:\nShippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902\n\nHosted by Eric Knaus, Darrell DeMakes & The AI Collective",
   "LOCATION": "Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4113,13 +4113,13 @@
    "2026-12-10T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-w5kL9z7mEreKiYc@events.lu.ma",
   "SUMMARY": "From AI Hype to Actual Impact (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gl-12\n\nHosted by The AI Collective, Adelina Martiniuc & Adelina Martiniuc",
   "LOCATION": "https://luma.com/event/evt-w5kL9z7mEreKiYc",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4131,14 +4131,14 @@
    "2026-12-11T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cO4s8tBSjWMATo8@events.lu.ma",
   "SUMMARY": "AI Over Coffee #2 | What’s Actually Working with AI? - Abu Dhabi",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-12-11\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-cO4s8tBSjWMATo8",
   "GEO": "24.402054438626635;54.50206285112361",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4150,14 +4150,14 @@
    "2026-12-11T21:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-oFYaxT4ikPV3fcB@events.lu.ma",
   "SUMMARY": "Stripe Community: Year-end celebration",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/stripe-community\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "https://luma.com/event/evt-oFYaxT4ikPV3fcB",
   "GEO": "45.496422718733754;-73.56988082340195",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4169,14 +4169,14 @@
    "2026-12-12T02:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GQbzsQDARaUf1DE@events.lu.ma",
   "SUMMARY": "Open vs Closed: Who Owns the Future of AI? (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-na-12-12\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Shadrack Otieno",
   "LOCATION": "https://luma.com/event/evt-GQbzsQDARaUf1DE",
   "GEO": "-1.2644390263399856;36.787638304464735",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4188,14 +4188,14 @@
    "2026-12-12T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-YMLVWd12EvTL8gD@events.lu.ma",
   "SUMMARY": "The AI Wrap-Up: Demos & Networking",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-si-12-12\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Meheret Egzerab & chaitanya gunupudi",
   "LOCATION": "https://luma.com/event/evt-YMLVWd12EvTL8gD",
   "GEO": "38.985371117950365;-76.94352671971616",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4207,13 +4207,13 @@
    "2026-12-12T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-MJ8vcvJMZtZVAsX@events.lu.ma",
   "SUMMARY": "Human Agency in The Age of AI (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-11-12\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 7 others",
   "LOCATION": "https://luma.com/event/evt-MJ8vcvJMZtZVAsX",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4225,13 +4225,13 @@
    "2026-12-14T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-iC4Fq7GxtGuW16A@events.lu.ma",
   "SUMMARY": "Better Together With Base44 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-dec08\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Neelima Misra & Amir Elion",
   "LOCATION": "https://luma.com/event/evt-iC4Fq7GxtGuW16A",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4243,13 +4243,13 @@
    "2026-12-14T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-gTbeprq8kAXNmCx@events.lu.ma",
   "SUMMARY": "AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kc-roundtable30\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-gTbeprq8kAXNmCx",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4261,14 +4261,14 @@
    "2026-12-15T07:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-0B4CqtfE3iUtXDu@events.lu.ma",
   "SUMMARY": "Grounds for Discussion",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-12-15\n\nAddress:\nHendershot's\nAthens, GA\nUnited States\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "Hendershot's, 237 Prince Ave, Athens, GA 30601, USA",
   "GEO": "33.9601889;-83.3827647",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4280,14 +4280,14 @@
    "2026-12-15T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-wvbidc6durpaFOH@events.lu.ma",
   "SUMMARY": "AI Collective Berlin Christmas Edition (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-berlin-xmas-2026\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Timo Spring & Pascal",
   "LOCATION": "https://luma.com/event/evt-wvbidc6durpaFOH",
   "GEO": "52.51828610256206;13.419380265037688",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4299,14 +4299,14 @@
    "2026-12-16T03:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-hLZccJjmyALVhq3@events.lu.ma",
   "SUMMARY": "AI Collective Brașov · Christmas Mixer: Write a Carol with AI (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-br-12-16\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Sabina",
   "LOCATION": "https://luma.com/event/evt-hLZccJjmyALVhq3",
   "GEO": "45.669091490467224;25.543305735489696",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4318,14 +4318,14 @@
    "2026-12-16T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-npDLEed8rF4Yf5s@events.lu.ma",
   "SUMMARY": "Build & Pitch: No-Code Hackathon",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/build-pitch\n\nAddress:\nDepartment of Informatics Engineering (DEI)\nSala E5.1\nCoimbra, Portugal\n\nHosted by Pedro Costa & 6 others",
   "LOCATION": "Department of Informatics Engineering (DEI), Pólo II da Universidade de Coimbra, R. Silvio Lima, 3030-790 Coimbra, Portugal",
   "GEO": "40.1864288;-8.4161035",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4337,14 +4337,14 @@
    "2026-12-16T12:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-86BB8YzePsq9wlr@events.lu.ma",
   "SUMMARY": "AI Governance as an enabler for value realisation (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sw-12-16\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-86BB8YzePsq9wlr",
   "GEO": "55.601143131220255;13.005412289079914",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4356,14 +4356,14 @@
    "2026-12-16T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-FM9Jbiw7UjF59Ko@events.lu.ma",
   "SUMMARY": "Agent Demo Night (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-12-16\n\nAddress:\nTech North Atlanta\nSte 130\nAlpharetta, GA\nUnited States\n\nHosted by The AI Collective & 15 others",
   "LOCATION": "Tech North Atlanta, 925 North Point Pkwy Ste 130, Alpharetta, GA 30005, USA",
   "GEO": "34.078179;-84.26253059999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4375,14 +4375,14 @@
    "2026-12-16T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-qoIEsEUNt5yKjpw@events.lu.ma",
   "SUMMARY": "Building with AI - Show & Tell December 16 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-12-16\n\nAddress:\nSerendipity Labs - Stamford\nStamford, CT\nUnited States\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "Serendipity Labs - Stamford, 700 Canal St First Floor, Stamford, CT 06902, USA",
   "GEO": "41.0446451;-73.53203479999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4394,14 +4394,14 @@
    "2026-12-17T03:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-LHyX3g6wi7WszRv@events.lu.ma",
   "SUMMARY": "AI Collective Christmas Mixer Meetup",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/pib39sff\n\nAddress:\nCheck event page for more details.\n\nHosted by Ben Luck, The AI Collective & Peter McLarty",
   "LOCATION": "https://luma.com/event/evt-LHyX3g6wi7WszRv",
   "GEO": "-27.456133338662617;153.03537042667477",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4413,14 +4413,14 @@
    "2026-12-17T07:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-3KK2VGTe46sDe1s@events.lu.ma",
   "SUMMARY": "Gemini Build Night (Eng/中文)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ta-12-17\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-3KK2VGTe46sDe1s",
   "GEO": "25.042367800471638;121.55578594432438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4432,13 +4432,13 @@
    "2026-12-17T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-4yxFFf4TJnKZMeD@events.lu.ma",
   "SUMMARY": "AI and Audit: Prospects, Risks and What Comes Next",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aiaudit\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-4yxFFf4TJnKZMeD",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4450,13 +4450,13 @@
    "2026-12-17T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-nLCT22vOm7yNpIr@events.lu.ma",
   "SUMMARY": "Off Your Plate: Let AI Handle It (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-du-12-17\n\nHosted by The AI Collective & Thamanna",
   "LOCATION": "https://luma.com/event/evt-nLCT22vOm7yNpIr",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4468,14 +4468,14 @@
    "2026-12-17T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-h4cRuQyBaQaijEB@events.lu.ma",
   "SUMMARY": "Atlanta AI Community Holiday Party",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-12-17\n\nAddress:\nMutation Brewing and Distilling Company\nSouthside bar\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 12 others",
   "LOCATION": "Mutation Brewing and Distilling Company, 5825 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9143451;-84.37880539999999",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4487,14 +4487,14 @@
    "2026-12-18T07:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-KYXKNwsW0PF8tEE@events.lu.ma",
   "SUMMARY": "Meet and Greet",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20261218\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-KYXKNwsW0PF8tEE",
   "GEO": "3.15660098325273;101.69989191785754",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4506,14 +4506,14 @@
    "2026-12-19T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tpFPAvqsp0JpIPh@events.lu.ma",
   "SUMMARY": "Agent Security (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ch-12-19\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "https://luma.com/event/evt-tpFPAvqsp0JpIPh",
   "GEO": "35.06435109316918;-85.31277468502785",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4525,13 +4525,13 @@
    "2026-12-20T08:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-3hFBDCh5xbG48oL@events.lu.ma",
   "SUMMARY": "Build With Codex",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/build-with-codex-by-nerds-room\n\nHosted by Shubhi Mathur & 3 others",
   "LOCATION": "https://luma.com/event/evt-3hFBDCh5xbG48oL",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4543,14 +4543,14 @@
    "2026-12-22T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AUCc0t0at0kRLgn@events.lu.ma",
   "SUMMARY": "Prvi sigurni koraci sa veštačkom inteligencijom u vašem biznisu (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-se-12-22\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-AUCc0t0at0kRLgn",
   "GEO": "44.80215036572204;20.449245155475438",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4562,14 +4562,14 @@
    "2026-12-22T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ogKzPlFw5EEQxpU@events.lu.ma",
   "SUMMARY": "Founders Holiday Mixer (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ny-12-22\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Jenny Ge @ Syndicat & Jonathan K",
   "LOCATION": "https://luma.com/event/evt-ogKzPlFw5EEQxpU",
   "GEO": "40.72644789959631;-74.0007911392405",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4581,13 +4581,13 @@
    "2026-12-22T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-EhPN1chlEgA1KPT@events.lu.ma",
   "SUMMARY": "AICHR | Peninsula Builders Study Group (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aichr-peninsula-builders-12-22\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "https://luma.com/event/evt-EhPN1chlEgA1KPT",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4599,13 +4599,13 @@
    "2026-12-22T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-844BiEBFa2ruVQD@events.lu.ma",
   "SUMMARY": "The Future We're Building: People, Community & Artificial Intelligence (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-mu-12-22\n\nAddress:\nMuscle Shoals Public Library/Zoom: https://us06web.zoom.us/j/89761692234\n\nHosted by The AI Collective & Amber Victoria Smith",
   "LOCATION": "Muscle Shoals Public Library/Zoom: https://us06web.zoom.us/j/89761692234",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4617,14 +4617,14 @@
    "2026-12-25T05:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AbqSupnWN3vy8B0@events.lu.ma",
   "SUMMARY": "How AI Is Transforming a 50-Year-Old Education System",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genai-wacm\n\nAddress:\nTown Municipal Committee\nChowk Azam, Pakistan\n\nHosted by The AI Collective, Eisha Noor & Abdullah Ramzan",
   "LOCATION": "Town Municipal Committee, X675+9Q4, Road, Ward No.1 Chowk Azam, Pakistan",
   "GEO": "30.9633839;71.2094656",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4636,13 +4636,13 @@
    "2026-12-25T08:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-SZWCCRRGF3xujiZ@events.lu.ma",
   "SUMMARY": "Build With Codex",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/vqrwgsce\n\nHosted by Aditya & The AI Collective",
   "LOCATION": "https://luma.com/event/evt-SZWCCRRGF3xujiZ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4654,31 +4654,13 @@
    "2026-12-28T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-U3xvQcAbtASlKsA@events.lu.ma",
   "SUMMARY": "Digital Tag #1: Tag, you're it (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-12-28\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-U3xvQcAbtASlKsA",
-  "SEQUENCE": "220836758",
-  "STATUS": "TENTATIVE"
- },
- {
-  "DTSTART": [
-   "2027-01-01",
-   true
-  ],
-  "DTEND": [
-   "2027-02-01",
-   true
-  ],
-  "DTSTAMP": "20261230T233238Z",
-  "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
-  "UID": "evt-EgmnBzv5a0AWONZ@events.lu.ma",
-  "SUMMARY": "Nerds Winter of Code",
-  "DESCRIPTION": "Get up-to-date information at: https://luma.com/nerds-winter-of-code\n\nAddress:\nCheck event page for more details.\n\nHosted by Aditya & 3 others",
-  "LOCATION": "https://luma.com/event/evt-EgmnBzv5a0AWONZ",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4690,14 +4672,14 @@
    "2027-01-05T18:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-AoHfE8alXqfDscq@events.lu.ma",
   "SUMMARY": "Vibe Night in Sandy Springs (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-1-5\n\nAddress:\nHudson Grille Sandy Springs\nSandy Springs, GA\nUnited States\n\nHosted by The AI Collective & 11 others",
   "LOCATION": "Hudson Grille Sandy Springs, 6317 Roswell Rd NE, Sandy Springs, GA 30328, USA",
   "GEO": "33.9274497;-84.3784171",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4709,13 +4691,13 @@
    "2027-01-05T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-LCSPFSY5gChNFtH@events.lu.ma",
   "SUMMARY": "Stamford AI Meetup - Demo Night 8 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-st-1-5\n\nAddress:\nPoint Cafè - 2200 Atlantic St., Stamford (Harbor Point)\n\nHosted by Darrell DeMakes",
   "LOCATION": "Point Cafè - 2200 Atlantic St., Stamford (Harbor Point)",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4727,14 +4709,33 @@
    "2027-01-07T17:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Xv5DicWa40V2OsJ@events.lu.ma",
   "SUMMARY": "AI Show & Tell (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-cl-1-7\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-Xv5DicWa40V2OsJ",
   "GEO": "41.07178544306328;-81.52559446491532",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
+  "STATUS": "TENTATIVE"
+ },
+ {
+  "DTSTART": [
+   "2027-01-07T17:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-07T19:00",
+   false
+  ],
+  "DTSTAMP": "20261231T193228Z",
+  "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
+  "UID": "evt-g9qwxnRvDdG9MIk@events.lu.ma",
+  "SUMMARY": "AI Tinkerers Kansas City: Inaugural Meetup",
+  "DESCRIPTION": "Get up-to-date information at: https://luma.com/AITinkerersKC01\n\nAddress:\nKeystone CoLAB\nKansas City, MO\nUnited States\n\nHosted by Alan Seideman Oviedo & The AI Collective",
+  "LOCATION": "Keystone CoLAB, 800 E 18th St, Kansas City, MO 64108, USA",
+  "GEO": "39.0920524;-94.5737228",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4746,14 +4747,14 @@
    "2027-01-09T15:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-m8VKlpOP9HaOKfA@events.lu.ma",
   "SUMMARY": "The Seduction of Super-Intelligence, Beyond Automation: AI Agents That Learn & Decide (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-1-9\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 13 others",
   "LOCATION": "https://luma.com/event/evt-m8VKlpOP9HaOKfA",
   "GEO": "33.8376833606459;-84.38068427890862",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4765,13 +4766,13 @@
    "2027-01-11T09:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-d5rnuuQJHXdtnCb@events.lu.ma",
   "SUMMARY": "Digital Tag #2: Tag, you're it (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-1-11\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-d5rnuuQJHXdtnCb",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4783,14 +4784,14 @@
    "2027-01-13T06:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GUlVRDspGXUq65s@events.lu.ma",
   "SUMMARY": "From Fixing PCs to AI & Blockchain at 70: An Evening with Dr. Liew VK",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20270113\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-GUlVRDspGXUq65s",
   "GEO": "3.142211918941598;101.66825118839125",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4802,13 +4803,13 @@
    "2027-01-13T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-EQg3ApxBf4g5FJM@events.lu.ma",
   "SUMMARY": "NYC Pitch Night (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ny-12-02\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Tejas Ravindra & Rami A",
   "LOCATION": "https://luma.com/event/evt-EQg3ApxBf4g5FJM",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4820,13 +4821,13 @@
    "2027-01-14T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-tBPlwHKcTWCUIK7@events.lu.ma",
   "SUMMARY": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/q3gotfpy\n\nAddress:\nShippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902\n\nHosted by Darrell DeMakes & The AI Collective",
   "LOCATION": "Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4838,13 +4839,13 @@
    "2027-01-14T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-gUTiBEZod1Bs9EL@events.lu.ma",
   "SUMMARY": "Sparks: Make AI Sound Like You (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gl-12-15\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-gUTiBEZod1Bs9EL",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4856,13 +4857,13 @@
    "2027-01-14T13:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-nDN0MdEmtrXUlCT@events.lu.ma",
   "SUMMARY": "Beyond the Product: GTM and Community in the AI Era (w/ The AI Collective & RoryPlans.ai)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sf-1-14\n\nHosted by The AI Collective & Adelina Martiniuc",
   "LOCATION": "https://luma.com/event/evt-nDN0MdEmtrXUlCT",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4874,14 +4875,14 @@
    "2027-01-14T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DOP6CTAbFYYeZCM@events.lu.ma",
   "SUMMARY": "AI Collective 2027",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sac-2027\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Jesse Delgado",
   "LOCATION": "https://luma.com/event/evt-DOP6CTAbFYYeZCM",
   "GEO": "38.55369918861663;-121.46739755433741",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4893,14 +4894,32 @@
    "2027-01-15T01:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-bFhvvOgQUyxvTAi@events.lu.ma",
   "SUMMARY": "More AI. Better business?",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20270115\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-bFhvvOgQUyxvTAi",
   "GEO": "3.15660098325273;101.69989191785754",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
+  "STATUS": "TENTATIVE"
+ },
+ {
+  "DTSTART": [
+   "2027-01-16",
+   true
+  ],
+  "DTEND": [
+   "2027-02-01",
+   true
+  ],
+  "DTSTAMP": "20261231T193228Z",
+  "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
+  "UID": "evt-EgmnBzv5a0AWONZ@events.lu.ma",
+  "SUMMARY": "Nerds Winter of Code",
+  "DESCRIPTION": "Get up-to-date information at: https://luma.com/nerds-winter-of-code\n\nAddress:\nCheck event page for more details.\n\nHosted by Aditya & 3 others",
+  "LOCATION": "https://luma.com/event/evt-EgmnBzv5a0AWONZ",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4912,14 +4931,14 @@
    "2027-01-15T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Zzjhg8ABWyyu0I6@events.lu.ma",
   "SUMMARY": "AI & the Future of Human Expertise (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-1-15\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Brice Nsiangani",
   "LOCATION": "https://luma.com/event/evt-Zzjhg8ABWyyu0I6",
   "GEO": "33.84847515887924;-84.37351108116562",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4931,14 +4950,14 @@
    "2027-01-16T04:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-RRBHQ1xCT70FNhn@events.lu.ma",
   "SUMMARY": "Build Your Own AI Content Engine",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/content-engine\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Rajat Kharbanda & Lekhana reddy",
   "LOCATION": "https://luma.com/event/evt-RRBHQ1xCT70FNhn",
   "GEO": "12.937567448738946;77.69149536063975",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4950,14 +4969,14 @@
    "2027-01-16T16:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-5KEJeBsN7VNqxpi@events.lu.ma",
   "SUMMARY": "Who Gets Included? A Community Conversation on AI and Disability (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-1-16\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-5KEJeBsN7VNqxpi",
   "GEO": "33.942004076901554;-83.37111402864267",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4969,13 +4988,13 @@
    "2027-01-17T07:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-s2c4Id8FOZ1Q4bN@events.lu.ma",
   "SUMMARY": "Build UAE ’27 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-1-17\n\nHosted by The AI Collective & 8 others",
   "LOCATION": "https://luma.com/event/evt-s2c4Id8FOZ1Q4bN",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -4987,13 +5006,13 @@
    "2027-01-19T10:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Fc61KoEQ6Gvgjdb@events.lu.ma",
   "SUMMARY": "Build with GenCode: From Problem to Working Product",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/genspark-mgoh\n\nHosted by Abhishek Kumar & The AI Collective",
   "LOCATION": "https://luma.com/event/evt-Fc61KoEQ6Gvgjdb",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5005,13 +5024,13 @@
    "2027-01-19T11:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-2R5Z2RuSVXOsfDI@events.lu.ma",
   "SUMMARY": "Sparks: Hybrid Filmmaking (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-gl-12-16\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-2R5Z2RuSVXOsfDI",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5023,13 +5042,13 @@
    "2027-01-20T09:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-cV6f6PCO4rMkBN4@events.lu.ma",
   "SUMMARY": "Make AI Deliver (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ab-1-20\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-cV6f6PCO4rMkBN4",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5041,13 +5060,13 @@
    "2027-01-20T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-ar6MyZiiV5AfPun@events.lu.ma",
   "SUMMARY": "AI and Education (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-in-1-20\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & Gervais Johnson",
   "LOCATION": "https://luma.com/event/evt-ar6MyZiiV5AfPun",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5059,14 +5078,14 @@
    "2027-01-21T14:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-MhHjbPlBkU2cjsU@events.lu.ma",
   "SUMMARY": "Vibin' Out with Hartford AI Collective",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-ha-1-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-MhHjbPlBkU2cjsU",
   "GEO": "41.798433190775;-72.7107739323915",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5078,14 +5097,14 @@
    "2027-01-21T18:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-vsCSljs6AkhLkWG@events.lu.ma",
   "SUMMARY": "AI x Philosophy Series Session 1: Being Human in the Age of Intelligent Machines (w/ Johns Hopkins Human Capital Development Lab)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-dc-1-21\n\nAddress:\nJohns Hopkins University Bloomberg Center\nWashington, DC\nUnited States\n\nHosted by The AI Collective & 10 others",
   "LOCATION": "Johns Hopkins University Bloomberg Center, 555 Pennsylvania Ave NW, Washington, DC 20001, USA",
   "GEO": "38.8930776;-77.0192927",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5097,14 +5116,14 @@
    "2027-01-21T19:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-eTuCv3WodBjCz8S@events.lu.ma",
   "SUMMARY": "Data Centers, Demystified: Facts, Fixes, and Utah’s Choices (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sl-1-21\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-eTuCv3WodBjCz8S",
   "GEO": "40.769615092529676;-111.88874668496258",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5116,13 +5135,13 @@
    "2027-01-27T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Z17kXGCnljpi7Eu@events.lu.ma",
   "SUMMARY": "See the Future: AI Threats, Opportunities, Risks and Challenges in 2027",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/seefutureai\n\nHosted by The AI Collective, Data Nyansa & David Asante-Darko",
   "LOCATION": "https://luma.com/event/evt-Z17kXGCnljpi7Eu",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5134,14 +5153,14 @@
    "2027-01-28T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DvOUOKyrF3NEzTw@events.lu.ma",
   "SUMMARY": "SF Pitch Night 🚀 (w. The AI Collective & Atlassian)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/sfpitchnightjan27\n\nAddress:\nAtlassian\nSan Francisco, CA\nUnited States\n\nHosted by The AI Collective & 6 others",
   "LOCATION": "Atlassian, 350 Bush St Fl 13, San Francisco, CA 94104, USA",
   "GEO": "37.7910081;-122.4033221",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5153,14 +5172,14 @@
    "2027-02-03T06:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-Rdl2Rpc6IsDtRtw@events.lu.ma",
   "SUMMARY": "Leadership in the AI Era",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20270203\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-Rdl2Rpc6IsDtRtw",
   "GEO": "3.149406451097164;101.69268644169568",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5172,13 +5191,13 @@
    "2027-02-04T11:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-DiV4V5Ngx1o5TbN@events.lu.ma",
   "SUMMARY": "Sparks: Trust, But Verify (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/sparks-trust-but-verify\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-DiV4V5Ngx1o5TbN",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5190,14 +5209,14 @@
    "2027-02-05T16:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-31J1rZAsnVh9Ewq@events.lu.ma",
   "SUMMARY": "AI Collective Job Fair (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-at-2-5\n\nAddress:\nECPI University - Atlanta\nAtlanta, GA\nUnited States\n\nHosted by The AI Collective & Mark Michelson",
   "LOCATION": "ECPI University - Atlanta, 3101 Towercreek Pkwy SE Suite 700, Atlanta, GA 30339, USA",
   "GEO": "33.891314;-84.45571",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5209,13 +5228,13 @@
    "2027-02-09T12:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-GMPJKjpY1TpmEiz@events.lu.ma",
   "SUMMARY": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/Barcelona_Community_27\n\nHosted by The AI Collective & 4 others",
   "LOCATION": "https://luma.com/event/evt-GMPJKjpY1TpmEiz",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5227,14 +5246,14 @@
    "2027-02-13T06:00",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-oikPvOMAqEsmV1p@events.lu.ma",
   "SUMMARY": "HeyGen is coming to Islamabad!!! | AI Avatar Pop-Up (w/ The AI Collective)",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/78_657\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective, Fatima Nadeem & Shaheer Akhtar",
   "LOCATION": "https://luma.com/event/evt-oikPvOMAqEsmV1p",
   "GEO": "33.733362644390255;73.09566721937858",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5246,14 +5265,14 @@
    "2027-03-20T03:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-BJHKt32MucrI4mH@events.lu.ma",
   "SUMMARY": "Find Work Fast 3.0: The Battle of Generations",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-kul-20270320\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 3 others",
   "LOCATION": "https://luma.com/event/evt-BJHKt32MucrI4mH",
   "GEO": "3.149406451097164;101.69268644169568",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  },
  {
@@ -5265,14 +5284,14 @@
    "2027-04-08T21:30",
    false
   ],
-  "DTSTAMP": "20261230T233238Z",
+  "DTSTAMP": "20261231T193228Z",
   "ORGANIZER": "MAILTO:calendar-invite@lu.ma",
   "UID": "evt-oqZup9HfigJBJ1h@events.lu.ma",
   "SUMMARY": "Hello AI San Francisco — Hands-On Working Conference for Operators & Builders",
   "DESCRIPTION": "Get up-to-date information at: https://luma.com/aic-sf-4-8\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Collective & 5 others",
   "LOCATION": "https://luma.com/event/evt-oqZup9HfigJBJ1h",
   "GEO": "37.791078780127094;-122.40045520642346",
-  "SEQUENCE": "220836758",
+  "SEQUENCE": "220908748",
   "STATUS": "TENTATIVE"
  }
 ]
