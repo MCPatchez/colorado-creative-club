@@ -1,1 +1,202 @@
-[]
+[
+ {
+  "UID": "event_318040468@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-01-02T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-02T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/318040468/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040613Z",
+  "LAST-MODIFIED": "20270101T040613Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykccbmb@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-01-09T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-09T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykccbmb/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykccbvb@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-01-16T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-16T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykccbvb/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykccbfc@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-01-23T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-23T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykccbfc/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykccbnc@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-01-30T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-01-30T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykccbnc/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykcdbjb@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-02-06T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-06T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykcdbjb/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykcdbrb@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-02-13T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-13T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykcdbrb/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykcdbbc@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-02-20T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-20T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykcdbbc/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykcdbkc@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-02-27T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-02-27T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykcdbkc/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ },
+ {
+  "UID": "event_hhsncvykcfbjb@meetup.com",
+  "SEQUENCE": "1",
+  "DTSTAMP": "20270101T192923Z",
+  "DTSTART": [
+   "2027-03-06T13:00",
+   false
+  ],
+  "DTEND": [
+   "2027-03-06T16:00",
+   false
+  ],
+  "SUMMARY": "Saturday Producer Meetup (Laptops + Coffee)",
+  "DESCRIPTION": "Mile High Producers\nYour weekly spot to connect, create, and collaborate with fellow electronic music producers in a laid-back coffeeshop setting.\n\nSeasoned producer or total beginner, doesn't matter. Bring your laptop or whatever you make music on and get to work. No fixed agenda. Work solo, collab with someone, or just talk shop. If you're new, we'll help you get started.\n\nWe usually have around 15 producers show up each week, and a lot of regulars don't bother RSVPing, so come through either way. All skill levels, all DAWs, all styles of electronic music welcome.\n\n**We meet DOWNSTAIRS**.\n\nWe start at 1 PM, but if you show up right on time and don't see the group yet, hang tight. Some regulars run late but it always gets going. Drop in whenever works for you, early or mid-afternoon.\n\nOne rule: this is strictly about music production. No sales pitches.\n\nGrab a coffee, bring your creativity, and let's make something. See you Saturday.",
+  "URL": "https://www.meetup.com/milehighproducers/events/hhsncvykcfbjb/",
+  "STATUS": "CONFIRMED",
+  "CREATED": "20270101T040612Z",
+  "LAST-MODIFIED": "20270101T040612Z",
+  "CLASS": "PUBLIC"
+ }
+]
